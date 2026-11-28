@@ -1,8 +1,8 @@
-# Foreword
+# Foreword and disclaimers
+
+## Foreword
 
 I first started thinking about the problems with equity and share ownership when I joined an early tech start-up. Eager to understand how shares were allocated, I didn’t shy away from asking questions and learning how different companies approached these decisions. In every case, and across a number of start-ups, I was left unsatisfied with the answers and outcomes. It never felt as though the goal was to truly reward people based on how well they had performed or the impact of their contributions to the company.
-
-Looking into the topic in more detail online, I found a promising book called _Slicing Pie_ by Mike Moyer. This was the closest thing I could find to a resource that took equity allocation seriously. The book aimed to make it easier to calculate a fair distribution of equity while accommodating the inevitable changes in the scale and variety of contributions made by the people helping a company succeed. I told myself that if I started my own company, this would be the type of model I would turn to when deciding how to split equity more fairly with the people I worked with.
 
 A few years later, I found myself spending a lot of time in Web3 ecosystems. During this time, I learnt about the potential of funding processes, treasuries and circular economies within these emerging networks. As I analysed these systems and considered how they could function, I spent more time thinking about ways to compensate the contributors who help develop the networks and the applications and protocols deployed on them.
 
@@ -24,6 +24,14 @@ While these ideas are being explored, emerging technologies such as AI, robotics
 
 For these reasons, it is more useful to view Contributionism as a contribution to understanding some of the flaws in our historical organisational structures. It explores how those flaws have contributed to economic problems, as well as inequalities and injustices experienced by some of the people who worked within these organisations - both those that still exist today and those that belong to the past.
 
-One day, my attention might return to the ideas that led to Contributionism. For now, however, there are plenty of other things to build of greater importance.<br>
+One day, my attention might return to the ideas that led to Contributionism. For now, however, there are plenty of other things to build of greater importance.
 
 _George Lovegrove_
+
+
+
+## Disclaimers
+
+As mentioned above, Mike Moyer’s _Slicing Pie_ was a part of my journey when thinking about the problems in equity allocation in startups. It was from my own experiences and contributions towards Web3 networks and funding processes that eventually led to the realisation about the problems with shares of ownership that last in perpetuity.
+
+Since releasing a first version of this model I have used language models to refine the initial work and improve the clarity of the writing. I have personally read and reviewed all of the resulting text.

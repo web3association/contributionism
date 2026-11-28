@@ -1,7 +1,7 @@
 # Table of contents
 
 * [Overview](README.md)
-* [Foreword](foreword.md)
+* [Foreword and disclaimers](foreword-and-disclaimers.md)
 
 ## Introduction and scope
 
