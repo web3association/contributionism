@@ -34,6 +34,6 @@ This resource explains the case for the model, how it could be designed and run,
 
 * A single required voting system, compensation formula or legal structure. Each organisation makes these choices within the framework.
 * Problems outside an organisation’s internal structure, such as environmental damage, monopoly power, unequal access to education or capital, poverty outside participating organisations and conflicts with the wider public.
-* Problems in monetary systems and the distribution of land and natural resources, which the Money, Land and Tax resources cover.
+* Problems in monetary systems and the distribution of land and natural resources, which the [Money](https://money.economy2.org), [Land](https://land.economy2.org) and [Tax](https://tax.economy2.org) resources cover.
 * Public and political governance. The model is not a proposal to give more productive citizens greater political voting power.
 * Legal or tax advice, or which legal structures are available in a particular country.
