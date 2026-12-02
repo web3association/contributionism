@@ -16,7 +16,7 @@ This resource explains the case for the model, how it could be designed and run,
 
 ## What is covered
 
-* **Introduction and scope:** Contributionism at a glance, what the model covers and what it does not, a simple worked example, and how the term is used here and elsewhere.
+* **Introduction:** Contributionism at a glance, including where the model applies, a simple worked example and answers to common questions.
 * **Reconsidering perpetual ownership:** How conventional share ownership works, how it separates compensation and control from current contribution, what it gets right, and the design objectives for an alternative.
 * **Considering the need for contribution-linked rights:** Why limiting historical rights is not enough on its own, the compensation, governance and incentive problems that arise when contribution does not create rights, and when different governance rights are justified.
 * **The contributionist framework:** The core commitments and optional choices, which contributions earn rights, compensation and governance rights, how rights are issued, expire and transfer, and the requirements for equal treatment and accountable leadership.
@@ -27,6 +27,8 @@ This resource explains the case for the model, how it could be designed and run,
 * **Worked examples and evaluation:** End-to-end, growth-business and cooperative examples, stress tests for failure and delayed returns, sensitivity to different parameters, and data modelling.
 * **Comparisons, limitations and open questions:** How the model compares with existing organisational models, its critiques and unresolved trade-offs, the evidence and assumptions behind it, and barriers to adoption.
 * **Future implications and broader interpretations:** The effects of AI and automation on the demand for labour, how the idea might apply beyond organisations, and its relationship to land, money and wider economic reform.
+* **Background:** Other uses of the term Contributionism, and how they differ from the model in this resource.
+* **Resources:** Connections to the related resources, a glossary of the terms used, and sources and further reading.
 
 
 

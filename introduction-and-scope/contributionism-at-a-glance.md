@@ -77,6 +77,16 @@ Contributionism therefore distinguishes economic entitlements from decision-maki
 
 
 
+## **Where the model applies**
+
+Contributionism primarily concerns the internal structure of organisations, from a small professional partnership to a large manufacturing business. Not every mechanism will be appropriate for every organisation.
+
+Organisations exist for different reasons. Some primarily benefit the people who contribute labour or capital; others serve members, external recipients or the public. The model does not require every organisation to maximise profit or distribute financial surpluses to its workers, and it must be applied in a way that respects an organisation’s purpose and legal obligations. Worker participation in a public hospital does not mean that the workers personally own the hospital’s public assets, and donor involvement in a charity does not automatically create transferable ownership interests.
+
+Many of the examples in this resource assume a market economy in which contributors are compensated using money. Some principles could also apply where organisations distribute benefits through shared facilities, housing, membership services, collective provision or non-monetary recognition. A monetary valuation of contributions is one approach among many, not a universal requirement. See [organisational purpose and intended beneficiaries](../choosing-an-organisational-design/organisational-purpose-and-intended-beneficiaries.md) and [Contributionism beyond organisations](../future-implications-and-broader-interpretations/contributionism-beyond-organisations.md).
+
+
+
 ## **What Contributionism does not guarantee**
 
 Temporary rights do not automatically produce fair valuations, competent leadership or a successful organisation. Contributionism still requires practical answers to questions such as:

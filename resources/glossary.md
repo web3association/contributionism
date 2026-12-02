@@ -1,16 +1,14 @@
-# Terminology and other uses of “Contributionism”
+# Glossary
 
 Clear terminology is important because words such as ownership, contribution and compensation can describe several different relationships. This resource uses the following terms.
+
+
 
 ## **Contributionism**
 
 The organisational framework described in this resource: a proposal to connect compensation and governance more systematically to contributions while placing limits on the rights created by historical contributions.
 
-The term has also been used in other resources and proposals. Those uses should not be assumed to describe the same model:
-
-{% content-ref url="other-definitions-and-usage-of-the-term-contributionism.md" %}
-[other-definitions-and-usage-of-the-term-contributionism.md](other-definitions-and-usage-of-the-term-contributionism.md)
-{% endcontent-ref %}
+The term has also been used in other resources and proposals. Those uses should not be assumed to describe the same model. See [other uses of the term Contributionism](../background/other-uses-of-the-term-contributionism.md).
 
 
 

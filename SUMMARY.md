@@ -3,13 +3,11 @@
 * [Overview](README.md)
 * [Foreword and disclaimers](foreword-and-disclaimers.md)
 
-## Introduction and scope
+## Introduction <a href="#introduction-and-scope" id="introduction-and-scope"></a>
 
 * [Contributionism at a glance](introduction-and-scope/contributionism-at-a-glance.md)
-* [What Contributionism covers and what it does not](introduction-and-scope/what-contributionism-covers-and-what-it-does-not.md)
 * [A simple worked example](introduction-and-scope/a-simple-worked-example.md)
-* [Terminology and other uses of “Contributionism”](introduction-and-scope/terminology-and-other-uses-of-contributionism/README.md)
-  * [Other definitions & usage of the term Contributionism](introduction-and-scope/terminology-and-other-uses-of-contributionism/other-definitions-and-usage-of-the-term-contributionism.md)
+* [Common questions](introduction-and-scope/common-questions.md)
 
 ## Reconsidering perpetual ownership
 
@@ -98,3 +96,13 @@
 * [AI, automation and declining demand for labour](future-implications-and-broader-interpretations/ai-automation-and-declining-demand-for-labour.md)
 * [Contributionism beyond organisations](future-implications-and-broader-interpretations/contributionism-beyond-organisations.md)
 * [Relationship to land, money and wider economic reform](future-implications-and-broader-interpretations/relationship-to-land-money-and-wider-economic-reform.md)
+
+## Background
+
+* [Other uses of the term Contributionism](background/other-uses-of-the-term-contributionism.md)
+
+## Resources
+
+* [Connections to related resources](resources/connections-to-related-resources.md)
+* [Glossary](resources/glossary.md)
+* [Sources and further reading](resources/sources-and-further-reading.md)
