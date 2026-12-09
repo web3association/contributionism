@@ -1,3 +1,9 @@
+---
+description: >-
+  How AI and automation could change contribution, attribution and the ownership
+  of productive systems as demand for labour falls.
+---
+
 # AI, automation and declining demand for labour
 
 AI, robotics and other forms of automation may change how organisations create value and how people contribute to them. The scale and timing of these changes remain uncertain. Contributionism can be considered against several possible outcomes rather than assume one inevitable future.

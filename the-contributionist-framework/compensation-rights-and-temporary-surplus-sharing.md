@@ -1,3 +1,9 @@
+---
+description: >-
+  How compensation rights and temporary surplus-sharing work, who is eligible
+  and when distributions are made.
+---
+
 # Compensation rights and temporary surplus-sharing
 
 Compensation rights are entitlements to payment or other agreed benefits.

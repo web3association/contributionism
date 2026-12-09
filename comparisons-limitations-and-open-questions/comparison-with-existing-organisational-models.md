@@ -1,3 +1,9 @@
+---
+description: >-
+  How Contributionism compares with shareholder ownership, cooperatives,
+  employee ownership trusts and steward-ownership.
+---
+
 # Comparison with existing organisational models
 
 Contributionism combines ideas that have precedents in existing organisational arrangements.

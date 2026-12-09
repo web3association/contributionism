@@ -1,3 +1,9 @@
+---
+description: >-
+  How to divide available surplus between obligations, reinvestment and
+  historical and current contributors.
+---
+
 # Allocating surplus and funding reinvestment
 
 An organisation must decide how to use resources remaining after meeting its obligations and maintaining a sustainable operation. Contribution-based compensation approaches do not remove the need to fund future activity.

@@ -1,3 +1,9 @@
+---
+description: >-
+  How joining, leaving, dismissal, retirement, absence and inheritance affect a
+  contributor's compensation and governance rights.
+---
+
 # Joining, leaving, retirement and inheritance
 
 An organisation’s contributors will change over time. Its rules should explain how these changes affect compensation and governance before a particular departure becomes contentious.

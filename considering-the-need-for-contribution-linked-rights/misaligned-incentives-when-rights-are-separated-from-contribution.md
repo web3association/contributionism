@@ -1,3 +1,9 @@
+---
+description: >-
+  The incentives that arise when financial and governance rights are held apart
+  from the people making contributions.
+---
+
 # Misaligned incentives when rights are separated from contribution
 
 Separating ownership from current contribution can create incentives that work against consistent recognition, accurate evaluation and long-term organisational development. These incentives are not the only influences on behaviour. Owners and managers may act responsibly, and market competition can encourage good treatment. Nevertheless, organisational rules should account for conflicts of interest rather than rely on them being overcome voluntarily.

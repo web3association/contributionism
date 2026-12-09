@@ -1,4 +1,10 @@
-# Other definitions & usage of the term Contributionism
+---
+description: >-
+  Other projects and writers that have used the name Contributionism, and how
+  their meanings differ from the one used here.
+---
+
+# Other uses of the term Contributionism
 
 The term Contributionism has already been used a number of times across different resources.
 

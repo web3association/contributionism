@@ -1,3 +1,9 @@
+---
+description: >-
+  The main barriers to adoption, a staged path for voluntary uptake and policy
+  options that could support it.
+---
+
 # Adoption barriers and policy options
 
 Contributionism can develop through voluntary organisational experiments, supporting infrastructure and, potentially, legal reform. These routes should be distinguished.

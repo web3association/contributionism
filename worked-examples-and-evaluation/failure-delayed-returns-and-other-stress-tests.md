@@ -1,3 +1,9 @@
+---
+description: >-
+  Stress tests of the model under no surplus, delayed success, revenue collapse,
+  failure and disputed assessments.
+---
+
 # Failure, delayed returns and other stress tests
 
 A model should be tested under adverse conditions, not only successful ones. Stress tests reveal whether rights remain understandable and whether protections work when interests conflict.

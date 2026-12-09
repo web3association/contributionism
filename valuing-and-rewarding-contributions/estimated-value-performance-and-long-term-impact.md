@@ -1,3 +1,9 @@
+---
+description: >-
+  How labour can be valued at three stages, expected value, observed performance
+  and long-term impact, without rewarding it twice.
+---
+
 # Estimated value, performance and long-term impact
 
 Labour can be evaluated at different stages. A more useful framework would distinguish between expected contribution, observed performance and longer-term impact. These are related perspectives, not necessarily three amounts that should always be added together.

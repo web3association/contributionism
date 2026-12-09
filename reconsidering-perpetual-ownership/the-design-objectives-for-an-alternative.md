@@ -1,3 +1,9 @@
+---
+description: >-
+  The objectives against which Contributionism, or any alternative to perpetual
+  ownership, should be judged.
+---
+
 # The design objectives for an alternative
 
 Contributionism should be evaluated against explicit objectives.

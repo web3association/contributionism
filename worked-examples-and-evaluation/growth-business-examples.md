@@ -1,3 +1,9 @@
+---
+description: >-
+  Examples showing how rapid growth and long development cycles put pressure on
+  contribution-linked rights.
+---
+
 # Growth-business examples
 
 Growth businesses can place particular pressure on contribution-linked systems. Early work may be highly uncertain, while later expansion can rapidly change who contributes and who governs. The examples below illustrate issues to test rather than validated business outcomes.

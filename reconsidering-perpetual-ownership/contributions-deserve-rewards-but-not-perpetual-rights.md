@@ -1,3 +1,9 @@
+---
+description: >-
+  The common arguments for permanent ownership rights, and why each supports a
+  fair reward but not rights that never end.
+---
+
 # Contributions deserve rewards but not perpetual rights
 
 Conventional shares perform useful functions. They can attract capital, share uncertainty, reward early work and protect long-term commitments. Any alternative must address those functions.

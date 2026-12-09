@@ -1,3 +1,9 @@
+---
+description: >-
+  How to choose thresholds, caps and other parameters, test them against unusual
+  cases and keep them in a parameter register.
+---
+
 # Selecting parameters and documenting rules
 
 Contributionist mechanisms often depend on parameters. Examples include eligibility thresholds, participation periods, voting weights and distribution formulas. These parameters should be treated as policy choices requiring justification, not as scientifically established constants.

@@ -1,3 +1,9 @@
+---
+description: >-
+  When consumers or donors should share in governance, who is eligible to vote
+  and how recipients and workers are protected.
+---
+
 # Consumer and donor governed organisations
 
 Some organisations may appropriately give consumers or donors a substantial role in governance. These arrangements should be evaluated according to their purpose, participation structure and decision-making responsibilities. They should not be assumed to require every consumer or donor to vote on every operational matter.

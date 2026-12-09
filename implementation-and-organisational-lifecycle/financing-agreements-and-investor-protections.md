@@ -1,3 +1,9 @@
+---
+description: >-
+  How to match finance instruments to risk, set limits on returns and give
+  investors fair protections.
+---
+
 # Financing agreements and investor protections
 
 Organisations may need external finance or contributions for which immediate payment is unavailable. Contributionism seeks financing arrangements that reward this exposure without automatically creating unlimited, perpetual claims.

@@ -1,3 +1,9 @@
+---
+description: >-
+  Example startup and operating parameters a Contributionist organisation could
+  use.
+---
+
 # Organisation parameter examples
 
 The following is a list of some example parameters that could be used within a contributionist organisation.

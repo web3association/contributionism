@@ -1,3 +1,9 @@
+---
+description: >-
+  Why an organisation should settle its purpose and intended beneficiaries
+  before deciding who receives rights.
+---
+
 # Organisational purpose and intended beneficiaries
 
 Before deciding who receives rights, an organisation should establish why it exists and whom it is intended to benefit.

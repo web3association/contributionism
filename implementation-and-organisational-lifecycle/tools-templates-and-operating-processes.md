@@ -1,3 +1,9 @@
+---
+description: >-
+  The documents, recurring processes and tools, from spreadsheets to dedicated
+  software, needed to run contribution-linked rights.
+---
+
 # Tools, templates and operating processes
 
 Contributionism can be implemented using ordinary organisational tools. The priority is reliable rules and records, not technological complexity.

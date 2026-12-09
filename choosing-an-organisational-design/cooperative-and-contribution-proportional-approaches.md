@@ -1,3 +1,9 @@
+---
+description: >-
+  How shared-benefit and contribution-proportional approaches differ, how they
+  can be combined and what stays common to both.
+---
+
 # Cooperative and contribution-proportional approaches
 
 Organisations can differ in how strongly they emphasise individual contribution measurement, equal participation and shared benefits.

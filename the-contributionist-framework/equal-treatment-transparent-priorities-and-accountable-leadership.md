@@ -1,3 +1,9 @@
+---
+description: >-
+  The three principles that guide contribution-linked rights: equal treatment,
+  transparent priorities and accountable leadership.
+---
+
 # Equal treatment, transparent priorities and accountable leadership
 
 Three principles guide the design of contribution-linked rights:

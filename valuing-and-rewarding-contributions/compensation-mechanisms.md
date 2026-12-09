@@ -1,3 +1,9 @@
+---
+description: >-
+  The compensation mechanisms an organisation can combine, from salaries and
+  bonuses to contribution dividends and capital returns.
+---
+
 # Compensation mechanisms
 
 An organisation can use several compensation mechanisms. The aim is not to adopt all of them, but to select a combination that is understandable, affordable and aligned with its priorities.

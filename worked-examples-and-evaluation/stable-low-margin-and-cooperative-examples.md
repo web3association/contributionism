@@ -1,3 +1,9 @@
+---
+description: >-
+  Examples of restaurants, cooperatives and other organisations with stable or
+  low margins.
+---
+
 # Stable, low-margin and cooperative examples
 
 Not every organisation experiences substantial growth or generates large surpluses. Contributionism must also make sense where current compensation and service quality are more important than exceptional financial returns.

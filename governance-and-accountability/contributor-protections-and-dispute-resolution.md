@@ -1,3 +1,9 @@
+---
+description: >-
+  The rules, information rights, conflict-of-interest controls and appeal routes
+  that protect contributors from unfair treatment.
+---
+
 # Contributor protections and dispute resolution
 
 A contribution-based organisation can still be unfair. People may manipulate records, undervalue less visible work, concentrate voting power or change rules for their own benefit. Contributor protections are therefore part of the operating model, not an optional addition.

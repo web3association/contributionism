@@ -1,3 +1,9 @@
+---
+description: >-
+  The commitments every Contributionist organisation shares, and the choices
+  each organisation can make for itself.
+---
+
 # Core commitments and optional choices
 
 Contributionism addresses two connected organisational problems:

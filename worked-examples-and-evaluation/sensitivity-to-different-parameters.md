@@ -1,3 +1,9 @@
+---
+description: >-
+  How outcomes change when rights duration, risk adjustments, reserves, growth,
+  pay and voting rules are varied.
+---
+
 # Sensitivity to different parameters
 
 An arrangement may appear fair under one set of assumptions and behave very differently when those assumptions change. Sensitivity analysis examines how outcomes respond to different parameters.

@@ -1,3 +1,9 @@
+---
+description: >-
+  How permanent governance rights can keep control with past owners rather than
+  the people contributing now.
+---
+
 # Governance: historical control and current participation
 
 Shares can provide more than financial benefits. They can also give holders authority over an organisation’s leadership and major decisions. Ordinary voting shares commonly have no predetermined expiry date. Their holders may therefore retain influence long after their original contribution or active involvement has ended. Contributionism questions whether historical ownership should automatically provide continuing authority over an organisation whose contributors, activities and circumstances have changed.

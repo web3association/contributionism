@@ -1,3 +1,9 @@
+---
+description: >-
+  How contribution rights are treated in restructuring, sale, dissolution and
+  insolvency, and how avoidance is prevented.
+---
+
 # Restructuring, sale and dissolution
 
 Major organisational changes test whether contribution rights are complete and enforceable.

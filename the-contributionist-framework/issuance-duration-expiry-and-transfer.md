@@ -1,3 +1,9 @@
+---
+description: >-
+  How contribution rights are issued, how long they last, how they expire and
+  whether they can be transferred.
+---
+
 # Issuance, duration, expiry and transfer
 
 A contribution right requires both a fair issuance process and a clear lifecycle. Limiting its duration does not resolve unfairness in who receives it. Issuing it consistently does not resolve problems caused by indefinite continuation. The organisation should therefore document:

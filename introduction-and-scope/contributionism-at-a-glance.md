@@ -1,3 +1,9 @@
+---
+description: >-
+  The problem Contributionism addresses, the response it proposes and where the
+  model applies.
+---
+
 # Contributionism at a glance
 
 Contributionism is a proposed economic model for organisations. It concerns how organisations are owned, governed and how the people who contribute to them are rewarded.

@@ -1,3 +1,9 @@
+---
+description: >-
+  Practical approaches to valuing labour, financial capital, physical assets and
+  intellectual assets.
+---
+
 # Approaches to value each contribution
 
 Contribution valuation helps an organisation decide how to recognise work and resources. This often does not mean discovering an exact, universally correct price for every contribution.

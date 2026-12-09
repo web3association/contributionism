@@ -1,3 +1,9 @@
+---
+description: >-
+  How labour, capital, consumption and donation contributions can each justify
+  different compensation and governance rights.
+---
+
 # Contribution types and eligibility for rights
 
 Contributionism distinguishes contribution relationships because different contributions can justify different compensation and governance arrangements. The central requirement is to make those arrangements explicit and apply them consistently.

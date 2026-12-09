@@ -1,3 +1,9 @@
+---
+description: >-
+  A small organisation followed from its founding through new contributors, a
+  departure and outside investment.
+---
+
 # A simple worked example
 
 A small example can illustrate how contribution-linked rights might operate.

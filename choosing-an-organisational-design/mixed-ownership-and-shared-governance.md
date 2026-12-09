@@ -1,3 +1,9 @@
+---
+description: >-
+  How several groups can share ownership or governance, and how
+  decision-specific authority and separate approvals keep it workable.
+---
+
 # Mixed ownership and shared governance
 
 An organisation may have several groups with legitimate interests in its activities. Workers, consumers, donors, investors and communities can each contribute something important. The challenge is to give those interests appropriate protection without making every decision unnecessarily complex.

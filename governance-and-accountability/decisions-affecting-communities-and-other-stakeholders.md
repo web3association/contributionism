@@ -1,3 +1,9 @@
+---
+description: >-
+  How organisations should take account of communities and other people affected
+  by decisions they do not take part in.
+---
+
 # Decisions affecting communities and other stakeholders
 
 An organisation’s decisions can affect people who do not work for it, invest in it, purchase from it or donate to it. Distinctions are therefore necessary between internal contributor governance and wider responsibilities.

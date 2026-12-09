@@ -1,3 +1,9 @@
+---
+description: >-
+  How governance rights can be separated by eligibility, scope and voting
+  weight, and when restrictions are justified.
+---
+
 # Governance rights and justified differences
 
 Governance rights allow contributors to influence specified decisions. They should be designed around responsibility, relevant interests and accountability rather than issued as an undifferentiated reward.

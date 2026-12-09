@@ -1,3 +1,9 @@
+---
+description: >-
+  How leadership can become hard to challenge and influence can depend on access
+  when contribution creates no say in decisions.
+---
+
 # Governance problems when contribution does not create influence
 
 People can be responsible for operating an organisation without having an established way to influence those who govern it. This can occur even where the organisation’s ownership rights are temporary. The problem is therefore not only how long governance rights last. It is also whether relevant contributions create an appropriate route to decision-making authority.

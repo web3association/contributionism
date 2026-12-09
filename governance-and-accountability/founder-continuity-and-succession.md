@@ -1,3 +1,9 @@
+---
+description: >-
+  How to recognise founders' contributions and protect an organisation's purpose
+  without giving anyone permanent personal control.
+---
+
 # Founder continuity and succession
 
 Founders may bring an initial vision, accept substantial uncertainty and coordinate the contributions needed to establish an organisation. Contributionism can recognise these vital contributions without treating founder status as a permanent entitlement to control.

@@ -1,3 +1,9 @@
+---
+description: >-
+  How leadership contracts make a leader's authority explicit, time-limited and
+  accountable.
+---
+
 # Leadership roles and contracts
 
 Leadership can help an organisation coordinate complex work and make timely decisions. Contributionism seeks to make leadership authority explicit, limited and accountable. A leadership contract or role charter can support this objective.

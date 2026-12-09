@@ -1,3 +1,9 @@
+---
+description: >-
+  Example data models applying Contributionist parameters to a novel product,
+  SaaS, clothing, marketing and restaurant businesses.
+---
+
 # Data modelling examples
 
 The following data models apply some of the contributionist concepts and most of the suggested operating parameters. These models include a simplified example of contribution tables and loans.

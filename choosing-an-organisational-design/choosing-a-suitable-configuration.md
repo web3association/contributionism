@@ -1,3 +1,9 @@
+---
+description: >-
+  A step-by-step way to choose an organisation's ownership, governance,
+  compensation and rights lifecycle from its actual needs.
+---
+
 # Choosing a suitable configuration
 
 An organisation should select its configuration by working through its actual needs rather than beginning with a preferred label. The following process provides a practical starting point.

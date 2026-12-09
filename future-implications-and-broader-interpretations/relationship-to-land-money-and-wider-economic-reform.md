@@ -1,3 +1,9 @@
+---
+description: >-
+  How Contributionism relates to land value taxation, demurrage and other
+  reforms that limit unearned income.
+---
+
 # Relationship to land, money and wider economic reform
 
 A broader interpretation of Contributionism may question financial returns that arise primarily from control of scarce assets rather than continuing personal contribution.

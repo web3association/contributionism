@@ -1,3 +1,9 @@
+---
+description: >-
+  How rewards can come to depend on bargaining power rather than contribution
+  when contributions do not create comparable rights.
+---
+
 # Compensation problems when contributions do not create comparable rights
 
 Shares can provide access to financial benefits that are not available to contributors receiving only fixed compensation. Those benefits can include dividends and increases in share value.

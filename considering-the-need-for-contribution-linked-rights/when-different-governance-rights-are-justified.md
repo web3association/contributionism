@@ -1,3 +1,9 @@
+---
+description: >-
+  When giving some people more or less governance authority is justified, and
+  how narrower rights should be compensated and documented.
+---
+
 # When different governance rights are justified
 
 Equal treatment does not require every contributor to have identical authority over every decision. Some differences in governance rights are reasonable. Others merely preserve an established group’s power. An organisation should be able to explain the distinction.

@@ -1,3 +1,9 @@
+---
+description: >-
+  The strongest objections to Contributionism, from measuring contribution to
+  finance and administrative burden, and what remains unresolved.
+---
+
 # Critiques and unresolved trade-offs
 
 Contributionism addresses genuine organisational questions, but its proposed mechanisms introduce difficulties of their own. A useful critique should identify the strongest version of each concern and explain what remains unresolved. Pointing to problems in conventional ownership is not, by itself, an answer to problems that can exist with Contributionism.

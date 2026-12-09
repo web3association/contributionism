@@ -1,3 +1,9 @@
+---
+description: >-
+  Which parts of Contributionism are ethical commitments, theory or testable
+  predictions, and the research needed to test them.
+---
+
 # Evidence, assumptions and research priorities
 
 Contributionism includes ethical commitments, theoretical arguments and empirical predictions. These should be distinguished so that readers understand what is being proposed, what follows from a model and what has been demonstrated.

@@ -1,3 +1,9 @@
+---
+description: >-
+  How an existing organisation can move to contribution-linked rights while
+  respecting the rights people already hold.
+---
+
 # Converting an existing organisation
 
 An existing organisation may wish to adopt contribution-linked rights, wider participation or limits on enduring ownership claims. Conversion is more difficult than starting with these arrangements because existing rights cannot simply be treated as though they never existed.

@@ -1,3 +1,9 @@
+---
+description: >-
+  Why making rights temporary is not enough on its own, and why compensation and
+  governance each need their own rules.
+---
+
 # Why limiting historical rights is not enough
 
 Contributionism addresses both the duration of rights and the rules through which contributors receive them. An organisation can limit historical ownership without treating new contributions fairly. It can also distribute rights widely while allowing those rights to continue indefinitely. A complete proposal must address both questions:

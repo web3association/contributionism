@@ -1,3 +1,9 @@
+---
+description: >-
+  When and how to review past contributions whose benefits continue long after
+  the work is done.
+---
+
 # Reviewing historical contributions
 
 Some contributions generate benefits long after the original work is complete.

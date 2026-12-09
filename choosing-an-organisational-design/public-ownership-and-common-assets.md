@@ -1,3 +1,9 @@
+---
+description: >-
+  How public and common ownership work alongside worker participation,
+  compensation and separate governance of shared resources.
+---
+
 # Public ownership and common assets
 
 Public ownership and common ownership concern resources whose purpose extends beyond the private benefit of a changing group of contributors.

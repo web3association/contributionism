@@ -1,3 +1,9 @@
+---
+description: >-
+  The useful functions of conventional ownership, such as financing uncertain
+  activity, that an alternative must preserve.
+---
+
 # What conventional ownership gets right
 
 A proposed alternative should explain how it will preserve the useful functions of the arrangement it seeks to change. Conventional equity addresses several genuine organisational problems.

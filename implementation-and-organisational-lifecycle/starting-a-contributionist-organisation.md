@@ -1,3 +1,9 @@
+---
+description: >-
+  How to found a new organisation with contribution-linked rights, from its
+  legal basis and founding agreement to its first rights.
+---
+
 # Starting a Contributionist organisation
 
 A new organisation provides an opportunity to establish contribution-linked arrangements before substantial ownership interests and financial commitments accumulate. However, describing an organisation as Contributionist is not enough. Its agreements, records and operating processes must explain how the model works in practice.

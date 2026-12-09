@@ -1,3 +1,9 @@
+---
+description: >-
+  How direct, delegated and representative decision-making can be combined so
+  contributors decide well without becoming experts in everything.
+---
+
 # Direct, delegated and representative decision-making
 
 Governance should enable informed decisions without requiring every contributor to become an expert in every organisational activity.

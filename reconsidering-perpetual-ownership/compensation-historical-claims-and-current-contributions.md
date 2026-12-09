@@ -1,3 +1,9 @@
+---
+description: >-
+  How perpetual financial claims can over-reward past contributions and limit
+  what recent contributors receive.
+---
+
 # Compensation: historical claims and current contributions
 
 Ordinary shares commonly have no predetermined expiry date. Depending on their terms, they can continue providing financial benefits for as long as they remain outstanding. Those benefits can include dividends, increases in the value of the shares and a residual claim on assets when an organisation is dissolved.

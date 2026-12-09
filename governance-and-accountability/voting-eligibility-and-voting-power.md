@@ -1,3 +1,9 @@
+---
+description: >-
+  Who should be eligible to vote and how voting power can be shared equally, by
+  contribution or in a hybrid of the two.
+---
+
 # Voting eligibility and voting power
 
 A governance system must identify who participates and how their participation affects decisions. Eligibility and voting weight should be designed separately.

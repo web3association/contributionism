@@ -1,3 +1,9 @@
+---
+description: >-
+  How to set fair return expectations for people who accept risk or deferred
+  payment, and why simple multipliers fall short.
+---
+
 # Risk, deferred payment and return expectations
 
 People who accept financial uncertainty may reasonably expect different compensation from people receiving secure, immediate payment. Contributionism recognises this distinction while requiring care in how risk is measured and rewarded.

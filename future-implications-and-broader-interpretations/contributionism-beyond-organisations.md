@@ -1,3 +1,9 @@
+---
+description: >-
+  How the idea of contribution-linked rights might extend beyond organisations
+  to the wider economy, public governance and non-market settings.
+---
+
 # Contributionism beyond organisations
 
 The organisational model described in this resource can be understood as one application of a broader idea: economic arrangements should recognise contribution rather than allow historical asset ownership to determine every future benefit.
