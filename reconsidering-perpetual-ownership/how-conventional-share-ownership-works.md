@@ -1,10 +1,16 @@
+---
+description: >-
+  How companies limited by shares combine limited liability, financial returns
+  and voting rights, why shares rarely expire and how labour fits in.
+---
+
 # How conventional share ownership works
 
 Conventional share ownership provides an established way to finance organisations, distribute financial interests and allocate control. Understanding its useful functions is necessary before evaluating alternatives.
 
 
 
-## **Shares and limited liability**
+## Shares and limited liability
 
 A company limited by shares is a company whose shareholders generally risk the amount they have invested or agreed to pay for their shares, rather than becoming personally responsible for every company debt. Exceptions and specific obligations depend on the jurisdiction and circumstances.
 
@@ -12,7 +18,7 @@ The company ordinarily owns its own assets and enters its own contracts. Shareho
 
 
 
-## **Compensation rights**
+## Compensation rights
 
 Shares can provide holders with financial benefits through:
 
@@ -24,13 +30,13 @@ These benefits are uncertain. A company may never distribute dividends. Its shar
 
 
 
-## **Governance rights**
+## Governance rights
 
 Some shares give holders voting rights over matters such as appointing or removing directors, changes to governing documents or certain major transactions. Share classes can have different rights. Some carry no ordinary voting rights, while others provide enhanced influence. Shareholders generally do not vote directly on every operational decision. Boards, executives and managers perform different roles within a wider system of legal duties and delegated authority.
 
 
 
-## **Why shares often have no expiry date**
+## Why shares often have no expiry date
 
 Ordinary shares commonly have no predetermined expiry date. They can remain outstanding until they are transferred, redeemed, cancelled or affected by restructuring or dissolution.
 
@@ -40,6 +46,6 @@ The focus of the critique is therefore not about every possible company limited 
 
 
 
-## **Labour within conventional companies**
+## Labour within conventional companies
 
 Workers usually receive wages or salaries under employment contracts. They may also receive bonuses, profit-sharing payments, shares, share options or pension contributions and other benefits. However, working for a company does not generally create an automatic entitlement to its residual financial returns or shareholder voting rights. The relationship between contribution and ownership therefore depends substantially on contracts, bargaining power, legislation and decisions by existing owners.

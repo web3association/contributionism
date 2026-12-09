@@ -1,10 +1,16 @@
+---
+description: >-
+  When worker governance is appropriate, how voting eligibility and financial
+  participation work, and how non-voting stakeholders are protected.
+---
+
 # Worker governed organisations
 
 A worker-governed organisation gives people who contribute labour meaningful authority over its direction or operation. Worker governance is a compelling starting point for many organisations because workers often have the most continuous involvement in their activities. However, worker governance and worker ownership are not identical. An organisation can have worker participation while its assets are held by a trust, public body or another legal structure.
 
 
 
-## **Why worker governance can be appropriate**
+## Why worker governance can be appropriate
 
 Workers commonly possess direct knowledge of:
 
@@ -20,7 +26,7 @@ These are potential advantages, not guarantees. Workers can disagree, lack infor
 
 
 
-## **Establishing eligibility**
+## Establishing eligibility
 
 An organisation should define who qualifies as a worker for governance purposes. Questions include:
 
@@ -34,7 +40,7 @@ Eligibility rules should reflect genuine organisational needs. A reasonable onbo
 
 
 
-## **Voting arrangements**
+## Voting arrangements
 
 Worker governance can use several approaches:
 
@@ -48,7 +54,7 @@ The appropriate method depends on the decisions involved. A worker should not ne
 
 
 
-## **Financial participation**
+## Financial participation
 
 Workers may receive salaries, bonuses, shared benefits or temporary compensation rights to benefit from any delayed compensation and future surplus. The financial arrangement should be documented separately from the voting arrangement.
 
@@ -58,7 +64,7 @@ Alternatively, it could use relatively equal compensation while delegating subst
 
 
 
-## **Historical workers**
+## Historical workers
 
 A person who leaves may retain financial rights arising from earlier contributions. That does not necessarily mean retaining ordinary operational voting rights. The organisation should distinguish:
 
@@ -70,7 +76,7 @@ A former worker may need access to relevant financial information or consent rig
 
 
 
-## **Protecting people outside the governing group**
+## Protecting people outside the governing group
 
 Worker governance should not permit current workers to disregard consumers, non-member workers, creditors, service recipients, communities or public obligations.
 
@@ -80,7 +86,7 @@ If a small worker-owner group employs a much larger non-member workforce, the or
 
 
 
-## **When worker governance may be less suitable as the primary model**
+## When worker governance may be less suitable as the primary model
 
 Worker governance may not be the best primary arrangement where:
 
