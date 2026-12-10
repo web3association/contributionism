@@ -10,7 +10,7 @@ Contributionism addresses genuine organisational questions, but its proposed mec
 
 
 
-## **Is contribution value sufficiently measurable?**
+## Is contribution value sufficiently measurable?
 
 Many contributions are jointly produced, difficult to observe or only partly connected to later outcomes. A detailed valuation system may:
 
@@ -24,13 +24,13 @@ Simpler methods can reduce these problems, but they also weaken claims that rewa
 
 
 
-## **Who controls the valuation process?**
+## Who controls the valuation process?
 
 If voting power or compensation depends on contribution scores, the people who determine those scores can exercise substantial influence. A dominant group may:
 
 * Set favourable criteria.
 * Overvalue its own work.
-* Understate others’ contributions.
+* Understate others' contributions.
 * Select sympathetic reviewers.
 * Change the rules before important decisions.
 
@@ -38,13 +38,13 @@ Independent review, appeals and conflict-of-interest controls can help. They als
 
 
 
-## **Does finite exposure justify a capped return?**
+## Does finite exposure justify a capped return?
 
-Contributionism questions unlimited compensation rights arising from a finite original contribution. However, the fact that an investment’s maximum loss is finite does not, by itself, prove that a particular return cap is the correct approach. A conventional investor accepts uncertainty across a range of possible outcomes. Exceptional successes can compensate for numerous failures. An unlimited upside possibility also does not mean an investment has infinite present value. Future returns are uncertain and are normally discounted. The argument for limiting returns therefore requires a normative judgment about what fair compensation rights should look like, not merely the observation that the original investment was finite. The organisation must still explain how its proposed limits preserve sufficient incentives for valuable risk-taking.
+Contributionism questions unlimited compensation rights arising from a finite original contribution. However, the fact that an investment's maximum loss is finite does not, by itself, prove that a particular return cap is the correct approach. A conventional investor accepts uncertainty across a range of possible outcomes. Exceptional successes can compensate for numerous failures. An unlimited upside possibility also does not mean an investment has infinite present value. Future returns are uncertain and are normally discounted. The argument for limiting returns therefore requires a normative judgment about what fair compensation rights should look like, not merely the observation that the original investment was finite. The organisation must still explain how its proposed limits preserve sufficient incentives for valuable risk-taking.
 
 
 
-## **Can temporary rights discourage long-term investment?**
+## Can temporary rights discourage long-term investment?
 
 A contributor whose rights expire soon may prefer immediate distributions over investments that benefit future participants. This can reproduce short-termism in a different form. Possible protections include:
 
@@ -58,7 +58,7 @@ However, longer durations can preserve historical influence for longer. There is
 
 
 
-## **Can organisations obtain enough finance?**
+## Can organisations obtain enough finance?
 
 Investors may be unwilling to provide capital if:
 
@@ -72,7 +72,7 @@ Replacing equity with debt can also increase repayment pressure. Contingent inst
 
 
 
-## **Will contributors accept the administrative burden?**
+## Will contributors accept the administrative burden?
 
 Recording, reviewing and updating contributions requires time. The benefit may be limited where the surplus is small, roles are already well defined, individual attribution is unreliable or existing compensation is broadly accepted. A simple shared-benefit arrangement may be more effective in those settings.
 
@@ -80,7 +80,7 @@ Reflecting on historical contributions can also take time away from running the 
 
 
 
-## **Can current contributors exploit historical contributors?**
+## Can current contributors exploit historical contributors?
 
 Yes. Current participants may:
 
@@ -94,9 +94,9 @@ Temporary rights can make the timing of these actions especially important. Prot
 
 
 
-## **Can historical contributors still dominate?**
+## Can historical contributors still dominate?
 
-Yes. Long durations, large founding allocations, risk multipliers and repeated renewals can preserve concentrated control. An arrangement can be formally temporary while giving one person effective control for most of the organisation’s useful life. Its actual effects should be assessed rather than relying on the fact that governance rights are temporary.
+Yes. Long durations, large founding allocations, risk multipliers and repeated renewals can preserve concentrated control. An arrangement can be formally temporary while giving one person effective control for most of the organisation's useful life. Its actual effects should be assessed rather than relying on the fact that governance rights are temporary.
 
 Contributors could continuously try to game the contribution system to get as much power and influence over an organisation as possible. If a small group is able to gain a governance majority due to their contributions they could try to exploit other contributors or change the rules unfairly in their favour. Governance decisions will need to be well documented and be publicly shared across all contributors that will be impacted by these decisions.
 
@@ -108,19 +108,19 @@ Early contributors could use generous risk multipliers to award themselves exces
 
 
 
-## **Does payment adequately compensate for exclusion from governance?**
+## Does payment adequately compensate for exclusion from governance?
 
 Not necessarily. A contributor may value voice because decisions affect their dignity, safety, professional autonomy or livelihood. An additional financial payment cannot automatically substitute for legal protections or meaningful recourse. Compensation for a narrower governance role may be reasonable in some arrangements, but it should not become a universal justification for excluding workers from every consequential decision.
 
 
 
-## **Does the model create genuine equal opportunity?**
+## Does the model create genuine equal opportunity?
 
 Contribution-based allocation does not eliminate unequal starting conditions. People differ in education, health, care responsibilities, financial security, access to networks, ability to accept risk and bargaining power. A system rewarding measured organisational contribution may reproduce some of those inequalities. It can improve internal treatment without resolving broader inequality.
 
 
 
-## **Is flexibility making the model too broad?**
+## Is flexibility making the model too broad?
 
 Contributionism is not a completed model for organisations. It permits several ownership types, compensation methods and governance systems. That flexibility supports adaptation, but it can make the model difficult to distinguish from a general commitment to fair organisations. A clearer specification is needed to determine:
 
@@ -133,7 +133,7 @@ Without that boundary, almost any organisation could claim alignment by adopting
 
 
 
-## **What remains unresolved?**
+## What remains unresolved?
 
 The most important trade-offs concern:
 

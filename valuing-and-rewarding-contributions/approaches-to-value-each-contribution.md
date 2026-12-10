@@ -16,29 +16,29 @@ Contribution valuation helps an organisation decide how to recognise work and re
 
 **1. Inviting contribution**
 
-* **Identifying** – Identify the contributions the organisation needs now and in the future. Review these regularly as priorities and circumstances change.
-* **Encouraging** – Clearly communicate the organisation’s mission, priorities and rewards to attract the people and resources it needs.
-* **Accepting** – Decide how to select contributors and accept their contributions, using processes suited to the organisation’s needs.
+* **Identifying:** Identify the contributions the organisation needs now and in the future. Review these regularly as priorities and circumstances change.
+* **Encouraging:** Clearly communicate the organisation's mission, priorities and rewards to attract the people and resources it needs.
+* **Accepting:** Decide how to select contributors and accept their contributions, using processes suited to the organisation's needs.
 
 
 
 **2. Measuring contribution**
 
-* **Recording** – Keep records of contributions to support verification, evaluation and future decision-making.
-* **Verifying** – Check that contributions are genuine and accurately recorded, especially when they influence rewards or decision-making rights.
-* **Evaluating** – Assess the quality, impact and value of contributions, using internal comparisons and relevant external examples.
+* **Recording:** Keep records of contributions to support verification, evaluation and future decision-making.
+* **Verifying:** Check that contributions are genuine and accurately recorded, especially when they influence rewards or decision-making rights.
+* **Evaluating:** Assess the quality, impact and value of contributions, using internal comparisons and relevant external examples.
 
 
 
 **3. Rewarding contribution**
 
-* **Paying** – Fairly compensate contributors through appropriate arrangements, such as income, bonuses, dividends or investment returns.
-* **Reflecting** – Review past contributions to recognise their long-term impact and consider additional rewards where appropriate.
-* **Appreciating** – Recognise and celebrate contributions through regular updates, events or other approaches that suit the organisation and its contributors.
+* **Paying:** Fairly compensate contributors through appropriate arrangements, such as income, bonuses, dividends or investment returns.
+* **Reflecting:** Review past contributions to recognise their long-term impact and consider additional rewards where appropriate.
+* **Appreciating:** Recognise and celebrate contributions through regular updates, events or other approaches that suit the organisation and its contributors.
 
 
 
-## **Different meanings of value**
+## Different meanings of value
 
 An organisation may be interested in several different quantities:
 
@@ -53,7 +53,7 @@ These quantities can differ substantially. A useful contribution may have been i
 
 
 
-## **Valuing financial capital**
+## Valuing financial capital
 
 The nominal amount of a financial investment is usually straightforward to record. A £100,000 investment provides £100,000 at the time of transfer. However, the appropriate financial return is not determined by that amount alone. It can depend on timing, repayment conditions, security, probability of loss, opportunity cost, alternative financing options and governance protections.
 
@@ -61,7 +61,7 @@ The amount invested is known. Its eventual impact and the price of its risk are 
 
 
 
-## **Valuing physical assets**
+## Valuing physical assets
 
 Physical assets can be assessed using:
 
@@ -77,7 +77,7 @@ The agreement must distinguish transferring ownership from lending or leasing th
 
 
 
-## **Valuing intellectual assets**
+## Valuing intellectual assets
 
 Intellectual property can be difficult to value before commercial use. Possible approaches include:
 
@@ -91,7 +91,7 @@ Development cost is evidence of effort and resources used, but it is not necessa
 
 
 
-## **Valuing labour**
+## Valuing labour
 
 Labour valuation may consider agreed working time, role requirements, market rates, responsibility, performance or long-term impact.
 
@@ -99,7 +99,7 @@ The full effect of work may take time to become visible. Some effects may never 
 
 
 
-## **Joint production**
+## Joint production
 
 Organisational outcomes often arise from complementary work.
 
@@ -109,7 +109,7 @@ It cannot be assumed that all individual contributions can be independently adde
 
 
 
-## **Selecting a practical method**
+## Selecting a practical method
 
 Possible approaches include:
 
@@ -126,7 +126,7 @@ The method should be sufficiently reliable for its purpose and proportionate to 
 
 
 
-## **Valuation is not an automatic debt**
+## Valuation is not an automatic debt
 
 Recording a contribution value does not necessarily create an obligation to pay that amount. The organisation must separately define how valuation affects:
 

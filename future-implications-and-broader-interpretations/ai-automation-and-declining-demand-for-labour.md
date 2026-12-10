@@ -10,7 +10,7 @@ AI, robotics and other forms of automation may change how organisations create v
 
 
 
-## **Automation can complement or replace work**
+## Automation can complement or replace work
 
 Technology can:
 
@@ -25,7 +25,7 @@ The effect on total labour demand depends on more than technical capability. Cos
 
 
 
-## **Attribution becomes more difficult**
+## Attribution becomes more difficult
 
 An AI-assisted output may depend on:
 
@@ -38,11 +38,11 @@ An AI-assisted output may depend on:
 * Human review.
 * Subsequent implementation.
 
-It may be misleading to attribute the entire result to the person who entered the final instruction. Equally, using an automated tool does not make the operator’s judgment irrelevant. Contribution valuation could examine the actual combination of inputs rather than assuming that visible final actions account for all value.
+It may be misleading to attribute the entire result to the person who entered the final instruction. Equally, using an automated tool does not make the operator's judgment irrelevant. Contribution valuation could examine the actual combination of inputs rather than assuming that visible final actions account for all value.
 
 
 
-## **AI as an evaluation tool**
+## AI as an evaluation tool
 
 AI may help organisations:
 
@@ -65,7 +65,7 @@ An AI-generated contribution score should not be treated as an objective measure
 
 
 
-## **Ownership of automated productive systems**
+## Ownership of automated productive systems
 
 If an organisation becomes highly automated, a relatively small group may control substantial productive capacity. Temporary historical claims may reduce one source of enduring control, but they do not automatically solve the distribution problem.
 
@@ -73,7 +73,7 @@ For example, if current labour becomes the primary basis for governance while ve
 
 
 
-## **The problem of creating work to retain rights**
+## The problem of creating work to retain rights
 
 If rights depend heavily on continuing human activity, participants may have an incentive to preserve unnecessary tasks. An organisation should not require avoidable labour merely to maintain eligibility for benefits or governance. Possible responses include:
 
@@ -87,7 +87,7 @@ These responses change the relationship between contribution and entitlement and
 
 
 
-## **Distribution beyond participating workers**
+## Distribution beyond participating workers
 
 If automation substantially reduces the need for paid labour, organisational compensation reform may become less sufficient as a response to inequality. People outside the remaining workforce may need access to income and essential services through other institutions. Possible policy responses include:
 
@@ -100,7 +100,7 @@ If automation substantially reduces the need for paid labour, organisational com
 
 
 
-## **Meaningful contribution beyond necessity**
+## Meaningful contribution beyond necessity
 
 People may continue collaborating even where survival depends less on paid work. They may contribute to science, art, education, community life, environmental restoration, recreation and open knowledge.
 
@@ -108,7 +108,7 @@ Transparent priorities, accountable leadership and fair recognition can remain u
 
 
 
-## **The main implication**
+## The main implication
 
 AI, robotics and automation progress strengthens the need to distinguish:
 

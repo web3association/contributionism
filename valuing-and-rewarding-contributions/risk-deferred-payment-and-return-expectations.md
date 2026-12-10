@@ -10,12 +10,12 @@ People who accept financial uncertainty may reasonably expect different compensa
 
 
 
-## **Identify what is actually at risk**
+## Identify what is actually at risk
 
 For a capital investor, the exposure might include:
 
 * Some or all of the money invested.
-* Loss in an asset’s value.
+* Loss in an asset's value.
 * Foregone use of an asset.
 * Recovery costs.
 * Delayed access to funds.
@@ -31,7 +31,7 @@ These risks are not identical. A worker who receives their full agreed pay has n
 
 
 
-## **Probability, severity and timing**
+## Probability, severity and timing
 
 Risk assessment should consider:
 
@@ -45,7 +45,7 @@ The probability that an organisation survives is not necessarily the same as the
 
 
 
-## **A simplified probability example**
+## A simplified probability example
 
 Suppose a contributor is exposed to losing £70,000 and has a 90% probability of receiving the entire agreed payout.
 
@@ -57,7 +57,7 @@ This is a simplified expected-value calculation, not a complete recommendation f
 
 
 
-## **Why simple multipliers are limited**
+## Why simple multipliers are limited
 
 Multipliers can help illustrate risk, but practical estimates are uncertain. Additional concerns include:
 
@@ -72,7 +72,7 @@ A nominally appropriate multiplier could still produce an economically unworkabl
 
 
 
-## **Market capacity and affordability**
+## Market capacity and affordability
 
 The organisation should examine whether its plausible future revenue and surplus can support the proposed rewards. A business with a limited addressable market cannot make every early contribution financeable merely by assigning it a large multiplier. The parties may instead need to:
 
@@ -87,7 +87,7 @@ Personal enthusiasm can justify voluntarily accepting lower returns. It should n
 
 
 
-## **Risk is not the same as complexity**
+## Risk is not the same as complexity
 
 A technically complex organisation is not necessarily financially riskier than a simple one.
 
@@ -97,17 +97,17 @@ Scoring both factors can be useful, but combining them into one multiplier requi
 
 
 
-## **Setting terms in advance**
+## Setting terms in advance
 
 Where possible, risk-related terms should be agreed before the outcome is known.
 
-Retrospectively declaring a successful project “extremely risky” can allow insiders to award themselves excessive claims.
+Retrospectively declaring a successful project "extremely risky" can allow insiders to award themselves excessive claims.
 
 Later adjustments may be appropriate when genuinely new information emerges, but the process should be protected against self-serving changes.
 
 
 
-## **Legal and personal safeguards**
+## Legal and personal safeguards
 
 Deferred wages and similar arrangements are subject to employment and other legal requirements.
 

@@ -6,11 +6,11 @@ description: >-
 
 # Governance problems when contribution does not create influence
 
-People can be responsible for operating an organisation without having an established way to influence those who govern it. This can occur even where the organisation’s ownership rights are temporary. The problem is therefore not only how long governance rights last. It is also whether relevant contributions create an appropriate route to decision-making authority.
+People can be responsible for operating an organisation without having an established way to influence those who govern it. This can occur even where the organisation's ownership rights are temporary. The problem is therefore not only how long governance rights last. It is also whether relevant contributions create an appropriate route to decision-making authority.
 
 
 
-## **Leadership can become difficult to challenge**
+## Leadership can become difficult to challenge
 
 In conventional corporate governance, shareholders generally influence board appointments, and the board oversees executive leadership. Workers without relevant voting or representation rights may have little authority over that process. Leadership can remain in place even when current contributors believe it is:
 
@@ -18,13 +18,13 @@ In conventional corporate governance, shareholders generally influence board app
 * Ignoring operational problems.
 * Damaging workplace culture.
 * Failing to invest in the future.
-* Acting against the organisation’s stated priorities.
+* Acting against the organisation's stated priorities.
 
 Workers may attempt to persuade leaders informally, organise collectively or leave. These options can be important, but they are not the same as an established governance mechanism.
 
 
 
-## **Stagnation can continue despite changes in contribution**
+## Stagnation can continue despite changes in contribution
 
 An organisation may develop new activities, recruit different expertise and become dependent on a different group of people. Without contribution-linked eligibility, those changes need not affect who controls leadership selection.
 
@@ -32,7 +32,7 @@ The organisation can therefore become less responsive to the knowledge and prefe
 
 
 
-## **Influence depends on access and goodwill**
+## Influence depends on access and goodwill
 
 A worker may be heard because they have a good relationship with a founder or manager. Another worker with equally relevant knowledge may have less access. Informal influence can therefore depend on:
 
@@ -46,9 +46,9 @@ These factors do not necessarily identify the people with the most relevant know
 
 
 
-## **Leaving is not an adequate answer to every disagreement**
+## Leaving is not an adequate answer to every disagreement
 
-A contributor may support most of an organisation’s activities while wanting to change a particular policy or leader. Starting a new organisation can be a disproportionate response. It may also be impractical where the existing organisation depends on:
+A contributor may support most of an organisation's activities while wanting to change a particular policy or leader. Starting a new organisation can be a disproportionate response. It may also be impractical where the existing organisation depends on:
 
 * Large infrastructure.
 * Network effects.
@@ -61,7 +61,7 @@ A credible internal route to change can allow contributors to improve an organis
 
 
 
-## **Existing decision-makers may resist sharing authority**
+## Existing decision-makers may resist sharing authority
 
 Giving new contributors governance rights can reduce the relative influence of existing rights holders. Those holders may therefore have an incentive to issue only as much authority as is necessary to recruit or retain people. This creates a conflict between:
 
@@ -72,7 +72,7 @@ Contribution-linked eligibility rules can reduce that conflict by establishing t
 
 
 
-## **Financial fairness does not remove every need for voice**
+## Financial fairness does not remove every need for voice
 
 An organisation might provide generous compensation while excluding workers from decisions affecting their work. That may still create problems concerning:
 
@@ -88,7 +88,7 @@ Additional compensation does not automatically resolve these concerns. The relev
 
 
 
-## **Contributor governance is not unrestricted worker control**
+## Contributor governance is not unrestricted worker control
 
 Workers do not necessarily have exclusive authority over every decision. Consumers, recipients, investors, communities and public bodies may also have legitimate interests. Contributionism can help with connecting authority to the decisions being made. For example:
 
@@ -101,7 +101,7 @@ The objective is justified and accountable authority, not an assumption that one
 
 
 
-## **The Contributionist response**
+## The Contributionist response
 
 An organisation should establish routes through which relevant contributors can:
 

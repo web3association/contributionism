@@ -10,18 +10,18 @@ Separating ownership from current contribution can create incentives that work a
 
 
 
-## **Incentives to limit financial participation**
+## Incentives to limit financial participation
 
 Existing owners benefit from an organisation attracting capable contributors. They may also benefit financially from providing no more compensation or ownership than is needed to recruit and retain those contributors. The result can be a tension between:
 
-* Rewarding contribution according to the organisation’s stated principles.
+* Rewarding contribution according to the organisation's stated principles.
 * Preserving the returns of existing rights holders.
 
 A contributor may generate substantial value without having a corresponding claim if they lack the bargaining power to demand one. Contribution-linked rules make the basis of compensation more explicit and reduce reliance on individual negotiation.
 
 
 
-## **Incentives to limit governance participation**
+## Incentives to limit governance participation
 
 Existing decision-makers may value worker knowledge while resisting formal rights that would make their own authority contestable. They may favour consultation that can be ignored over participation that creates enforceable influence. Consultation can be useful, but contributors should understand the difference between:
 
@@ -30,13 +30,13 @@ Existing decision-makers may value worker knowledge while resisting formal right
 * Having a vote.
 * Having approval or consent authority.
 
-Describing all four as “participation” can obscure meaningful differences in power.
+Describing all four as "participation" can obscure meaningful differences in power.
 
 
 
-## **Weak incentives to create contributor-controlled evidence**
+## Weak incentives to create contributor-controlled evidence
 
-Organisations already have reasons to assess performance. They need to allocate work, identify problems and retain capable people. However, they may have less incentive to create transparent, verifiable and portable records that strengthen a contributor’s independent bargaining position. Such records could help people:
+Organisations already have reasons to assess performance. They need to allocate work, identify problems and retain capable people. However, they may have less incentive to create transparent, verifiable and portable records that strengthen a contributor's independent bargaining position. Such records could help people:
 
 * Demonstrate their achievements.
 * Identify inconsistent compensation.
@@ -47,7 +47,7 @@ Where the benefits primarily accrue to contributors while the organisation bears
 
 
 
-## **Incentives can favour short-term financial outcomes**
+## Incentives can favour short-term financial outcomes
 
 Owners and executives may face pressure to improve near-term financial results. Depending on their incentives, this can encourage:
 
@@ -61,7 +61,7 @@ Practices such as outsourcing or share repurchases are not inherently harmful. T
 
 
 
-## **Lack of shared benefit can weaken support for improvement**
+## Lack of shared benefit can weaken support for improvement
 
 Workers may resist an innovation if its main consequences are job loss or increased workload while the financial benefit goes to owners. That response may be rational from their perspective. A contribution-linked organisation could improve alignment through:
 
@@ -75,7 +75,7 @@ However, contributor ownership does not automatically remove resistance to chang
 
 
 
-## **Better rights can improve incentives, but they require safeguards**
+## Better rights can improve incentives, but they require safeguards
 
 Giving contributors a stake in outcomes can support better alignment. It can also create new incentives to:
 

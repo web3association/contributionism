@@ -12,7 +12,7 @@ Contributionism does not require every organisation to have the same purpose. An
 
 
 
-## **Three separate questions**
+## Three separate questions
 
 Organisational design should distinguish three questions:
 
@@ -32,7 +32,7 @@ Confusing purpose, ownership and governance can lead to unsuitable recommendatio
 
 
 
-## **Contributor-benefit organisations**
+## Contributor-benefit organisations
 
 A contributor-benefit organisation primarily exists to benefit people or organisations that supply the labour or capital needed to create and sustain it. Examples can include:
 
@@ -50,7 +50,7 @@ These organisations can still provide substantial benefits to consumers and comm
 
 
 
-## **Member-benefit organisations**
+## Member-benefit organisations
 
 A member-benefit organisation primarily serves people who formally belong to it. Examples include:
 
@@ -59,16 +59,16 @@ A member-benefit organisation primarily serves people who formally belong to it.
 * Trade unions.
 * Consumer cooperatives.
 * Credit unions and mutual societies.
-* Residents’ and community associations.
+* Residents' and community associations.
 * Membership-based cultural, religious or political organisations.
 
-Membership may require fees, purchases or participation. However, benefits are organised around membership rather than necessarily being proportional to the market value of each member’s contribution.
+Membership may require fees, purchases or participation. However, benefits are organised around membership rather than necessarily being proportional to the market value of each member's contribution.
 
 This distinction matters when considering voting rights. One member, one vote can reflect a membership relationship without implying that every member contributes an identical economic amount.
 
 
 
-## **Public-benefit organisations**
+## Public-benefit organisations
 
 In the classification used here, a public-benefit organisation operates under public authority to serve a population or fulfil public responsibilities. Examples include:
 
@@ -84,13 +84,13 @@ Their governing mandate is not simply an agreement among current workers. Worker
 
 
 
-## **Recipient-benefit organisations**
+## Recipient-benefit organisations
 
 A recipient-benefit organisation primarily serves people, communities or causes outside the organisation. Examples include:
 
 * Poverty-relief, homelessness and food-support charities
 * Health, disability and social-care organisations
-* Children’s, youth and older-person support organisations
+* Children's, youth and older-person support organisations
 * Refugee, humanitarian and disaster-relief organisations
 * Educational, scholarship and employment-support charities
 * Community development and housing organisations
@@ -100,7 +100,7 @@ Workers and donors help sustain the organisation, but they are not necessarily i
 
 
 
-## **Using the classification**
+## Using the classification
 
 These categories are analytical tools, not universal legal definitions.
 

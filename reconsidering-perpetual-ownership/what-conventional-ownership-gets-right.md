@@ -10,7 +10,7 @@ A proposed alternative should explain how it will preserve the useful functions 
 
 
 
-## **Financing uncertain activity**
+## Financing uncertain activity
 
 A new organisation may need to spend money before it can earn revenue.
 
@@ -24,7 +24,7 @@ A Contributionist financing model must address the same uncertainty rather than 
 
 
 
-## **Sharing gains and losses**
+## Sharing gains and losses
 
 Equity exposes investors to both upside and downside. Fixed or capped financial claims behave differently. A capped return may be sufficient for some investments but unattractive for others, particularly where many failures must be offset by a small number of exceptional successes.
 
@@ -32,17 +32,17 @@ This does not mean that perpetual equity is necessary. It establishes a problem 
 
 
 
-## **Rewarding contributions before their value is known**
+## Rewarding contributions before their value is known
 
 An organisation may not know the future value of a product, invention or founding team.
 
-Equity provides a relatively simple way to share later outcomes without trying to establish every contributor’s final value in advance.
+Equity provides a relatively simple way to share later outcomes without trying to establish every contributor's final value in advance.
 
 Contributionism also recognises uncertain and delayed value. Its challenge is to create workable limits without requiring unrealistically precise predictions.
 
 
 
-## **Protecting long-term commitments**
+## Protecting long-term commitments
 
 Investors and founders may accept sacrifices because they expect agreed rights to survive changes in leadership or membership.
 
@@ -54,11 +54,11 @@ The expiry of a right should follow the agreed arrangement instead of being a co
 
 
 
-## **Transferability and liquidity**
+## Transferability and liquidity
 
 Transferable shares allow investors to leave without necessarily withdrawing capital from the company.
 
-A sale between investors can provide liquidity while leaving the organisation’s assets intact.
+A sale between investors can provide liquidity while leaving the organisation's assets intact.
 
 Restricting transfer may protect contributor alignment, but it can also make an investment less attractive or leave people unable to access the value of their claims.
 
@@ -66,7 +66,7 @@ Temporary instruments therefore need explicit transfer and liquidity arrangement
 
 
 
-## **Scalable governance**
+## Scalable governance
 
 Shareholder governance can operate through boards and management rather than requiring every investor to participate in daily decisions.
 
@@ -76,7 +76,7 @@ Contributionism can preserve delegation while changing who appoints leaders, how
 
 
 
-## **Recognising entrepreneurship accurately**
+## Recognising entrepreneurship accurately
 
 Starting an organisation involves more than registering a legal entity.
 
@@ -88,7 +88,7 @@ The Contributionist position is not that founding work is trivial. It is that fo
 
 
 
-## **The standard for an alternative**
+## The standard for an alternative
 
 A credible alternative should seek to improve contribution alignment while retaining:
 

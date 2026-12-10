@@ -12,7 +12,7 @@ This example is deliberately simplified. It demonstrates the distinction between
 
 
 
-## **Starting the organisation**
+## Starting the organisation
 
 Alice starts a design organisation in year one. She receives an agreed salary for her work. In addition, the organisation records a temporary right for her to participate in future surplus distributions. For simplicity, a full year of eligible work creates **100 contribution units**.
 
@@ -20,24 +20,24 @@ Each annual allocation remains active during the year in which it is issued and 
 
 
 
-## **A second contributor joins**
+## A second contributor joins
 
 Bob joins at the beginning of year two. Alice and Bob both complete a full year of eligible work and each receives 100 additional contribution units. Alice now has 200 active units:
 
 * 100 from year one.
 * 100 from year two.
 
-Bob has 100 active units from year two. If the organisation makes a distributable surplus payment at the end of year two, the agreed formula allocates two thirds to Alive and one third to Bob. This reflects the organisation’s chosen method of recognising recent historical contributions. It does not claim that Alice necessarily created exactly twice as much economic value as Bob. An organisation could use a different allocation method, including differentiated contribution values or equal shared benefits.
+Bob has 100 active units from year two. If the organisation makes a distributable surplus payment at the end of year two, the agreed formula allocates two thirds to Alive and one third to Bob. This reflects the organisation's chosen method of recognising recent historical contributions. It does not claim that Alice necessarily created exactly twice as much economic value as Bob. An organisation could use a different allocation method, including differentiated contribution values or equal shared benefits.
 
 
 
-## **Alice leaves**
+## Alice leaves
 
 Alice leaves at the end of year two. Bob continues working through subsequent years.
 
 Alice stops receiving new contribution units, but her existing units remain active until their original expiry dates.
 
-| **Year-end**                         | **Alice’s active units** | **Bob’s active units** |
+| **Year-end**                         | **Alice's active units** | **Bob's active units** |
 | ------------------------------------ | ------------------------ | ---------------------- |
 | Year 1                               | 100                      | 0                      |
 | Year 2                               | 200                      | 100                    |
@@ -45,11 +45,11 @@ Alice stops receiving new contribution units, but her existing units remain acti
 | Year 4, before year-two units expire | 100                      | 300                    |
 | Year 5                               | 0                        | 300                    |
 
-The table assumes distributions occur immediately before the relevant year-end expiry and that Bob continues receiving 100 units each year. Alice can therefore continue benefiting from her historical work for a limited period after leaving. Her original contributions do not create a claim on every future year of the organisation’s success.
+The table assumes distributions occur immediately before the relevant year-end expiry and that Bob continues receiving 100 units each year. Alice can therefore continue benefiting from her historical work for a limited period after leaving. Her original contributions do not create a claim on every future year of the organisation's success.
 
 
 
-## **Governance is handled separately**
+## Governance is handled separately
 
 The organisation uses one eligible active worker, one vote for ordinary governance decisions. Alice participates while she is an active worker. After leaving, she no longer votes on ordinary operational decisions.
 
@@ -61,27 +61,27 @@ More consequential changes affecting outstanding rights could require additional
 
 
 
-## **An investor provides capital**
+## An investor provides capital
 
 Suppose an investor lends the organisation £20,000 under an agreement providing total scheduled repayments of £24,000.
 
-The investor’s compensation is the agreed repayment, subject to the organisation’s ability to pay and the terms of the contract. The investor does not automatically receive a perpetual share of future profits.
+The investor's compensation is the agreed repayment, subject to the organisation's ability to pay and the terms of the contract. The investor does not automatically receive a perpetual share of future profits.
 
 The agreement might also contain protective conditions, such as restrictions on taking additional debt or selling essential assets. These protections need not give the investor authority over every organisational decision.
 
-The example assumes the investor’s agreed financial return is represented by the loan rather than by labour participation units. Whether particular capital arrangements should also participate in surplus distributions is a design question that the organisation must settle explicitly.
+The example assumes the investor's agreed financial return is represented by the loan rather than by labour participation units. Whether particular capital arrangements should also participate in surplus distributions is a design question that the organisation must settle explicitly.
 
 
 
-## **What happens if there is no surplus?**
+## What happens if there is no surplus?
 
 Contribution units do not guarantee that a surplus will exist. If the organisation cannot lawfully and sustainably make a distribution, no payment is made under that contingent participation mechanism.
 
-This is different from an earned salary or a loan repayment that has become legally due. Those obligations cannot simply be treated as optional surplus distributions. Likewise, the expiry of Alice’s future participation units would not automatically cancel a payment that is still owed to her.
+This is different from an earned salary or a loan repayment that has become legally due. Those obligations cannot simply be treated as optional surplus distributions. Likewise, the expiry of Alice's future participation units would not automatically cancel a payment that is still owed to her.
 
 
 
-## **What the example demonstrates**
+## What the example demonstrates
 
 The arrangement separates four things that are often bundled together:
 

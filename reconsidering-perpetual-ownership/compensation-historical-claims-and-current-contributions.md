@@ -12,9 +12,9 @@ This continuity can reward contributions whose value takes time to emerge. Howev
 
 
 
-## **Historical claims can limit financial participation for recent contributors**
+## Historical claims can limit financial participation for recent contributors
 
-An organisation’s later success may depend heavily on people who were not involved when its shares were issued. These contributors may:
+An organisation's later success may depend heavily on people who were not involved when its shares were issued. These contributors may:
 
 * Develop new products.
 * Improve existing services.
@@ -23,17 +23,17 @@ An organisation’s later success may depend heavily on people who were not invo
 * Resolve major operational problems.
 * Create new sources of revenue.
 
-However, their contributions do not ordinarily create an automatic entitlement to a share of the organisation’s future financial success. If substantial financial rights remain with historical shareholders, current contributors may receive their agreed wages while most residual financial benefits continue flowing to existing owners.
+However, their contributions do not ordinarily create an automatic entitlement to a share of the organisation's future financial success. If substantial financial rights remain with historical shareholders, current contributors may receive their agreed wages while most residual financial benefits continue flowing to existing owners.
 
-The concern is not necessarily that the number of shares keeps increasing. It is that historical claims can remain dominant even as the people and activities responsible for the organisation’s success change.
+The concern is not necessarily that the number of shares keeps increasing. It is that historical claims can remain dominant even as the people and activities responsible for the organisation's success change.
 
 If every new contribution is instead rewarded with additional perpetual shares, a different allocation problem arises: historical and recent claims accumulate without any built-in endpoint. The organisation must continually decide how much ownership to issue and how existing holders will be diluted.
 
-Contributionism proposes that recognising new contributions should be a normal feature of the organisation’s rules, rather than depending entirely on existing owners agreeing to surrender part of their financial position.
+Contributionism proposes that recognising new contributions should be a normal feature of the organisation's rules, rather than depending entirely on existing owners agreeing to surrender part of their financial position.
 
 
 
-## **Historical contributions can become disproportionately rewarded**
+## Historical contributions can become disproportionately rewarded
 
 Early contributions can be exceptionally important. A founder may establish the organisation, an investor may provide essential financing, or a worker may develop a product before its value is apparent. Substantial and delayed rewards can therefore be justified.
 
@@ -48,7 +48,7 @@ From a Contributionist perspective, a reward that was initially justified by con
 
 
 
-## **Inheritance can transfer continuing financial benefits without a new contribution**
+## Inheritance can transfer continuing financial benefits without a new contribution
 
 Shares can pass to someone who did not make the original contribution and who may have no involvement in the organisation. The recipient can then receive dividends or benefit from increases in share value without making a new contribution to the organisation.
 
@@ -61,7 +61,7 @@ Contributionism questions the second arrangement because it allows the separatio
 
 
 
-## **Comparable contributions can receive different financial treatment**
+## Comparable contributions can receive different financial treatment
 
 Two people may provide similarly valuable contributions but receive very different rights. An early worker might receive shares, while a later worker receives only a salary. A founder may receive a large ownership allocation, while another person later makes a transformative contribution without receiving comparable participation.
 
@@ -69,7 +69,7 @@ Differences in risk, timing and responsibility can justify different rewards. Ho
 
 
 
-## **Weak financial participation can discourage additional contribution**
+## Weak financial participation can discourage additional contribution
 
 Workers may become less willing to provide exceptional effort when they believe that the financial gains will primarily benefit people who are no longer involved. Possible consequences include:
 
@@ -85,7 +85,7 @@ Starting a competing organisation may then become a route to financial participa
 
 
 
-## **The Contributionist response**
+## The Contributionist response
 
 Contributionism proposes that organisations establish consistent rules for recognising eligible contributions and place defined limits on the financial rights those contributions create.
 

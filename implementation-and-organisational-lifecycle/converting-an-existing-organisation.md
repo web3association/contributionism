@@ -10,15 +10,15 @@ An existing organisation may wish to adopt contribution-linked rights, wider par
 
 
 
-## **Respect existing rights**
+## Respect existing rights
 
-Shareholders, workers, lenders and other parties may hold enforceable rights. A voluntary conversion must identify those rights and establish how they will be treated. Contributionism’s critique of perpetual ownership does not, by itself, create legal authority to cancel shares or reduce contractual entitlements.
+Shareholders, workers, lenders and other parties may hold enforceable rights. A voluntary conversion must identify those rights and establish how they will be treated. Contributionism's critique of perpetual ownership does not, by itself, create legal authority to cancel shares or reduce contractual entitlements.
 
 The current value of an ownership interest may also differ substantially from the amount originally invested. A conversion proposal should not assume that reimbursing the original investment is equivalent to purchasing the existing interest.
 
 
 
-## **Audit the current structure**
+## Audit the current structure
 
 Before designing a transition, document:
 
@@ -37,7 +37,7 @@ This establishes which changes are possible and whose consent may be needed.
 
 
 
-## **Possible transition routes**
+## Possible transition routes
 
 Several routes may be considered, depending on the legal setting.
 
@@ -65,11 +65,11 @@ Such an organisation should describe itself as a partial or transitional impleme
 
 **New activities under a different structure**
 
-A new subsidiary, project or organisation may adopt contribution-linked arrangements. Transfers of assets, opportunities or staff must respect the duties and rights associated with the existing organisation. Creating a new entity doesn’t mean that the value can be stripped away from existing claimants.
+A new subsidiary, project or organisation may adopt contribution-linked arrangements. Transfers of assets, opportunities or staff must respect the duties and rights associated with the existing organisation. Creating a new entity doesn't mean that the value can be stripped away from existing claimants.
 
 
 
-## **Valuing the transition**
+## Valuing the transition
 
 A conversion may require independent valuation. Relevant considerations include:
 
@@ -85,7 +85,7 @@ The fairness of a negotiated conversion cannot be assessed solely by reference t
 
 
 
-## **Recognising historical contributions**
+## Recognising historical contributions
 
 Existing contribution records may be incomplete. The organisation may need a practical method for recognising prior work without attempting to reconstruct every action over several decades. Possible approaches include:
 
@@ -99,7 +99,7 @@ The chosen method should acknowledge its limitations.
 
 
 
-## **Avoid disadvantaging later contributors**
+## Avoid disadvantaging later contributors
 
 A conversion can burden future contributors if its financing consumes most future surplus for many years. The organisation should model:
 
@@ -114,7 +114,7 @@ Existing owners, current workers and future contributors have different interest
 
 
 
-## **Communicating the outcome**
+## Communicating the outcome
 
 The final transition agreement should make clear:
 

@@ -12,7 +12,7 @@ Historical review helps an organisation recognise those effects without allowing
 
 
 
-## **The purpose of historical review**
+## The purpose of historical review
 
 A review may help the organisation:
 
@@ -27,7 +27,7 @@ Not every review needs to result in additional payment. Recognition, learning an
 
 
 
-## **Which contributions should be reviewed?**
+## Which contributions should be reviewed?
 
 An organisation may focus on contributions that are more substantial, difficult to evaluate initially, associated with long development periods, clearly connected to later outcomes or subject to an agreed review commitment.
 
@@ -35,7 +35,7 @@ Routine work need not be repeatedly re-evaluated when doing so would add little 
 
 
 
-## **Review timing**
+## Review timing
 
 Possible approaches include annual reviews, reviews at major milestones, reviews before a significant distribution, reviews after commercial launch or reviews when new evidence becomes available.
 
@@ -43,7 +43,7 @@ Waiting until money becomes available may reduce administrative costs, but exces
 
 
 
-## **Distinguish origin from continued development**
+## Distinguish origin from continued development
 
 An initial idea may be important, but later work may be essential to its success. A historical review should consider the original contribution and subsequent improvements alongside the details about implementation, maintenance, distribution and supporting organisational infrastructure.
 
@@ -51,19 +51,19 @@ It should not assume that being first creates ownership of every later result.
 
 
 
-## **Existing rights and retrospective recognition**
+## Existing rights and retrospective recognition
 
 If an agreement already specifies how later impact affects compensation, the review should follow that agreement.
 
 If it does not, the organisation may choose to make an additional award. That award should be authorised through a fair process and assessed against other obligations.
 
-A retrospective award should not silently rewrite every other contributor’s existing rights.
+A retrospective award should not silently rewrite every other contributor's existing rights.
 
 
 
-## **Expired rights**
+## Expired rights
 
-A difficult question arises when a contribution’s importance becomes more clear after their rights have expired. Possible responses include:
+A difficult question arises when a contribution's importance becomes more clear after their rights have expired. Possible responses include:
 
 * No additional financial entitlement, under a clearly disclosed fixed-term arrangement.
 * A discretionary exceptional award.
@@ -74,7 +74,7 @@ The organisation should decide in advance whether any such process exists. Routi
 
 
 
-## **Review independence**
+## Review independence
 
 People with substantial claims should not have unrestricted authority to determine their own historical importance. Safeguards may include:
 
@@ -86,6 +86,6 @@ People with substantial claims should not have unrestricted authority to determi
 
 
 
-## **Learning without perpetual reopening**
+## Learning without perpetual reopening
 
 Historical review should not mean that every past compensation decision remains permanently unsettled. The organisation needs a balance between correcting meaningful errors and providing finality. Clear review windows and defined grounds for reopening decisions can help maintain that balance.

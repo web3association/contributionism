@@ -10,7 +10,7 @@ A model should be tested under adverse conditions, not only successful ones. Str
 
 
 
-## **Test 1: No surplus before expiry**
+## Test 1: No surplus before expiry
 
 An organisation issues three-year duration compensation rights but generates no distributable surplus during that period. Questions that can follow:
 
@@ -25,13 +25,13 @@ A contingent right can legitimately produce no payment, but it should not have b
 
 
 
-## **Test 2: Success immediately after expiry**
+## Test 2: Success immediately after expiry
 
 A major product becomes profitable shortly after early rights expire. This tests the balance between contractual certainty and retrospective fairness. The organisation should apply its disclosed late-impact policy rather than inventing a rule to favour whichever group currently controls the vote.
 
 
 
-## **Test 3: Deliberate postponement**
+## Test 3: Deliberate postponement
 
 Current controllers could retain resources until historical rights expire, then distribute them to themselves. Potential safeguards to this problem include:
 
@@ -46,7 +46,7 @@ A fixed expiry date without anti-avoidance protections can create strong incenti
 
 
 
-## **Test 4: Revenue collapse**
+## Test 4: Revenue collapse
 
 Revenue falls by half while compensation and financing obligations remain. The model will want to show:
 
@@ -61,15 +61,15 @@ Participation units cannot absorb a cash shortfall unless the underlying agreeme
 
 
 
-## **Test 5: Failure before loan repayment**
+## Test 5: Failure before loan repayment
 
 The organisation closes with insufficient assets to repay all claims. The model should apply plausible legal priorities and recovery assumptions. It should not automatically distribute remaining assets according to contribution units if creditors have superior claims.
 
 
 
-## **Test 6: A disputed contribution assessment**
+## Test 6: A disputed contribution assessment
 
-A contributor’s valuation is reduced shortly before a distribution or election. The test should examine:
+A contributor's valuation is reduced shortly before a distribution or election. The test should examine:
 
 * Evidence.
 * Decision-maker conflicts.
@@ -82,15 +82,15 @@ The process must be usable before the disputed decision becomes irreversible.
 
 
 
-## **Test 7: Departure before payment**
+## Test 7: Departure before payment
 
-A worker leaves after completing a contribution period but before distribution. The outcome should follow the agreement, not the current group’s preference. The model should also test dismissal immediately before a threshold or vesting date.
+A worker leaves after completing a contribution period but before distribution. The outcome should follow the agreement, not the current group's preference. The model should also test dismissal immediately before a threshold or vesting date.
 
 
 
-## **Test 8: A dominant contributor**
+## Test 8: A dominant contributor
 
-One person’s contribution score gives them a governing majority. Questions include:
+One person's contribution score gives them a governing majority. Questions include:
 
 * Can they set their own compensation?
 * Can they appoint every reviewer?
@@ -102,7 +102,7 @@ Temporary dominance can still be harmful.
 
 
 
-## **Test 9: Acquisition or asset transfer**
+## Test 9: Acquisition or asset transfer
 
 An attractive sale offer arrives shortly before rights expire. The model should identify:
 
@@ -115,7 +115,7 @@ An attractive sale offer arrives shortly before rights expire. The model should 
 
 
 
-## **Recording the result**
+## Recording the result
 
 Each stress test should state:
 

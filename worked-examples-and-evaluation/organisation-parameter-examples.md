@@ -12,7 +12,7 @@ These operating and startup parameters could be useful for setting up an organis
 
 
 
-## **Startup parameters**
+## Startup parameters
 
 
 
@@ -60,11 +60,11 @@ The startup paid income reward multiplier takes the risk and complexity scores a
 
 _Suggestion: Scored out of 10_, calculated by taking the risk + complexity values and multiplying by 0.5.
 
-The startup unpaid income multiplier is used for the same reasons as the paid income multiplier, however the value is increased to account for the higher risk that contributors take on when they aren’t paid by the organisation in the early stages. This is the riskiest time for someone to contribute to an organisation and not be paid as it is more likely at this stage that they never get paid for their contribution.
+The startup unpaid income multiplier is used for the same reasons as the paid income multiplier, however the value is increased to account for the higher risk that contributors take on when they aren't paid by the organisation in the early stages. This is the riskiest time for someone to contribute to an organisation and not be paid as it is more likely at this stage that they never get paid for their contribution.
 
 
 
-## **Organisation parameters**
+## Organisation parameters
 
 
 
@@ -86,7 +86,7 @@ The dividend to bonus ratio is used to ensure that historical contribution effor
 
 _Suggestion:_ 1.1
 
-A general unpaid income multiplier can help to ensure that anyone who doesn’t receive full compensation for their contributions would be awarded with a larger amount of compensation in the future. The multiplier could be applied once or yearly. The multiplier amount could be determined in a number of ways such as using a simple percentage amount or based on the current market rates for lending and borrowing capital.
+A general unpaid income multiplier can help to ensure that anyone who doesn't receive full compensation for their contributions would be awarded with a larger amount of compensation in the future. The multiplier could be applied once or yearly. The multiplier amount could be determined in a number of ways such as using a simple percentage amount or based on the current market rates for lending and borrowing capital.
 
 
 

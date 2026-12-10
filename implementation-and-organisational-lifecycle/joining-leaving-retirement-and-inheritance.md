@@ -6,11 +6,11 @@ description: >-
 
 # Joining, leaving, retirement and inheritance
 
-An organisation’s contributors will change over time. Its rules should explain how these changes affect compensation and governance before a particular departure becomes contentious.
+An organisation's contributors will change over time. Its rules should explain how these changes affect compensation and governance before a particular departure becomes contentious.
 
 
 
-## **Joining**
+## Joining
 
 A prospective contributor should receive information about:
 
@@ -27,31 +27,31 @@ This information helps the person understand both current benefits and obligatio
 
 
 
-## **Onboarding and eligibility**
+## Onboarding and eligibility
 
 A new contributor may need an onboarding period before voting on some matters. Any waiting period should be proportionate and clearly defined. The organisation should not use repeated temporary contracts or membership delays to obtain ongoing labour while permanently withholding participation in governance or compensation rights.
 
 
 
-## **Voluntary departure**
+## Voluntary departure
 
 Leaving normally ends eligibility for new rights based on future work. It should not automatically cancel earned pay, accrued distributions, existing financial claims or temporary participation rights that were agreed to survive departure. The agreement should identify which rights continue and for how long.
 
 
 
-## **Dismissal**
+## Dismissal
 
 Dismissal creates a particular risk of opportunism. An organisation might otherwise remove a contributor shortly before a bonus, eligibility threshold or distribution date. The rules should distinguish between the end of employment or participation, any allegations of misconduct, financial claims, governance eligibility and any lawful forfeiture provisions. A dismissal decision should not itself determine that all historical contributions have lost their value.
 
 
 
-## **Retirement**
+## Retirement
 
 A retiring contributor may stop ordinary work while retaining accrued compensation, temporary compensation, governance and pension rights. Retirement should not automatically create permanent governance authority. Equally, the organisation should not rely on short participation windows as a substitute for appropriate retirement provision.
 
 
 
-## **Temporary absence**
+## Temporary absence
 
 The organisation should address illness, parental leave, disability-related absence and other approved interruptions. Questions include:
 
@@ -65,7 +65,7 @@ These are different questions and need not have the same answer. Applicable empl
 
 
 
-## **Death and inheritance**
+## Death and inheritance
 
 Financial and governance rights should be treated separately. An estate may inherit amounts already owed, a transferable financial claim and any remaining temporary governance and compensation rights, if permitted.
 
@@ -73,13 +73,13 @@ Inheritance should not automatically restart the term of the right. Governance a
 
 
 
-## **Incapacity**
+## Incapacity
 
 Temporary or permanent incapacity may require an authorised representative to act for a contributor. The organisation should establish how representation is verified while respecting privacy and legal requirements. This differs from transferring the right to an unrelated buyer.
 
 
 
-## **Departure statement**
+## Departure statement
 
 A departing contributor should receive a statement identifying:
 

@@ -14,7 +14,7 @@ Comparisons should therefore focus on specific features rather than treating Con
 
 
 
-## **Dimensions for comparison**
+## Dimensions for comparison
 
 Useful questions include:
 
@@ -32,7 +32,7 @@ An organisation may resemble Contributionism on some dimensions while differing 
 
 
 
-## **Conventional shareholder ownership**
+## Conventional shareholder ownership
 
 Conventional share ownership can provide enduring financial and governance rights. Its strengths can include:
 
@@ -50,7 +50,7 @@ This does not mean conventional companies cannot adopt contribution-related mech
 
 
 
-## **Worker cooperatives**
+## Worker cooperatives
 
 Worker cooperatives commonly connect membership and governance to work within the organisation. Many use one member, one vote and distribute benefits according to rules established by their members. Potential similarities with Contributionism include:
 
@@ -64,9 +64,9 @@ Differences depend on the cooperative. Some cooperatives use relatively equal co
 
 
 
-## **Multi-stakeholder cooperatives**
+## Multi-stakeholder cooperatives
 
-Multi-stakeholder cooperatives can include workers, consumers, producers or other groups in membership and governance. They provide existing examples of how organisations can divide authority among groups with different interests. They are particularly relevant to Contributionism’s discussion of mixed governance. Possible lessons include:
+Multi-stakeholder cooperatives can include workers, consumers, producers or other groups in membership and governance. They provide existing examples of how organisations can divide authority among groups with different interests. They are particularly relevant to Contributionism's discussion of mixed governance. Possible lessons include:
 
 * Separate representation.
 * Group-specific voting.
@@ -79,7 +79,7 @@ Their existence also demonstrates why mixed participation should not be dismisse
 
 
 
-## **Employee ownership trusts**
+## Employee ownership trusts
 
 Employee ownership trusts hold ownership interests for the benefit of employees under a trust structure. The details vary by jurisdiction and arrangement. Potential advantages include:
 
@@ -98,7 +98,7 @@ A trust may own enduring shares while individual employees do not personally hol
 
 
 
-## **Steward-ownership arrangements**
+## Steward-ownership arrangements
 
 Steward-ownership arrangements generally seek to preserve organisational purpose and separate control from unrestricted private financial extraction. Depending on the structure, they may involve restrictions on selling control, limits on financial returns, governance by people connected to the organisation and protections on assets or purpose.
 
@@ -106,7 +106,7 @@ These features can overlap with Contributionist objectives. However, steward-own
 
 
 
-## **Profit-sharing and gainsharing**
+## Profit-sharing and gainsharing
 
 Profit-sharing connects part of worker compensation to organisational results. Gainsharing commonly rewards improvements against specified operational measures. These arrangements can strengthen the connection between contribution and reward without changing legal ownership. Their limitations can include:
 
@@ -120,19 +120,19 @@ A robust contractual profit-sharing scheme may nevertheless implement a signific
 
 
 
-## **Redeemable and limited-return instruments**
+## Redeemable and limited-return instruments
 
-Existing financial arrangements can help with providing redemption, capped returns, fixed terms, revenue-linked payments and limited voting rights. These instruments demonstrate that financial participation need not always take the form of ordinary perpetual equity. However, an instrument’s label does not establish its actual economic effect. A redeemable instrument may not be redeemed automatically. A capped claim may remain outstanding indefinitely. Default interest may alter the effective limit. The full terms matter.
+Existing financial arrangements can help with providing redemption, capped returns, fixed terms, revenue-linked payments and limited voting rights. These instruments demonstrate that financial participation need not always take the form of ordinary perpetual equity. However, an instrument's label does not establish its actual economic effect. A redeemable instrument may not be redeemed automatically. A capped claim may remain outstanding indefinitely. Default interest may alter the effective limit. The full terms matter.
 
 
 
-## **Dynamic equity models**
+## Dynamic equity models
 
 Dynamic equity models adjust allocations as people contribute labour, money or other resources. They can be useful where early contributions are uncertain and fixed founding percentages would become inaccurate. Their relationship to Contributionism depends on what happens later. Some models use contribution tracking to determine an eventual permanent equity allocation. That improves initial allocation but does not necessarily limit the duration of historical claims. Contributionism adds a separate question: Should the resulting financial and governance rights continue indefinitely, or should they remain responsive to later contributions?
 
 
 
-## **Summary comparison**
+## Summary comparison
 
 | **Arrangement**               | **Main connection to Contributionism**                       | **Main question to examine**                                         |
 | ----------------------------- | ------------------------------------------------------------ | -------------------------------------------------------------------- |
@@ -147,6 +147,6 @@ Dynamic equity models adjust allocations as people contribute labour, money or o
 
 
 
-## **What is distinctive?**
+## What is distinctive?
 
-Contributionism’s most distinctive commitment is not one specific instrument. It is the proposal that organisations should continually examine the relationship between contribution, compensation and authority, rather than allowing an original ownership allocation to settle that relationship indefinitely. Whether this combination produces better outcomes in practice remains a question for implementation and results to provide further evidence.
+Contributionism's most distinctive commitment is not one specific instrument. It is the proposal that organisations should continually examine the relationship between contribution, compensation and authority, rather than allowing an original ownership allocation to settle that relationship indefinitely. Whether this combination produces better outcomes in practice remains a question for implementation and results to provide further evidence.

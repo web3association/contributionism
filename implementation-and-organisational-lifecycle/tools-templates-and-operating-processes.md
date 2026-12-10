@@ -10,7 +10,7 @@ Contributionism can be implemented using ordinary organisational tools. The prio
 
 
 
-## **A practical documentation set**
+## A practical documentation set
 
 An organisation may use the following templates.
 
@@ -79,7 +79,7 @@ Summarises the rights and obligations remaining when someone leaves.
 
 
 
-## **A recurring operating cycle**
+## A recurring operating cycle
 
 A typical cycle might include:
 
@@ -97,7 +97,7 @@ The timing can be monthly, quarterly, annually or linked to milestones. Not ever
 
 
 
-## **Spreadsheets**
+## Spreadsheets
 
 Spreadsheets can be sufficient for a small organisation. Useful safeguards include:
 
@@ -113,7 +113,7 @@ A spreadsheet should not silently change historical rights when a parameter is e
 
 
 
-## **Dedicated software**
+## Dedicated software
 
 As complexity grows, software may provide:
 
@@ -129,13 +129,13 @@ Software should support the agreed rules rather than introduce hidden assumption
 
 
 
-## **Automation and AI**
+## Automation and AI
 
 Automation can reduce repetitive work. AI may assist with summarising contribution evidence or identifying inconsistencies, but its output should not be treated as an authoritative valuation. Potential problems include bias, missing context, inaccurate attribution, overweighting measurable outputs, inability to explain a decision and exposure of confidential information. People should be able to challenge consequential automated assessments.
 
 
 
-## **Blockchain and smart contracts**
+## Blockchain and smart contracts
 
 A blockchain may help record transactions or execute defined payment rules. However, it does not establish:
 
@@ -149,7 +149,7 @@ Automated execution can make errors harder to correct. Upgrade, pause and disput
 
 
 
-## **Administrative proportionality**
+## Administrative proportionality
 
 Tools should be evaluated against their cost. Useful questions include:
 

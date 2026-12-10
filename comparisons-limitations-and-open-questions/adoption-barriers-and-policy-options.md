@@ -12,13 +12,13 @@ An organisation does not need an economy-wide transformation before testing clea
 
 
 
-## **Barrier: existing owners may not wish to convert**
+## Barrier: existing owners may not wish to convert
 
 Existing owners may reasonably expect compensation for giving up valuable interests. A conversion can therefore require negotiation, valuation, financing, tax planning, consent and a credible transition plan. The proposal should not assume that voluntary conversion will be attractive to every owner. New organisations may be a more practical starting point for testing the full arrangement.
 
 
 
-## **Barrier: legal uncertainty**
+## Barrier: legal uncertainty
 
 Participants may be reluctant to adopt unfamiliar rights where their classification is unclear. Questions may concern:
 
@@ -34,7 +34,7 @@ Legal clarity can be as important as software.
 
 
 
-## **Barrier: unfamiliar administration**
+## Barrier: unfamiliar administration
 
 Accountants, payroll providers, lawyers and governance advisers may lack established processes for the proposed instruments. Useful supporting work can include:
 
@@ -49,7 +49,7 @@ Templates should be adapted to local law rather than presented as universally va
 
 
 
-## **Barrier: contributor uncertainty**
+## Barrier: contributor uncertainty
 
 Prospective contributors may find unfamiliar rights difficult to compare with ordinary wages, shares or bonuses. Clear statements should explain:
 
@@ -65,7 +65,7 @@ Complexity can reduce informed consent even where the underlying intention is fa
 
 
 
-## **A staged adoption path**
+## A staged adoption path
 
 A practical development path could proceed through several stages.
 
@@ -109,13 +109,13 @@ The stages may overlap, but large-scale promotion should not substitute for reso
 
 
 
-## **Existing cooperatives and employee-owned organisations**
+## Existing cooperatives and employee-owned organisations
 
 These organisations may provide useful environments for testing contribution records, temporary compensation rights or revised governance arrangements. However, they should not be treated as incomplete versions of Contributionism. Some may already achieve the relevant objectives through different mechanisms and may have little reason to adopt additional complexity.
 
 
 
-## **Conventional businesses**
+## Conventional businesses
 
 A conventional company may adopt selected mechanisms, including:
 
@@ -129,7 +129,7 @@ Such changes can be valuable even without complete conversion. Descriptions shou
 
 
 
-## **Digital and Web3 organisations**
+## Digital and Web3 organisations
 
 Digital organisations may find it easier to record some transactions and operate distributed governance. They may therefore provide useful experimental settings. However:
 
@@ -143,7 +143,7 @@ No technology makes an organisation Contributionist by itself.
 
 
 
-## **Possible legal reforms**
+## Possible legal reforms
 
 Depending on evidence and jurisdiction, reforms might support:
 
@@ -159,7 +159,7 @@ These are possible policy areas, not a complete legislative programme.
 
 
 
-## **Mandatory issuance of rights**
+## Mandatory issuance of rights
 
 A legal requirement that all qualifying labour or capital contributions receive additional financial participation would be a substantial policy change. It would require answers to questions such as:
 
@@ -175,7 +175,7 @@ The desirability of broad distribution of compensation right does not remove the
 
 
 
-## **Voluntary identity and verification**
+## Voluntary identity and verification
 
 If organisations use the Contributionist label, readers should be able to determine what it means. A future verification framework could distinguish:
 

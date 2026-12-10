@@ -12,7 +12,7 @@ Land and money are two important areas of discussion which are related to the te
 
 
 
-## **Land and location value**
+## Land and location value
 
 Land has characteristics that differ from produced goods. Its location cannot generally be reproduced, and part of its value may arise from public infrastructure, nearby economic activity, population growth, legal permissions and community development.
 
@@ -20,7 +20,7 @@ A landowner may benefit from these changes without personally creating them. Thi
 
 
 
-## **Henry George and land value taxation**
+## Henry George and land value taxation
 
 Henry George is associated with the argument that the value of land, distinguished from improvements produced through labour and capital, provides a suitable basis for public revenue.
 
@@ -34,13 +34,13 @@ A land value tax aims to tax the unimproved or site value of land rather than bu
 
 
 
-## **Relationship to the organisational model**
+## Relationship to the organisational model
 
-An organisation may operate on rented land or in a leased building. Contributionism’s internal rights framework does not, by itself, determine whether those rental payments are fair or whether land should be taxed differently.
+An organisation may operate on rented land or in a leased building. Contributionism's internal rights framework does not, by itself, determine whether those rental payments are fair or whether land should be taxed differently.
 
 
 
-## **Money and financial returns**
+## Money and financial returns
 
 Money enables exchange, saving and the coordination of activity over time. Financial returns can reflect several factors, including time, inflation, credit risk, liquidity, administrative cost, financial services, market power and legal privilege.
 
@@ -48,13 +48,13 @@ A loan secured by collateral is not necessarily risk-free. Collateral may fall i
 
 
 
-## **Silvio Gesell and demurrage**
+## Silvio Gesell and demurrage
 
 Silvio Gesell is associated with proposals for money subject to a holding charge, often described as demurrage. Such proposals seek to change incentives associated with holding money rather than spending or investing it. A holding charge on money is different from an income tax, a wealth tax or a general prohibition on interest. It should not be assumed that a holding charge automatically removes every source of financial income or improves all economic outcomes.
 
 
 
-## **Relationship to Contributionist finance**
+## Relationship to Contributionist finance
 
 The organisational model allows compensation for providing capital and accepting uncertainty. A broader criticism of interest therefore needs to explain which returns remain legitimate and which are considered excessive or extractive. Possible distinctions include:
 
@@ -68,13 +68,13 @@ Those distinctions require explicit reasoning as many forms of capital income wi
 
 
 
-## **Inheritance**
+## Inheritance
 
 Inheritance can transfer accumulated personal savings, property, outstanding contractual claims, organisational control and claims on future income. These transfers raise different issues. The organisational proposal primarily questions automatic, enduring authority and financial participation arising from historical ownership. It does not necessarily imply cancelling accrued payments or prohibiting every transfer of personal wealth. A broader inheritance policy would require its own objectives and treatment of family provision, public revenue, equality and existing commitments.
 
 
 
-## **A connected but separate reform agenda**
+## A connected but separate reform agenda
 
 Land reform, monetary reform and organisational reform can interact. For example:
 
@@ -87,7 +87,7 @@ Nevertheless, each policy requires independent evaluation. A weakness in one mon
 
 
 
-## **The broader objective**
+## The broader objective
 
 A broader Contributionist project could seek an economy in which:
 

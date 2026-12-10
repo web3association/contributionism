@@ -12,15 +12,15 @@ The problem is not simply that shareholders sometimes receive large returns. It 
 
 
 
-## **Comparable contributions can receive different financial treatment**
+## Comparable contributions can receive different financial treatment
 
-Two people may provide similar skills, effort and value while receiving different opportunities to benefit from the organisation’s success. One may receive ownership because they joined early, negotiated from a stronger position or were selected by existing owners. Another may receive only a salary. Differences in risk, responsibility and timing can justify different rewards. However, the justification should be identifiable.
+Two people may provide similar skills, effort and value while receiving different opportunities to benefit from the organisation's success. One may receive ownership because they joined early, negotiated from a stronger position or were selected by existing owners. Another may receive only a salary. Differences in risk, responsibility and timing can justify different rewards. However, the justification should be identifiable.
 
 Contributionism questions arrangements in which comparable contributions receive fundamentally different financial treatment simply because one person already belongs to the ownership group.
 
 
 
-## **Differences in compensation can grow with success**
+## Differences in compensation can grow with success
 
 A salary-only contributor and a shareholder may initially receive similar total compensation. If the organisation becomes highly successful, their outcomes can diverge substantially. The shareholder may benefit from dividends and share appreciation, while the other contributor receives no additional entitlement, even where their work contributed materially to that success.
 
@@ -28,7 +28,7 @@ This divergence is not inevitable. The organisation may fail, remain unprofitabl
 
 
 
-## **Reward can depend more on bargaining power than contribution**
+## Reward can depend more on bargaining power than contribution
 
 Compensation is influenced by the alternatives available to each person. A contributor with scarce skills, savings or competing offers may negotiate meaningful financial participation. Another person providing valuable work may lack the same bargaining position. As a result, financial outcomes can reflect:
 
@@ -42,7 +42,7 @@ These factors are not always reliable measures of contribution. Contributionism 
 
 
 
-## **Exceptional work may not create an entitlement to exceptional recognition**
+## Exceptional work may not create an entitlement to exceptional recognition
 
 A worker may make an unusually valuable contribution without having an agreed claim on the resulting benefit. For example, they might:
 
@@ -56,9 +56,9 @@ The organisation may reward that work, but the contributor can remain dependent 
 
 
 
-## **Weak financial participation can discourage additional effort**
+## Weak financial participation can discourage additional effort
 
-If contributors believe that additional effort mainly increases other people’s financial returns, they may have less incentive to provide that effort. Possible consequences include:
+If contributors believe that additional effort mainly increases other people's financial returns, they may have less incentive to provide that effort. Possible consequences include:
 
 * Lower engagement.
 * Reduced willingness to propose improvements.
@@ -70,9 +70,9 @@ Financial incentives are not the only motivation for work. Purpose, autonomy, re
 
 
 
-## **Contributors may leave to obtain rights elsewhere**
+## Contributors may leave to obtain rights elsewhere
 
-A worker may prefer the organisation’s product, colleagues and mission while objecting to its compensation structure. If there is no realistic route to financial participation, leaving to establish another organisation may become the only practical alternative. That can require duplicating:
+A worker may prefer the organisation's product, colleagues and mission while objecting to its compensation structure. If there is no realistic route to financial participation, leaving to establish another organisation may become the only practical alternative. That can require duplicating:
 
 * Equipment.
 * Administration.
@@ -81,11 +81,11 @@ A worker may prefer the organisation’s product, colleagues and mission while o
 * Supply relationships.
 * Physical infrastructure.
 
-Competition can produce innovation, resilience and better services. The concern is not competition itself. It is avoidable duplication driven primarily by an organisation’s unwillingness to provide contributors with a fair route to financial participation.
+Competition can produce innovation, resilience and better services. The concern is not competition itself. It is avoidable duplication driven primarily by an organisation's unwillingness to provide contributors with a fair route to financial participation.
 
 
 
-## **Dependence on goodwill creates uncertainty**
+## Dependence on goodwill creates uncertainty
 
 An owner may voluntarily recognise valuable work through bonuses or ownership grants. However, discretionary generosity can change with:
 
@@ -99,7 +99,7 @@ A contributor may therefore have little confidence that similar work will receiv
 
 
 
-## **The Contributionist response**
+## The Contributionist response
 
 Contributionism proposes consistent compensation arrangements for comparable contributions. Where temporary surplus-sharing is adopted, eligibility should arise under agreed rules rather than depend on repeated discretionary grants. Those rules should explain:
 

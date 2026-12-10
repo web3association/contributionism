@@ -10,7 +10,7 @@ Not every organisation experiences substantial growth or generates large surplus
 
 
 
-## **Example A: A low-margin restaurant**
+## Example A: A low-margin restaurant
 
 Consider a restaurant with five workers. After paying operating costs, agreed compensation, taxes and necessary reserves, it has no distributable surplus in its first two years.
 
@@ -20,13 +20,13 @@ The quality of current pay, scheduling, working conditions and governance may ma
 
 
 
-## **A later modest distribution**
+## A later modest distribution
 
 Suppose the restaurant later has £12,000 available under its distribution policy. If all five workers hold equal eligible participation, each receives £2,400. Alternatively, an agreed approach could use some resources for additional paid leave, improved equipment, training or shared benefits. The organisation must distinguish a collectively selected benefit from an individual payment already owed. An existing individual entitlement cannot automatically be redirected simply because a majority prefers another use.
 
 
 
-## **Example B: A professional cooperative**
+## Example B: A professional cooperative
 
 A professional cooperative may prioritise:
 
@@ -40,7 +40,7 @@ It might assess contributions using role commitments and working time rather tha
 
 
 
-## **Example C: A maintenance-intensive organisation**
+## Example C: A maintenance-intensive organisation
 
 A stable organisation may need substantial annual spending on equipment replacement or infrastructure. Accounting profit or revenue growth may create the impression that large distributions are possible, while the actual cash requirement for maintaining operations is high. Its model should include:
 
@@ -55,7 +55,7 @@ Otherwise temporary rights may appear generous on paper while rarely producing p
 
 
 
-## **Example D: A member facility**
+## Example D: A member facility
 
 A community sports facility may rely mainly on membership fees, with a small amount of paid administration and substantial voluntary help. It may use:
 
@@ -69,7 +69,7 @@ In such an organisation, contribution recognition is primarily about fair partic
 
 
 
-## **What these examples reveal**
+## What these examples reveal
 
 A model focused only on high-growth success would miss important organisational realities. For stable and low-margin organisations, evaluation should examine:
 

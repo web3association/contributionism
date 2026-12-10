@@ -10,7 +10,7 @@ Contributionist mechanisms often depend on parameters. Examples include eligibil
 
 
 
-## **Categories of parameters**
+## Categories of parameters
 
 An organisation may need to specify:
 
@@ -66,7 +66,7 @@ An organisation may need to specify:
 
 
 
-## **Begin with the purpose of each parameter**
+## Begin with the purpose of each parameter
 
 Before choosing a number, state what it is intended to achieve. For example:
 
@@ -79,7 +79,7 @@ The organisation should then examine whether the parameter actually serves that 
 
 
 
-## **Avoid unsupported precision**
+## Avoid unsupported precision
 
 A formula that multiplies a risk score by a complexity score can produce an exact number without producing an accurate valuation. If scores are used, document:
 
@@ -94,7 +94,7 @@ Illustrative parameters in a model should not automatically become contractual p
 
 
 
-## **Test boundaries and unusual cases**
+## Test boundaries and unusual cases
 
 A formula should produce understandable results when:
 
@@ -111,7 +111,7 @@ These cases should be handled explicitly.
 
 
 
-## **Use worked examples**
+## Use worked examples
 
 Each important formula should have a plain-language explanation and at least one example. For a capped payment, the example should show:
 
@@ -124,7 +124,7 @@ For an expiry rule, it should show whether the final distribution occurs before 
 
 
 
-## **Maintain a parameter register**
+## Maintain a parameter register
 
 A parameter register can include:
 
@@ -142,7 +142,7 @@ This makes changes traceable.
 
 
 
-## **Version control**
+## Version control
 
 The organisation should preserve the rules that applied when a right was issued. If the participation duration changes from three years to five years, the system must identify whether that change affects:
 
@@ -154,6 +154,6 @@ The answer should not depend on whichever version of the spreadsheet is currentl
 
 
 
-## **Review without opportunism**
+## Review without opportunism
 
-Review can improve future arrangements. However, people approaching expiry should not be able to extend their own rights automatically, and current participants should not be able to shorten others’ rights merely to increase their own distributions. Material changes require appropriate protections.
+Review can improve future arrangements. However, people approaching expiry should not be able to extend their own rights automatically, and current participants should not be able to shorten others' rights merely to increase their own distributions. Material changes require appropriate protections.

@@ -6,11 +6,11 @@ description: >-
 
 # When different governance rights are justified
 
-Equal treatment does not require every contributor to have identical authority over every decision. Some differences in governance rights are reasonable. Others merely preserve an established group’s power. An organisation should be able to explain the distinction.
+Equal treatment does not require every contributor to have identical authority over every decision. Some differences in governance rights are reasonable. Others merely preserve an established group's power. An organisation should be able to explain the distinction.
 
 
 
-## **Start with the decision, not the person’s status**
+## Start with the decision, not the person's status
 
 The first question should be:
 
@@ -20,7 +20,7 @@ This is more useful than asking whether a particular person should receive all g
 
 
 
-## **Possible reasons for differentiated authority**
+## Possible reasons for differentiated authority
 
 Differences may be justified by:
 
@@ -37,7 +37,7 @@ The scope of the authority should correspond to the reason. A valid reason for c
 
 
 
-## **Family organisations and creative groups**
+## Family organisations and creative groups
 
 A family-operated business may seek continuity of expertise and identity.
 
@@ -55,7 +55,7 @@ This allows continuity without treating all non-core contributors as having no l
 
 
 
-## **Delegation is different from exclusion**
+## Delegation is different from exclusion
 
 An eligible contributor may prefer to delegate decisions to an elected leader. That is different from never having a right to influence who receives the authority or how it is reviewed.
 
@@ -63,7 +63,7 @@ Likewise, not wanting to vote frequently does not necessarily mean consenting to
 
 
 
-## **Compensation for narrower governance rights**
+## Compensation for narrower governance rights
 
 Some contributors may prefer greater financial compensation and fewer governance responsibilities. An organisation may offer such an arrangement where lawful and appropriate. However:
 
@@ -77,7 +77,7 @@ There is no established universal percentage that fairly compensates for reduced
 
 
 
-## **Documenting an exclusion**
+## Documenting an exclusion
 
 Where an otherwise relevant contributor does not receive a particular governance right, the organisation should state:
 
@@ -88,17 +88,17 @@ Where an otherwise relevant contributor does not receive a particular governance
 5. The protections available to the excluded contributor.
 6. How the arrangement can be reviewed.
 
-A general statement that “the founders prefer control” is not equivalent to a decision-specific rationale.
+A general statement that "the founders prefer control" is not equivalent to a decision-specific rationale.
 
 
 
-## **Reviewing the rationale**
+## Reviewing the rationale
 
-Circumstances change. A restriction appropriate during an initial development phase may become unnecessary once the organisation is established. A seasonal worker may become a long-term contributor. A specialist responsibility may disappear. A founder’s initial mandate may be completed. Governance differences should therefore be reviewable rather than automatically becoming permanent features.
+Circumstances change. A restriction appropriate during an initial development phase may become unnecessary once the organisation is established. A seasonal worker may become a long-term contributor. A specialist responsibility may disappear. A founder's initial mandate may be completed. Governance differences should therefore be reviewable rather than automatically becoming permanent features.
 
 
 
-## **The intended standard**
+## The intended standard
 
 Contributionism should favour appropriate participation while allowing justified differences. The standard is not:
 

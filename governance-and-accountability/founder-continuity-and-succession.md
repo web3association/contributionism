@@ -10,7 +10,7 @@ Founders may bring an initial vision, accept substantial uncertainty and coordin
 
 
 
-## **Founding contributions**
+## Founding contributions
 
 Founding a new organisation can involve:
 
@@ -23,16 +23,16 @@ Founding a new organisation can involve:
 * Accepting reduced or deferred compensation.
 * Coordinating uncertain work.
 
-These contributions should be recorded and evaluated according to the organisation’s rules. Registering the organisation is only one small part of this activity.
+These contributions should be recorded and evaluated according to the organisation's rules. Registering the organisation is only one small part of this activity.
 
 
 
-## **The case for continuity**
+## The case for continuity
 
 A founder may reasonably want enough time and authority to execute an agreed plan. Without some continuity, later contributors could redirect the organisation before the original approach has been properly tested. A founding leadership arrangement can establish:
 
 * The intended development phase.
-* The founder’s responsibilities.
+* The founder's responsibilities.
 * Decision-making authority.
 * Financial limits.
 * Milestones.
@@ -43,7 +43,7 @@ This can provide clarity to both founders and later contributors.
 
 
 
-## **The limits of founder protection**
+## The limits of founder protection
 
 Continuity should not become immunity from accountability. Even during a founding term, the organisation needs protection against:
 
@@ -57,9 +57,9 @@ A long initial term should have an identifiable justification. Disclosure alone 
 
 
 
-## **Protecting purpose without permanent personal control**
+## Protecting purpose without permanent personal control
 
-Sometimes the underlying concern is preserving an organisation’s mission rather than preserving one person’s authority. Possible mechanisms could include:
+Sometimes the underlying concern is preserving an organisation's mission rather than preserving one person's authority. Possible mechanisms could include:
 
 * A clearly stated purpose.
 * Reserved decisions.
@@ -72,7 +72,7 @@ These mechanisms can protect continuity without giving a founder unrestricted co
 
 
 
-## **Family businesses**
+## Family businesses
 
 A family-operated organisation may wish to preserve accumulated expertise, relationships and identity. However, family membership is not itself evidence of contribution. A succession arrangement should distinguish:
 
@@ -82,19 +82,19 @@ A family-operated organisation may wish to preserve accumulated expertise, relat
 * Leadership competence.
 * Authority over the organisation.
 
-A family member may become a leader through a transparent process. Their parent’s contribution should not automatically become an unlimited source of personal governance entitlement. Seasonal and non-family workers should still receive clear compensation and appropriate protections.
+A family member may become a leader through a transparent process. Their parent's contribution should not automatically become an unlimited source of personal governance entitlement. Seasonal and non-family workers should still receive clear compensation and appropriate protections.
 
 
 
-## **Specialist and creative organisations**
+## Specialist and creative organisations
 
-A band, architectural practice or artistic collective may preserve creative authority among particular contributors. This can be justified where creative direction is central to the organisation’s identity.
+A band, architectural practice or artistic collective may preserve creative authority among particular contributors. This can be justified where creative direction is central to the organisation's identity.
 
 The scope should remain specific. Artistic control does not necessarily justify unilateral authority over every employment condition or financial claim.
 
 
 
-## **Succession planning**
+## Succession planning
 
 The organisation should prepare for planned retirement, unexpected incapacity, death, resignation, removal and changes in the skills required.
 
@@ -104,8 +104,8 @@ Historical financial rights should be handled separately from appointment to a l
 
 
 
-## **The intended outcome**
+## The intended outcome
 
 Founders should be able to receive substantial recognition, compensation and a credible opportunity to execute their vision.
 
-Those protections should arise from defined contributions and agreements, not from an assumption that founding an organisation leads to permanent ownership over other people’s future work.
+Those protections should arise from defined contributions and agreements, not from an assumption that founding an organisation leads to permanent ownership over other people's future work.

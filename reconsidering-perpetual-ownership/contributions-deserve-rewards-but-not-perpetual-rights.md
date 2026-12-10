@@ -17,7 +17,7 @@ The following arguments explain why these questions should not be treated as equ
 
 
 
-## **“They accepted a serious risk of loss”**
+## "They accepted a serious risk of loss"
 
 Risk-taking can justify a larger potential reward. An investor may lose capital. A worker may lawfully accept deferred compensation that is never paid. A founder may commit substantial time and resources to an uncertain project. A model that fails to recognise those risks could discourage valuable activity.
 
@@ -54,7 +54,7 @@ Contributionism argues that organisations should explicitly consider limits rath
 
 
 
-## **“They took the initiative”**
+## "They took the initiative"
 
 Initiative can create substantial value. Someone may identify an opportunity, solve a difficult problem, recruit a team or undertake work that others were unwilling to begin. Those contributions deserve recognition.
 
@@ -69,7 +69,7 @@ The fact that initiative occurred early does not, by itself, justify giving it u
 
 
 
-## **“They started the organisation”**
+## "They started the organisation"
 
 Starting an organisation involves more than registering a legal entity. It can require:
 
@@ -85,9 +85,9 @@ These contributions are important. However, founding is still a set of contribut
 
 
 
-## **“Without their contribution, the organisation would not exist”**
+## "Without their contribution, the organisation would not exist"
 
-Some early contributions are necessary conditions for the organisation’s existence. That can establish their importance. It does not necessarily establish an unlimited entitlement to every later outcome. Many subsequent contributions may also be necessary for continued success:
+Some early contributions are necessary conditions for the organisation's existence. That can establish their importance. It does not necessarily establish an unlimited entitlement to every later outcome. Many subsequent contributions may also be necessary for continued success:
 
 * Replacing an obsolete product.
 * Preventing insolvency.
@@ -95,11 +95,11 @@ Some early contributions are necessary conditions for the organisation’s exist
 * Rebuilding a damaged reputation.
 * Adapting to a new market.
 
-An organisation’s continued existence usually depends on a sequence of contributions. Contributionism therefore asks how those contributions should be recognised together rather than treating the earliest necessary contribution as permanently decisive.
+An organisation's continued existence usually depends on a sequence of contributions. Contributionism therefore asks how those contributions should be recognised together rather than treating the earliest necessary contribution as permanently decisive.
 
 
 
-## **“Their capital is still supporting the organisation”**
+## "Their capital is still supporting the organisation"
 
 Capital can continue producing benefits after it is initially supplied. Equipment, facilities, intellectual property and working capital may remain important for many years. It would be inaccurate to assume that an investment stops contributing economically as soon as it is made. This can justify long-term financial arrangements. However, the organisation should distinguish:
 
@@ -113,7 +113,7 @@ Continuing benefit can justify continuing compensation under appropriate terms. 
 
 
 
-## **“Permanent rights are necessary to attract investors”**
+## "Permanent rights are necessary to attract investors"
 
 Perpetual equity can make some uncertain investments easier to finance. Investors may value:
 
@@ -128,7 +128,7 @@ The Contributionist argument is therefore not that perpetual equity serves no pu
 
 
 
-## **“Stable control is needed to protect the original vision”**
+## "Stable control is needed to protect the original vision"
 
 Continuity can be valuable, particularly during a long development process. However, financial ownership and leadership authority do not have to be the same instrument. A defined leadership mandate can provide:
 
@@ -143,14 +143,14 @@ This can preserve continuity without assuming that the founder must retain perma
 
 
 
-## **The central rationale**
+## The central rationale
 
 Contributionism does not reject rewards for founding, initiative, capital or risk. It challenges the step from:
 
-> _**“This contribution deserves substantial recognition.”**_
+> _**"This contribution deserves substantial recognition."**_
 
 to:
 
-> _**“Therefore, the resulting compensation and governance rights received should never lapse or expire.”**_
+> _**"Therefore, the resulting compensation and governance rights received should never lapse or expire."**_
 
 A contribution may justify a large reward and a long period of protection. The duration, scope and limits of those rights should still be considered and justified more explicitly.

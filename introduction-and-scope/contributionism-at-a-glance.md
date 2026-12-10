@@ -14,9 +14,9 @@ An organisation may operate for decades or centuries. During that time, its cont
 
 
 
-## **The problem Contributionism seeks to address**
+## The problem Contributionism seeks to address
 
-Many companies issue shares that have no predetermined expiry date. Depending on their class and the organisation’s governing documents, those shares can provide compensation and governance rights for as long as they remain outstanding.
+Many companies issue shares that have no predetermined expiry date. Depending on their class and the organisation's governing documents, those shares can provide compensation and governance rights for as long as they remain outstanding.
 
 These arrangements can be useful. They allow investors and founders to accept uncertainty in exchange for participation in future success. They can also reward work that cannot be fully compensated when it is performed.
 
@@ -28,13 +28,13 @@ However, enduring share ownership can create a growing separation between:
 
 An early contributor may continue receiving financial benefits long after their involvement has ended. Shares may also be sold or inherited, transferring financial and governance rights to people who did not make the original contribution.
 
-Meanwhile, later contributors may receive wages or other fixed payments without a corresponding right to participate in the organisation’s future success or governance.
+Meanwhile, later contributors may receive wages or other fixed payments without a corresponding right to participate in the organisation's future success or governance.
 
 Contributionism treats this potential separation as an organisational design problem.
 
 
 
-## **The proposed response**
+## The proposed response
 
 Contributionism proposes that organisations should connect rights more systematically to contributions and prevent those rights from automatically providing unlimited, perpetual claims. The framework has three central features.
 
@@ -73,7 +73,7 @@ An organisation must make these choices themselves and make them transparent and
 
 
 
-## **Compensation and governance are different**
+## Compensation and governance are different
 
 A right to receive payment is not the same as a right to make decisions.
 
@@ -83,17 +83,17 @@ Contributionism therefore distinguishes economic entitlements from decision-maki
 
 
 
-## **Where the model applies**
+## Where the model applies
 
 Contributionism primarily concerns the internal structure of organisations, from a small professional partnership to a large manufacturing business. Not every mechanism will be appropriate for every organisation.
 
-Organisations exist for different reasons. Some primarily benefit the people who contribute labour or capital; others serve members, external recipients or the public. The model does not require every organisation to maximise profit or distribute financial surpluses to its workers, and it must be applied in a way that respects an organisation’s purpose and legal obligations. Worker participation in a public hospital does not mean that the workers personally own the hospital’s public assets, and donor involvement in a charity does not automatically create transferable ownership interests.
+Organisations exist for different reasons. Some primarily benefit the people who contribute labour or capital; others serve members, external recipients or the public. The model does not require every organisation to maximise profit or distribute financial surpluses to its workers, and it must be applied in a way that respects an organisation's purpose and legal obligations. Worker participation in a public hospital does not mean that the workers personally own the hospital's public assets, and donor involvement in a charity does not automatically create transferable ownership interests.
 
 Many of the examples in this resource assume a market economy in which contributors are compensated using money. Some principles could also apply where organisations distribute benefits through shared facilities, housing, membership services, collective provision or non-monetary recognition. A monetary valuation of contributions is one approach among many, not a universal requirement. See [organisational purpose and intended beneficiaries](../choosing-an-organisational-design/organisational-purpose-and-intended-beneficiaries.md) and [Contributionism beyond organisations](../future-implications-and-broader-interpretations/contributionism-beyond-organisations.md).
 
 
 
-## **What Contributionism does not guarantee**
+## What Contributionism does not guarantee
 
 Temporary rights do not automatically produce fair valuations, competent leadership or a successful organisation. Contributionism still requires practical answers to questions such as:
 

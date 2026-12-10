@@ -10,7 +10,7 @@ An organisation can use several compensation mechanisms. The aim is not to adopt
 
 
 
-## **Salaries and wages**
+## Salaries and wages
 
 Salaries and wages provide predictable compensation for current work. They can reflect working time, role requirements, skills, responsibility, market conditions and agreed internal pay relationships.
 
@@ -18,7 +18,7 @@ Predictable pay is particularly important for contributors who cannot afford to 
 
 
 
-## **Individual bonuses**
+## Individual bonuses
 
 Individual bonuses recognise performance or outcomes beyond an agreed baseline. They can be useful where a contribution is sufficiently distinguishable and the criteria are clear.
 
@@ -26,7 +26,7 @@ Risks include favouritism, metric manipulation, excessive focus on short-term ou
 
 
 
-## **Team bonuses**
+## Team bonuses
 
 Team bonuses recognise collective outcomes. They can be appropriate where:
 
@@ -39,7 +39,7 @@ The organisation still needs a fair method for distributing the team award. Some
 
 
 
-## **Deferred or retention bonuses**
+## Deferred or retention bonuses
 
 Some bonuses may be paid over time or depend on continued participation. Any agreement should distinguish between any compensation already earned but paid later, a future retention incentive not yet earned and a contingent award dependent on an outcome.
 
@@ -47,7 +47,7 @@ These arrangements can have different legal consequences. A contributor should n
 
 
 
-## **Contribution dividends**
+## Contribution dividends
 
 Contribution dividends provide eligible contributors with a share of distributable surplus. The organisation should define:
 
@@ -62,7 +62,7 @@ The legal classification of the payment will depend on the arrangement.
 
 
 
-## **Capital compensation**
+## Capital compensation
 
 Capital providers may receive returns through:
 
@@ -77,7 +77,7 @@ These mechanisms have different implications for cash flow and risk. Revenue-sha
 
 
 
-## **Shared benefits**
+## Shared benefits
 
 Shared benefits may include:
 
@@ -93,7 +93,7 @@ They can be particularly valuable where contributors prefer stability and commun
 
 
 
-## **Recognition and intrinsic motivation**
+## Recognition and intrinsic motivation
 
 Not every valuable incentive is compensation. People may also value:
 
@@ -108,7 +108,7 @@ Organisations should support these motivations without using them to justify unf
 
 
 
-## **Choosing a balanced package**
+## Choosing a balanced package
 
 A suitable package may combine predictable current pay, modest contingent rewards and shared benefits.
 

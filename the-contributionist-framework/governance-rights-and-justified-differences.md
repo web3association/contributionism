@@ -10,7 +10,7 @@ Governance rights allow contributors to influence specified decisions. They shou
 
 
 
-## **Governance is not one indivisible power**
+## Governance is not one indivisible power
 
 An organisation makes many kinds of decisions, including:
 
@@ -28,7 +28,7 @@ These decisions do not need to use the same electorate or voting method. For exa
 
 
 
-## **Separate eligibility, scope and voting weight**
+## Separate eligibility, scope and voting weight
 
 An organisation should answer three questions:
 
@@ -48,7 +48,7 @@ No approach is automatically the fairest in every situation.
 
 
 
-## **Historical and current contributors**
+## Historical and current contributors
 
 Historical contributors may retain financial interests after their active involvement ends. An organisation should distinguish between:
 
@@ -59,7 +59,7 @@ Current participation can justify ordinary governance eligibility. Historical cl
 
 
 
-## **Default participation**
+## Default participation
 
 For worker-governed organisations, a useful default is that eligible workers have a meaningful route to influence governance. This may involve:
 
@@ -74,7 +74,7 @@ The exact arrangement can vary.
 
 
 
-## **Justified restrictions**
+## Justified restrictions
 
 Some organisations may restrict particular decisions to a subset of contributors. A music group, for example, may preserve artistic control among its performers while giving support workers meaningful rights over working conditions. Restrictions should be justified by the decision being made, rather than used as a general explanation for permanent dominance. Additional compensation may form part of an arrangement, but it is not automatically an adequate substitute for voice, legal protections or the ability to challenge unfair treatment. Restrictions should identify:
 
@@ -89,7 +89,7 @@ Relevant reasons may include specialist responsibility, a founding mandate, fina
 
 
 
-## **Capital-provider protections**
+## Capital-provider protections
 
 Investors may need protection against misuse of funds or changes that undermine an agreed financial claim. That protection can take several forms:
 
@@ -103,13 +103,13 @@ Protective rights do not necessarily require general operational control. The sc
 
 
 
-## **Delegation and accountability**
+## Delegation and accountability
 
 Contributors may delegate authority to teams, elected representatives, executives, specialist committees or external advisers with a defined mandate. Delegation should identify the decisions covered, the duration, reporting obligations, limits and review or removal procedures. A person need not participate directly in every decision to possess meaningful governance rights.
 
 
 
-## **Compensation does not replace every governance protection**
+## Compensation does not replace every governance protection
 
 Additional compensation may be appropriate where a contributor agrees to a narrower governance role. However, it does not remove:
 
@@ -123,12 +123,12 @@ The organisation should not assume that a payment makes every exclusion reasonab
 
 
 
-## **Historical contributors**
+## Historical contributors
 
 Former contributors may retain financial claims after their ordinary governance eligibility ends. Their interests can be protected through agreements, information rights or targeted consent provisions. General operational voting need not continue merely because some financial entitlement remains outstanding.
 
 
 
-## **External interests**
+## External interests
 
 Governance arrangements must also respect consumers, recipients, communities and public obligations. People outside the organisation may be affected by the organisations activities. Contribution-linked governance is not a licence for current contributors to disregard those that are affected by the organisation.

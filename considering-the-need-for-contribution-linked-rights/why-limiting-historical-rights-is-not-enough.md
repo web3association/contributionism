@@ -13,7 +13,7 @@ Contributionism addresses both the duration of rights and the rules through whic
 
 
 
-## **Temporary rights can still be distributed unfairly**
+## Temporary rights can still be distributed unfairly
 
 Suppose an organisation issues shares that expire after ten years. The founder and investors receive those shares, but workers receive only fixed pay. Workers have no established entitlement to additional rewards when their contributions substantially improve the organisation.
 
@@ -21,13 +21,13 @@ The expiry date limits how long the original holders benefit. It does not establ
 
 
 
-## **Broad participation does not resolve perpetuity**
+## Broad participation does not resolve perpetuity
 
 Now suppose an organisation gives shares to every worker and investor. This creates a stronger connection between contribution and ownership. However, if every allocation lasts indefinitely, the organisation must still address the continuing influence and financial claims of historical holders. A person may leave, sell their shares or pass them to an heir while the rights continue. Broad issuance improves access to rights. It does not answer how long those rights should remain active.
 
 
 
-## **Compensation and governance require different rules**
+## Compensation and governance require different rules
 
 The connection between contribution and compensation can often be applied more consistently across similar contributions. For example, workers performing comparable roles under comparable conditions should normally have access to the same compensation and surplus-sharing arrangements.
 
@@ -47,7 +47,7 @@ Not everyone needs identical authority. However, those differences should still 
 
 
 
-## **Existing wages are already compensation rights**
+## Existing wages are already compensation rights
 
 Workers in conventional organisations do not necessarily lack financial rights altogether. Wages, contractual bonuses and other benefits are compensation rights. The concern is more specific: additional rewards associated with organisational success may depend primarily on ownership status rather than consistent treatment of contributions.
 
@@ -55,7 +55,7 @@ Similarly, workers may have statutory consultation or representation rights with
 
 
 
-## **From discretionary recognition to established entitlement**
+## From discretionary recognition to established entitlement
 
 An organisation may voluntarily reward a valuable contributor. That is different from having rules under which comparable contributions are consistently entitled to consideration and benefit. A contribution-linked arrangement should make clear:
 
@@ -66,4 +66,4 @@ An organisation may voluntarily reward a valuable contributor. That is different
 * How long they last.
 * How they can be enforced.
 
-The objective is to make fair treatment part of the organisation’s structure rather than something contributors must repeatedly request from those already in control.
+The objective is to make fair treatment part of the organisation's structure rather than something contributors must repeatedly request from those already in control.

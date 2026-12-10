@@ -10,7 +10,7 @@ A new organisation provides an opportunity to establish contribution-linked arra
 
 
 
-## **Begin with a limited, understandable design**
+## Begin with a limited, understandable design
 
 A new organisation does not need to implement every mechanism discussed in this resource. A practical starting arrangement might include:
 
@@ -27,7 +27,7 @@ Complex contribution scoring and automated governance can be added later if they
 
 
 
-## **Establish the legal foundation**
+## Establish the legal foundation
 
 The founders should identify a legal structure capable of supporting the intended arrangement. Relevant questions include:
 
@@ -43,11 +43,11 @@ The organisation may use an existing company, cooperative, trust or another avai
 
 
 
-## **Document the founding agreement**
+## Document the founding agreement
 
 A founding agreement should identify:
 
-* The organisation’s purpose.
+* The organisation's purpose.
 * Initial contributors.
 * Initial assets and financial commitments.
 * Contributions made before formal establishment.
@@ -56,11 +56,11 @@ A founding agreement should identify:
 * Any founding leadership arrangements.
 * The initial process for admitting new contributors.
 
-Founders should distinguish resources they personally own from resources transferred to the organisation. For example, allowing the organisation to use a founder’s equipment is different from transferring ownership of that equipment.
+Founders should distinguish resources they personally own from resources transferred to the organisation. For example, allowing the organisation to use a founder's equipment is different from transferring ownership of that equipment.
 
 
 
-## **Record pre-launch contributions**
+## Record pre-launch contributions
 
 Founding work often occurs before formal systems exist. The organisation should agree on how to recognise any research, product development, recruitment, administrative work, cash expenditure, intellectual property and other accepted contributions.
 
@@ -68,7 +68,7 @@ Retrospective estimates may be necessary, but they should identify their evidenc
 
 
 
-## **Define the first rights**
+## Define the first rights
 
 For each initial right, specify:
 
@@ -80,11 +80,11 @@ For each initial right, specify:
 * Treatment on departure.
 * Protection against amendment.
 
-Organisation should avoid issuing any broad promises such as “a fair future share” without a method for determining what that means.
+Organisation should avoid issuing any broad promises such as "a fair future share" without a method for determining what that means.
 
 
 
-## **Set initial financial expectations**
+## Set initial financial expectations
 
 Contributors should understand:
 
@@ -100,7 +100,7 @@ An internal valuation cannot make an underfunded organisation financially secure
 
 
 
-## **Introduce a basic review cycle**
+## Introduce a basic review cycle
 
 A new organisation might review its arrangements after its first operating period and at defined milestones. Reviews can consider:
 
@@ -114,7 +114,7 @@ Changes should normally apply prospectively. Existing commitments should not bec
 
 
 
-## **Minimum operating documents**
+## Minimum operating documents
 
 A practical initial set of documents includes:
 

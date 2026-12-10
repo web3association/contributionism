@@ -10,7 +10,7 @@ An organisation should select its configuration by working through its actual ne
 
 
 
-## **Step 1: Define the purpose**
+## Step 1: Define the purpose
 
 State:
 
@@ -24,7 +24,7 @@ A clear purpose makes later trade-offs easier to evaluate.
 
 
 
-## **Step 2: Identify contribution relationships**
+## Step 2: Identify contribution relationships
 
 List the contributions the organisation expects to rely on. For each relationship, ask:
 
@@ -38,7 +38,7 @@ Do not assume that the same person has only one relationship with the organisati
 
 
 
-## **Step 3: Separate asset ownership from governance**
+## Step 3: Separate asset ownership from governance
 
 Determine:
 
@@ -52,7 +52,7 @@ This is particularly important for public, charitable and common assets.
 
 
 
-## **Step 4: Select a primary governance arrangement**
+## Step 4: Select a primary governance arrangement
 
 Possible arrangements include:
 
@@ -66,7 +66,7 @@ Identify any groups requiring additional protection even if they do not form the
 
 
 
-## **Step 5: Choose compensation mechanisms**
+## Step 5: Choose compensation mechanisms
 
 Specify how the organisation will handle:
 
@@ -81,7 +81,7 @@ Avoid creating multiple overlapping mechanisms without explaining how they inter
 
 
 
-## **Step 6: Define the lifecycle of rights**
+## Step 6: Define the lifecycle of rights
 
 For each right, document:
 
@@ -96,13 +96,13 @@ For each right, document:
 
 
 
-## **Step 7: Select a proportionate evaluation process**
+## Step 7: Select a proportionate evaluation process
 
 Choose a method that the organisation can realistically maintain. A simple and consistently applied method may be preferable to a complex system that generates unreliable precision.
 
 
 
-## **Step 8: Test difficult scenarios**
+## Step 8: Test difficult scenarios
 
 Before adoption, consider the response if any of the following happens:
 
@@ -119,7 +119,7 @@ If the proposed rules do not produce understandable answers, more design work is
 
 
 
-## **Step 9: Document and review**
+## Step 9: Document and review
 
 The organisation should produce a concise configuration statement covering its principal choices.
 
@@ -127,7 +127,7 @@ Review dates should be specified, but reviews should not imply that existing rig
 
 
 
-## **Illustrative configurations**
+## Illustrative configurations
 
 A small professional cooperative might use equal member voting, role-based pay, shared surplus and a short time-period for rewarding people with dividends from future surplus.
 

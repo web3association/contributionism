@@ -10,7 +10,7 @@ Some organisations may appropriately give consumers or donors a substantial role
 
 
 
-## **Consumer governance**
+## Consumer governance
 
 Consumer governance gives users or purchasers influence over an organisation that provides goods or services to them. It may be suitable where consumers have a strong shared interest in:
 
@@ -25,7 +25,7 @@ Examples can include consumer cooperatives, mutual services and community facili
 
 
 
-## **Consumer voting eligibility**
+## Consumer voting eligibility
 
 An organisation might establish eligibility through:
 
@@ -37,11 +37,11 @@ An organisation might establish eligibility through:
 
 A spending-based voting system gives greater influence to larger purchasers. That may align with some financial exposure, but it can also concentrate power among wealthier consumers.
 
-One member, one vote provides a different balance. It recognises equal membership standing rather than proportional spending. The choice should follow the organisation’s purpose.
+One member, one vote provides a different balance. It recognises equal membership standing rather than proportional spending. The choice should follow the organisation's purpose.
 
 
 
-## **Donor governance**
+## Donor governance
 
 Donor governance gives people who provide donations influence over relevant organisational decisions. Possible responsibilities include:
 
@@ -54,7 +54,7 @@ Donor involvement can increase trust and engagement. However, donations do not a
 
 
 
-## **Protecting recipients**
+## Protecting recipients
 
 A donor-governed organisation can become overly responsive to the preferences of those supplying funds rather than those needing assistance.
 
@@ -71,7 +71,7 @@ The ability to donate more does not automatically determine whose needs will be 
 
 
 
-## **Participation and scale**
+## Participation and scale
 
 Consumers and donors may have limited time or interest in governance. This is a genuine design concern, but it does not make large-scale participation impossible.
 
@@ -89,7 +89,7 @@ These questions also arise in worker and shareholder governance.
 
 
 
-## **Relationship with workers**
+## Relationship with workers
 
 Consumers and donors should not necessarily determine daily working methods. Workers often have greater operational knowledge and should have appropriate authority over their responsibilities and working conditions.
 
@@ -99,7 +99,7 @@ Similarly, donors might influence programme priorities without determining indiv
 
 
 
-## **Maintaining current eligibility**
+## Maintaining current eligibility
 
 Where governance is intended to reflect recent participation, the organisation should state how eligibility is renewed and when it ends.
 

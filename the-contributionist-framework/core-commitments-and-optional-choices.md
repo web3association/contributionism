@@ -15,19 +15,19 @@ The framework therefore combines limits on historical rights with consistent rul
 
 
 
-## **Core commitment: contribution-linked compensation**
+## Core commitment: contribution-linked compensation
 
 Organisations should establish clear compensation arrangements for accepted labour and capital contributions provided in expectation of a return. Comparable contributions should receive consistent access to the applicable arrangements.
 
-For labour, a recommended default is that comparable workers have access to the organisation’s agreed additional reward system, whether that consists of temporary surplus-sharing, shared benefits or another suitable arrangement. Financial participation should not depend solely on being selected for an ownership grant. This does not require identical compensation. Differences can reflect responsibility, value, risk and other relevant criteria.
+For labour, a recommended default is that comparable workers have access to the organisation's agreed additional reward system, whether that consists of temporary surplus-sharing, shared benefits or another suitable arrangement. Financial participation should not depend solely on being selected for an ownership grant. This does not require identical compensation. Differences can reflect responsibility, value, risk and other relevant criteria.
 
 Capital may be compensated through a different instrument, such as a defined repayment or contingent financing agreement. Equal treatment does not require treating different contribution relationships as identical.
 
 
 
-## **Core commitment: appropriate governance participation**
+## Core commitment: appropriate governance participation
 
-Governance rights should reflect the decisions involved and the relevant contributors’ responsibilities and interests. An organisation should explain:
+Governance rights should reflect the decisions involved and the relevant contributors' responsibilities and interests. An organisation should explain:
 
 * Who qualifies.
 * Which decisions they can influence.
@@ -39,7 +39,7 @@ Not every contribution must create every governance right. However, exclusions s
 
 
 
-## **Core commitment: limits on historical rights**
+## Core commitment: limits on historical rights
 
 A contribution should not automatically create unlimited, perpetual financial participation or authority. Rights should have clearly specified limits, such as:
 
@@ -53,7 +53,7 @@ The type of limit must fit the right. A debt that remains unpaid is not equivale
 
 
 
-## **Core commitment: protection of issued rights**
+## Core commitment: protection of issued rights
 
 A right must be more than an expression of goodwill. The organisation should respect its agreed:
 
@@ -68,13 +68,13 @@ Current decision-makers should not be able to remove historical rights arbitrari
 
 
 
-## **Core commitment: accountable differences**
+## Core commitment: accountable differences
 
 Different rights or rewards should have an identifiable basis. Organisations may adopt different roles, compensation levels and decision-making powers. They should explain those differences and provide a way to challenge inconsistent treatment. Transparent explanation is necessary, but not sufficient where a restriction is unlawful or substantively abusive.
 
 
 
-## **Core commitment: transparent arrangements**
+## Core commitment: transparent arrangements
 
 Contributors should be able to understand the rules relevant to their participation before committing significant work or resources. Those rules should include:
 
@@ -88,7 +88,7 @@ Contributors should be able to understand the rules relevant to their participat
 
 
 
-## **Optional mechanisms**
+## Optional mechanisms
 
 Organisations can choose among:
 
@@ -105,7 +105,7 @@ No single scoring system or technology is required.
 
 
 
-## **Remaining specification questions**
+## Remaining specification questions
 
 The framework could benefit from more precise boundaries and details concerning:
 

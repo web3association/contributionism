@@ -10,7 +10,7 @@ Growth businesses can place particular pressure on contribution-linked systems. 
 
 
 
-## **Example A: Rapid workforce growth**
+## Example A: Rapid workforce growth
 
 Suppose a product organisation has:
 
@@ -33,11 +33,11 @@ Each founder holds 300 units, so together they hold 600 units, or 20% of the act
 
 
 
-## **What this reveals**
+## What this reveals
 
-Even without expiry having materially reduced the founders’ accumulated participation, rapid hiring can reduce their relative share.
+Even without expiry having materially reduced the founders' accumulated participation, rapid hiring can reduce their relative share.
 
-That may be appropriate if later work creates much of the organisation’s value.
+That may be appropriate if later work creates much of the organisation's value.
 
 However, if founders accepted substantial unpaid exposure or created essential assets before hiring, equal annual units may not capture the intended recognition.
 
@@ -53,9 +53,9 @@ The organisation should avoid responding by creating unexplained permanent found
 
 
 
-## **Separate financial recognition from leadership**
+## Separate financial recognition from leadership
 
-Rapid growth may also reduce founders’ voting influence.
+Rapid growth may also reduce founders' voting influence.
 
 A founder leadership mandate can preserve responsibility for an agreed development phase without tying that authority permanently to financial ownership.
 
@@ -65,7 +65,7 @@ Founder financial rewards and founder operational authority should be evaluated 
 
 
 
-## **Example B: A long-development-cycle product**
+## Example B: A long-development-cycle product
 
 Suppose an organisation develops a specialised product over six years and expects meaningful sales only in year seven.
 
@@ -88,7 +88,7 @@ A right beginning only at commercial launch can remain dormant for a long time. 
 
 
 
-## **Example C: Moderate growth with extended underpayment**
+## Example C: Moderate growth with extended underpayment
 
 A small software organisation may increase revenue slowly while repeatedly choosing expansion over repayment of lawful deferred compensation. This creates several risks:
 
@@ -109,7 +109,7 @@ The choice should be an informed financial decision rather than an assumption th
 
 
 
-## **What growth models should report**
+## What growth models should report
 
 A useful growth model should show:
 

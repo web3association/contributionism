@@ -10,15 +10,15 @@ Labour can be evaluated at different stages. A more useful framework would disti
 
 
 
-## **Estimated value**
+## Estimated value
 
-Estimated value is assessed before or during the contribution period. It may reflect skills and experience, expected responsibilities, agreed working time, comparable roles and the organisation’s requirements.
+Estimated value is assessed before or during the contribution period. It may reflect skills and experience, expected responsibilities, agreed working time, comparable roles and the organisation's requirements.
 
 Salaries and contracted fees often rely on this type of assessment. The estimate provides predictability. Contributors need to understand what they will receive without waiting years for every outcome to become clear.
 
 
 
-## **Performance value**
+## Performance value
 
 Performance review considers what the contributor actually did. Relevant questions include:
 
@@ -33,7 +33,7 @@ Performance should not be reduced to output volume. Producing more work of poor 
 
 
 
-## **Impact value**
+## Impact value
 
 Impact review considers the wider consequences of a contribution. Examples include:
 
@@ -43,11 +43,11 @@ Impact review considers the wider consequences of a contribution. Examples inclu
 * Research opening a new line of activity.
 * Customer support strengthening long-term retention.
 
-Impact may emerge after the contributor’s immediate task is complete. However, later success can also depend on subsequent work. Historical impact should not be attributed as though the original contribution acted independently of everything that followed.
+Impact may emerge after the contributor's immediate task is complete. However, later success can also depend on subsequent work. Historical impact should not be attributed as though the original contribution acted independently of everything that followed.
 
 
 
-## **Avoiding overlapping rewards**
+## Avoiding overlapping rewards
 
 Suppose a worker receives a performance bonus for improving an internal system. A later review finds that the same improvement produced lasting benefits. An additional impact reward may be appropriate, but the organisation should consider what has already been recognised. It should not automatically count the same result as:
 
@@ -60,7 +60,7 @@ A record of compensation against each type of reward should be documented for cl
 
 
 
-## **A practical review cycle**
+## A practical review cycle
 
 An organisation might use:
 
@@ -73,7 +73,7 @@ Not every contribution requires every stage. A small organisation may use a simp
 
 
 
-## **Evidence and uncertainty**
+## Evidence and uncertainty
 
 Reviews should identify the evidence used. Possible evidence includes completed work, quality measures, customer feedback, peer observations, financial outcomes, process changes ad documented decisions.
 
@@ -81,6 +81,6 @@ Where attribution is uncertain, the organisation should state that uncertainty. 
 
 
 
-## **Review safeguards**
+## Review safeguards
 
 Contributors should be able to see the criteria, submit relevant evidence, correct factual errors, understand the decision and challenge material inconsistencies. Reviews should also consider whether the evaluation method systematically overlooks less visible work.

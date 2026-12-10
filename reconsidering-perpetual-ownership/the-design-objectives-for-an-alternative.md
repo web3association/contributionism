@@ -12,7 +12,7 @@ No organisational structure will maximise every desirable outcome simultaneously
 
 
 
-## **1. Consistent treatment of contributions**
+## 1. Consistent treatment of contributions
 
 Comparable contributions should be assessed under consistent rules.
 
@@ -22,7 +22,7 @@ Consistency does not require identical outcomes.
 
 
 
-## **2. Recognition of historical value**
+## 2. Recognition of historical value
 
 People should be able to receive rewards for work and investment whose benefits emerge later.
 
@@ -30,15 +30,15 @@ An organisation should not treat a contribution as irrelevant merely because its
 
 
 
-## **3. Meaningful participation for recent contributors**
+## 3. Meaningful participation for recent contributors
 
-Historical rights should not indefinitely prevent current contributors from participating in the organisation’s financial success or direction.
+Historical rights should not indefinitely prevent current contributors from participating in the organisation's financial success or direction.
 
 The framework should make room for new contributions without depending entirely on voluntary concessions from established rights holders.
 
 
 
-## **4. Protection of commitments**
+## 4. Protection of commitments
 
 Agreed rights should be clear and enforceable.
 
@@ -46,15 +46,15 @@ Current majorities should not be free to cancel historical claims, redefine cont
 
 
 
-## **5. Financial sustainability**
+## 5. Financial sustainability
 
-Compensation arrangements must be compatible with the organisation’s resources and obligations.
+Compensation arrangements must be compatible with the organisation's resources and obligations.
 
 An internal contribution valuation does not create cash. Promised rewards need to distinguish between guaranteed obligations and contingent participation in uncertain outcomes.
 
 
 
-## **6. Effective governance**
+## 6. Effective governance
 
 The organisation must be capable of making informed, timely decisions.
 
@@ -62,7 +62,7 @@ Inclusive participation should be balanced with appropriate delegation, expertis
 
 
 
-## **7. Proportionate administrative effort**
+## 7. Proportionate administrative effort
 
 Recording and evaluating contributions should create enough benefit to justify the work involved.
 
@@ -72,7 +72,7 @@ More measurement will not always mean better measurement.
 
 
 
-## **8. Protection against exploitation**
+## 8. Protection against exploitation
 
 The model should protect people with limited bargaining power, including contributors who:
 
@@ -86,7 +86,7 @@ Transparency alone is not sufficient protection.
 
 
 
-## **9. Respect for external obligations**
+## 9. Respect for external obligations
 
 Internal contributor agreement cannot justify harming others or overriding public obligations.
 
@@ -94,7 +94,7 @@ Organisations must respect applicable law, community interests and restrictions 
 
 
 
-## **10. Capacity to learn**
+## 10. Capacity to learn
 
 Contributionism is a developing proposal. Organisations should be able to test arrangements, evaluate outcomes and improve future rules.
 
@@ -102,7 +102,7 @@ However, experimentation should not become a justification for retrospectively w
 
 
 
-## **The central balance**
+## The central balance
 
 The framework seeks a balance between two risks:
 

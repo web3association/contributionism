@@ -14,7 +14,7 @@ A cooperative can compete effectively in a market. An organisation with differen
 
 
 
-## **A shared-benefit approach**
+## A shared-benefit approach
 
 Some contributors prefer arrangements that prioritise:
 
@@ -32,7 +32,7 @@ It still needs to recognise differences in responsibility, identify problems and
 
 
 
-## **A contribution-proportional approach**
+## A contribution-proportional approach
 
 Other organisations may place greater emphasis on allocating rewards according to assessed contribution. Relevant factors may include:
 
@@ -55,7 +55,7 @@ The method should therefore be selected for its practical usefulness, not becaus
 
 
 
-## **Combining approaches**
+## Combining approaches
 
 An organisation can combine shared and differentiated rewards. For example:
 
@@ -69,17 +69,17 @@ Similarly, equal voting rights can coexist with differentiated compensation. Fin
 
 
 
-## **Individual and collective performance**
+## Individual and collective performance
 
 Many outcomes depend on complementary contributions. A product may require excellent design, reliable manufacturing, effective administration and good customer support. Attempting to attribute the entire outcome to one visible contribution can distort incentives.
 
-Team rewards can help preserve cooperation where individual attribution is uncertain. Individual recognition can still be appropriate where a person’s contribution is clearly distinguishable.
+Team rewards can help preserve cooperation where individual attribution is uncertain. Individual recognition can still be appropriate where a person's contribution is clearly distinguishable.
 
 
 
-## **Freedom of choice and meaningful consent**
+## Freedom of choice and meaningful consent
 
-Contributors should be able to understand an organisation’s approach before joining. However, the existence of a published policy does not establish that every contributor had equal bargaining power or realistic alternatives. Organisational self-determination should therefore operate alongside:
+Contributors should be able to understand an organisation's approach before joining. However, the existence of a published policy does not establish that every contributor had equal bargaining power or realistic alternatives. Organisational self-determination should therefore operate alongside:
 
 * Legal protections.
 * Fair admission rules.
@@ -89,7 +89,7 @@ Contributors should be able to understand an organisation’s approach before jo
 
 
 
-## **What remains common**
+## What remains common
 
 Regardless of the chosen approach, Contributionism seeks:
 

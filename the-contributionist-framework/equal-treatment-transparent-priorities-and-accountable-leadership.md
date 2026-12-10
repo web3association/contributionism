@@ -12,11 +12,11 @@ Three principles guide the design of contribution-linked rights:
 * Transparent organisational priorities.
 * Accountable leadership.
 
-They connect the framework’s mechanisms to the problems it is intended to address.
+They connect the framework's mechanisms to the problems it is intended to address.
 
 
 
-## **Equal treatment of contributions**
+## Equal treatment of contributions
 
 Equal treatment means that comparable contributions are considered under consistent rules. It does not require identical compensation or identical authority. An organisation may legitimately distinguish between contributions based on time, skills, responsibility, performance, impact, risk, financial exposure or other relevant disclosed criteria. A contributor should be able to understand why another person received different rights and challenge a distinction that appears arbitrary. Fair treatment begins before work is evaluated. The organisation should communicate:
 
@@ -30,7 +30,7 @@ Existing members should not be able to preserve their position simply by prevent
 
 
 
-## **Transparent priorities**
+## Transparent priorities
 
 Contributors should know what the organisation is trying to achieve and how that affects rewards and decisions. An organisation may prioritise:
 
@@ -43,11 +43,11 @@ Contributors should know what the organisation is trying to achieve and how that
 * Community benefit.
 * Product quality.
 
-Those priorities should not be used retrospectively to disregard existing commitments. They should inform the agreements people accept and the decisions made through the organisation’s governance process. Priorities can also conflict. An organisation might choose lower short-term distributions to improve resilience or reduce environmental harm. Those choices should be communicated clearly. Transparency helps people decide whether the organisation matches their values and expectations.
+Those priorities should not be used retrospectively to disregard existing commitments. They should inform the agreements people accept and the decisions made through the organisation's governance process. Priorities can also conflict. An organisation might choose lower short-term distributions to improve resilience or reduce environmental harm. Those choices should be communicated clearly. Transparency helps people decide whether the organisation matches their values and expectations.
 
 
 
-## **Accountable leadership**
+## Accountable leadership
 
 Leadership can help organisations coordinate complex work, make difficult decisions and pursue long-term goals. Contributionism does not require an absence of hierarchy. Leadership should have a clear mandate rather than depend on permanent historical privilege or informal access to owners. The arrangement should identify:
 
@@ -63,12 +63,12 @@ A capable leader can serve for many years. What matters is that continuing autho
 
 
 
-## **Less dependence on goodwill**
+## Less dependence on goodwill
 
 These principles seek to make fair treatment more reliable. Contributors should not need to depend entirely on:
 
-* A founder’s generosity.
-* A manager’s personal preference.
+* A founder's generosity.
+* A manager's personal preference.
 * An owner voluntarily sharing control.
 * Informal promises about future rewards.
 
@@ -76,7 +76,7 @@ Goodwill remains valuable, but it should complement rights rather than substitut
 
 
 
-## **The combined standard**
+## The combined standard
 
 A Contributionist organisation should be able to explain:
 

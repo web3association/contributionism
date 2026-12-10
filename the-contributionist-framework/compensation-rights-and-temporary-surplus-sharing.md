@@ -12,7 +12,7 @@ Temporary surplus-sharing rights are one form of compensation right. They provid
 
 
 
-## **A protected right with a conditional outcome**
+## A protected right with a conditional outcome
 
 The distinction is:
 
@@ -22,9 +22,9 @@ An organisation may never generate distributable surplus. A surplus-sharing righ
 
 
 
-## **Consistent eligibility**
+## Consistent eligibility
 
-Where an organisation adopts surplus-sharing for a category of labour contributions, comparable contributors should normally qualify through the same rules. Relevant differences may affect allocation, but participation should not depend on an unexplained distinction between “owners” and “everyone else”. The organisation should specify whether eligibility depends on:
+Where an organisation adopts surplus-sharing for a category of labour contributions, comparable contributors should normally qualify through the same rules. Relevant differences may affect allocation, but participation should not depend on an unexplained distinction between "owners" and "everyone else". The organisation should specify whether eligibility depends on:
 
 * Accepted work.
 * Completion of an agreed period.
@@ -35,7 +35,7 @@ Thresholds should be proportionate and should not be manipulated to exclude peop
 
 
 
-## **Allocation**
+## Allocation
 
 Rights may be allocated using:
 
@@ -46,11 +46,11 @@ Rights may be allocated using:
 * Team allocations.
 * A hybrid method.
 
-Consistency does not require claiming that the formula measures each person’s exact economic value. The method should be understandable, reviewable and appropriate to the organisation.
+Consistency does not require claiming that the formula measures each person's exact economic value. The method should be understandable, reviewable and appropriate to the organisation.
 
 
 
-## **Relationship with current compensation**
+## Relationship with current compensation
 
 The agreement should distinguish:
 
@@ -60,11 +60,11 @@ The agreement should distinguish:
 * Surplus-sharing.
 * Financing claims.
 
-A surplus-sharing right should not be used to obscure a legal obligation to pay wages. Likewise, receiving a salary does not, by itself, settle whether someone should qualify for the organisation’s additional reward system. That question should be answered explicitly and consistently.
+A surplus-sharing right should not be used to obscure a legal obligation to pay wages. Likewise, receiving a salary does not, by itself, settle whether someone should qualify for the organisation's additional reward system. That question should be answered explicitly and consistently.
 
 
 
-## **Distribution conditions**
+## Distribution conditions
 
 The rules should define:
 
@@ -75,11 +75,11 @@ The rules should define:
 * How payments are calculated.
 * How avoidance or unfair delay can be challenged.
 
-“Payment if funds become available” is insufficient if no one knows who determines availability or under what criteria. Compensation rights are not a guarantee that an organisation will succeed and be able to pay out any surplus as a form of contribution dividend.
+"Payment if funds become available" is insufficient if no one knows who determines availability or under what criteria. Compensation rights are not a guarantee that an organisation will succeed and be able to pay out any surplus as a form of contribution dividend.
 
 
 
-## **Shared and non-financial benefits**
+## Shared and non-financial benefits
 
 Compensation need not be entirely individual or monetary. Contributors may prefer:
 
@@ -97,15 +97,15 @@ Some organisations may prefer shared benefits rather than individual surplus pay
 
 
 
-## **Risk and compensation**
+## Risk and compensation
 
 Risk can justify different compensation terms. Relevant factors include:
 
 * The amount exposed to loss.
 * The probability and severity of loss.
 * The delay before payment.
-* The contributor’s ability to recover assets.
-* The uncertainty of the organisation’s future.
+* The contributor's ability to recover assets.
+* The uncertainty of the organisation's future.
 
 A simple probability multiplier can illustrate a break-even calculation, but it does not establish a universally fair return.
 
@@ -113,7 +113,7 @@ For example, a 10% chance of receiving ten times an investment produces nominal 
 
 
 
-## **Fully paid contributions**
+## Fully paid contributions
 
 An important question is whether a contribution paid at its agreed rate should also receive future compensation rights to potentially benefit from something like dividend payments. As long as contributions are treated equally across the organisation this decision is up to each organisation to decide themselves. A complete implementation would state which approach it adopts such as:
 
@@ -121,10 +121,10 @@ An important question is whether a contribution paid at its agreed rate should a
 * Fully specified compensation with no additional entitlement.
 * Shared benefits rather than individual surplus claims.
 
-A general promise of a “fair reward” is not enough. Contributors need understandable procedures and enforceable terms explaining how rewards are determined, challenged and paid.
+A general promise of a "fair reward" is not enough. Contributors need understandable procedures and enforceable terms explaining how rewards are determined, challenged and paid.
 
 
 
-## **Expiry and accrued payments**
+## Expiry and accrued payments
 
 Expiry ends eligibility for additional compensation under the right. It should not cancel a payment that has already become owed. The agreement must distinguish future eligibility from existing payment obligations.

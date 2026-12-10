@@ -10,7 +10,7 @@ An organisation may have several groups with legitimate interests in its activit
 
 
 
-## **Mixed ownership and mixed governance are different**
+## Mixed ownership and mixed governance are different
 
 Mixed ownership means that more than one group holds legally recognised ownership interests. Mixed governance means that decision-making responsibilities are shared among different groups. An organisation can have mixed governance without mixed ownership.
 
@@ -20,7 +20,7 @@ Conversely, several groups can hold financial interests while ordinary managemen
 
 
 
-## **Potential benefits**
+## Potential benefits
 
 Shared governance can:
 
@@ -34,7 +34,7 @@ A community bank, for example, may benefit from both professional operational kn
 
 
 
-## **Potential difficulties**
+## Potential difficulties
 
 Mixed arrangements can also create:
 
@@ -48,7 +48,7 @@ These problems are especially likely when all groups are given broad authority o
 
 
 
-## **Decision-specific authority**
+## Decision-specific authority
 
 One approach is to divide responsibility by subject. For example:
 
@@ -65,7 +65,7 @@ These are just example suggestions. The appropriate allocation depends on the or
 
 
 
-## **Representative governance**
+## Representative governance
 
 Another approach is a board containing representatives from several groups. The governing documents should specify:
 
@@ -80,7 +80,7 @@ Representatives should understand whether they act solely as advocates for their
 
 
 
-## **Separate approval requirements**
+## Separate approval requirements
 
 Some decisions may require approval from more than one group. For example, changing worker membership rights might require worker approval, while selling a community asset might require public consent.
 
@@ -88,7 +88,7 @@ Such protections can prevent unilateral action, but excessive veto rights can pr
 
 
 
-## **Delegated rights and protected rights**
+## Delegated rights and protected rights
 
 A distinction is needed between authority that the main governing group may revoke and rights protected by an agreement or constitution.
 
@@ -104,7 +104,7 @@ A mixed-governance arrangement should therefore state which responsibilities are
 
 
 
-## **Choosing the simplest adequate arrangement**
+## Choosing the simplest adequate arrangement
 
 The objective is not to maximise the number of groups voting on every issue. It is to ensure that relevant interests are represented and protected at a proportionate administrative cost.
 

@@ -10,7 +10,7 @@ Leadership can help an organisation coordinate complex work and make timely deci
 
 
 
-## **Purpose of a leadership arrangement**
+## Purpose of a leadership arrangement
 
 The arrangement should explain why the role exists. Possible purposes include:
 
@@ -25,13 +25,13 @@ An organisation does not need to create leadership positions with broad authorit
 
 
 
-## **Role holder**
+## Role holder
 
 The document should identify the person or body appointed and the process used to select them. It should also state the qualifications or selection criteria relevant to the role. Legal appointment requirements may apply to directors and other formal officers.
 
 
 
-## **Scope of authority**
+## Scope of authority
 
 The role should identify:
 
@@ -42,11 +42,11 @@ The role should identify:
 * Financial limits.
 * Authority to delegate further.
 
-Specific authority is easier to evaluate than a general policy to “run the organisation”.
+Specific authority is easier to evaluate than a general policy to "run the organisation".
 
 
 
-## **Duration**
+## Duration
 
 A defined term creates a natural point for review. However, fixed terms do not prevent the same person from serving repeatedly if contributors continue to support them. Continuity can be beneficial. The important distinction is between renewable authority and an automatic permanent entitlement.
 
@@ -54,7 +54,7 @@ A leadership term ending may also have employment consequences that require sepa
 
 
 
-## **Responsibilities and standards**
+## Responsibilities and standards
 
 The arrangement can specify:
 
@@ -69,13 +69,13 @@ Performance should not be assessed solely through short-term financial results. 
 
 
 
-## **Compensation**
+## Compensation
 
-Leadership compensation should be documented separately from authority. A person’s position does not automatically establish that their contribution is more valuable than every other contribution. An organisation may reward exceptional non-managerial work more highly than a leadership role. Any incentive package should be examined for the behaviour it encourages.
+Leadership compensation should be documented separately from authority. A person's position does not automatically establish that their contribution is more valuable than every other contribution. An organisation may reward exceptional non-managerial work more highly than a leadership role. Any incentive package should be examined for the behaviour it encourages.
 
 
 
-## **Review and renewal**
+## Review and renewal
 
 The review process should consider:
 
@@ -90,7 +90,7 @@ Renewal should be a real decision rather than an automatic formality.
 
 
 
-## **Early removal**
+## Early removal
 
 The organisation should define grounds and procedures for early removal. These may include:
 
@@ -104,19 +104,19 @@ Removal processes should respect applicable law and provide appropriate procedur
 
 
 
-## **Overruling decisions**
+## Overruling decisions
 
 A constitution may allow certain leadership decisions to be reviewed or vetoed. Such powers should be carefully scoped. If every routine decision can be immediately reopened by a large group, the role may become ineffective. If no decision can be challenged, accountability may be inadequate.
 
 
 
-## **Transparency**
+## Transparency
 
-People should be able to understand the authority exercised over them. The organisation should disclose the role’s scope and accountability arrangements to relevant contributors, while protecting personal information and legitimate confidential terms. Public disclosure of every contractual detail is not always necessary.
+People should be able to understand the authority exercised over them. The organisation should disclose the role's scope and accountability arrangements to relevant contributors, while protecting personal information and legitimate confidential terms. Public disclosure of every contractual detail is not always necessary.
 
 
 
-## **Emergent leadership**
+## Emergent leadership
 
 Not every leadership role must be formally created in advance. People may naturally lead where they have relevant expertise or initiative. The important questions are whether:
 
