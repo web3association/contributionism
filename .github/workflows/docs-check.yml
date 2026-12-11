@@ -1,0 +1,27 @@
+name: Docs sync and style check
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verify Mintlify MDX, images, and docs.json match gitbook/
+        run: python3 scripts/sync_to_mintlify.py --check
+
+      - name: Lint Mintlify MDX pages
+        run: perl scripts/mintlify_check.pl --warn overview.mdx foreword-and-disclaimers.mdx introduction-and-scope reconsidering-perpetual-ownership considering-the-need-for-contribution-linked-rights the-contributionist-framework choosing-an-organisational-design valuing-and-rewarding-contributions governance-and-accountability implementation-and-organisational-lifecycle worked-examples-and-evaluation comparisons-limitations-and-open-questions future-implications-and-broader-interpretations background resources

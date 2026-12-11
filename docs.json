@@ -1,0 +1,155 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Contributionism",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#355D76",
+    "light": "#355D76",
+    "dark": "#355D76"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Contributionism",
+        "pages": [
+          "overview",
+          "foreword-and-disclaimers"
+        ]
+      },
+      {
+        "group": "Introduction",
+        "pages": [
+          "introduction-and-scope/contributionism-at-a-glance",
+          "introduction-and-scope/a-simple-worked-example",
+          "introduction-and-scope/common-questions"
+        ]
+      },
+      {
+        "group": "Reconsidering perpetual ownership",
+        "pages": [
+          "reconsidering-perpetual-ownership/how-conventional-share-ownership-works",
+          "reconsidering-perpetual-ownership/compensation-historical-claims-and-current-contributions",
+          "reconsidering-perpetual-ownership/governance-historical-control-and-current-participation",
+          "reconsidering-perpetual-ownership/contributions-deserve-rewards-but-not-perpetual-rights",
+          "reconsidering-perpetual-ownership/what-conventional-ownership-gets-right",
+          "reconsidering-perpetual-ownership/the-design-objectives-for-an-alternative"
+        ]
+      },
+      {
+        "group": "Considering the need for contribution-linked rights",
+        "pages": [
+          "considering-the-need-for-contribution-linked-rights/why-limiting-historical-rights-is-not-enough",
+          "considering-the-need-for-contribution-linked-rights/compensation-problems-when-contributions-do-not-create-comparable-rights",
+          "considering-the-need-for-contribution-linked-rights/governance-problems-when-contribution-does-not-create-influence",
+          "considering-the-need-for-contribution-linked-rights/misaligned-incentives-when-rights-are-separated-from-contribution",
+          "considering-the-need-for-contribution-linked-rights/when-different-governance-rights-are-justified"
+        ]
+      },
+      {
+        "group": "The contributionist framework",
+        "pages": [
+          "the-contributionist-framework/core-commitments-and-optional-choices",
+          "the-contributionist-framework/contribution-types-and-eligibility-for-rights",
+          "the-contributionist-framework/compensation-rights-and-temporary-surplus-sharing",
+          "the-contributionist-framework/governance-rights-and-justified-differences",
+          "the-contributionist-framework/issuance-duration-expiry-and-transfer",
+          "the-contributionist-framework/equal-treatment-transparent-priorities-and-accountable-leadership"
+        ]
+      },
+      {
+        "group": "Choosing an organisational design",
+        "pages": [
+          "choosing-an-organisational-design/organisational-purpose-and-intended-beneficiaries",
+          "choosing-an-organisational-design/worker-governed-organisations",
+          "choosing-an-organisational-design/consumer-and-donor-governed-organisations",
+          "choosing-an-organisational-design/public-ownership-and-common-assets",
+          "choosing-an-organisational-design/mixed-ownership-and-shared-governance",
+          "choosing-an-organisational-design/cooperative-and-contribution-proportional-approaches",
+          "choosing-an-organisational-design/choosing-a-suitable-configuration"
+        ]
+      },
+      {
+        "group": "Valuing and rewarding contributions",
+        "pages": [
+          "valuing-and-rewarding-contributions/approaches-to-value-each-contribution",
+          "valuing-and-rewarding-contributions/estimated-value-performance-and-long-term-impact",
+          "valuing-and-rewarding-contributions/risk-deferred-payment-and-return-expectations",
+          "valuing-and-rewarding-contributions/compensation-mechanisms",
+          "valuing-and-rewarding-contributions/allocating-surplus-and-funding-reinvestment",
+          "valuing-and-rewarding-contributions/reviewing-historical-contributions"
+        ]
+      },
+      {
+        "group": "Governance and accountability",
+        "pages": [
+          "governance-and-accountability/voting-eligibility-and-voting-power",
+          "governance-and-accountability/direct-delegated-and-representative-decision-making",
+          "governance-and-accountability/leadership-roles-and-contracts",
+          "governance-and-accountability/founder-continuity-and-succession",
+          "governance-and-accountability/contributor-protections-and-dispute-resolution",
+          "governance-and-accountability/decisions-affecting-communities-and-other-stakeholders",
+          "governance-and-accountability/selecting-parameters-and-documenting-rules"
+        ]
+      },
+      {
+        "group": "Implementation and organisational lifecycle",
+        "pages": [
+          "implementation-and-organisational-lifecycle/starting-a-contributionist-organisation",
+          "implementation-and-organisational-lifecycle/converting-an-existing-organisation",
+          "implementation-and-organisational-lifecycle/contribution-records-and-verification",
+          "implementation-and-organisational-lifecycle/financing-agreements-and-investor-protections",
+          "implementation-and-organisational-lifecycle/joining-leaving-retirement-and-inheritance",
+          "implementation-and-organisational-lifecycle/restructuring-sale-and-dissolution",
+          "implementation-and-organisational-lifecycle/tools-templates-and-operating-processes"
+        ]
+      },
+      {
+        "group": "Worked examples and evaluation",
+        "pages": [
+          "worked-examples-and-evaluation/a-minimal-end-to-end-example",
+          "worked-examples-and-evaluation/growth-business-examples",
+          "worked-examples-and-evaluation/stable-low-margin-and-cooperative-examples",
+          "worked-examples-and-evaluation/failure-delayed-returns-and-other-stress-tests",
+          "worked-examples-and-evaluation/sensitivity-to-different-parameters",
+          "worked-examples-and-evaluation/organisation-parameter-examples",
+          "worked-examples-and-evaluation/data-modelling-examples"
+        ]
+      },
+      {
+        "group": "Comparisons, limitations and open questions",
+        "pages": [
+          "comparisons-limitations-and-open-questions/comparison-with-existing-organisational-models",
+          "comparisons-limitations-and-open-questions/critiques-and-unresolved-trade-offs",
+          "comparisons-limitations-and-open-questions/evidence-assumptions-and-research-priorities",
+          "comparisons-limitations-and-open-questions/adoption-barriers-and-policy-options"
+        ]
+      },
+      {
+        "group": "Future implications and broader interpretations",
+        "pages": [
+          "future-implications-and-broader-interpretations/ai-automation-and-declining-demand-for-labour",
+          "future-implications-and-broader-interpretations/contributionism-beyond-organisations",
+          "future-implications-and-broader-interpretations/relationship-to-land-money-and-wider-economic-reform"
+        ]
+      },
+      {
+        "group": "Background",
+        "pages": [
+          "background/other-uses-of-the-term-contributionism"
+        ]
+      },
+      {
+        "group": "Resources",
+        "pages": [
+          "resources/connections-to-related-resources",
+          "resources/glossary",
+          "resources/sources-and-further-reading"
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "links": []
+  }
+}
