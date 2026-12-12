@@ -17,6 +17,9 @@ The page on [relationship to land, money and wider economic reform](../future-im
 ## Politics2
 
 * [**Nationalism**](https://docs.nationalism.io)**:** Examines self-determination and governance at the level of nations and regions. Contributionism applies a related idea—organisational self-determination—to organisations without proposing changes to public or political governance, making Nationalism useful reading for seeing how those governance principles differ in the political sphere.
+* [**Law**](https://law.politics2.org)**:** Examines ownership in law, time-limited rights and fair rule transitions, setting out the legal boundaries within which voluntary organisations design their own compensation and governance rules.
+* [**Governance**](https://governance.politics2.org)**:** Examines direct, delegated and representative decision-making in public communities, showing which governance tools carry over from voluntary organisations and where political decisions require different safeguards.
+* [**Identity**](https://identity.politics2.org)**:** Examines portable, verifiable records of work and reputation, which make contribution-linked pay and temporary governance rights practical to administer across organisations.
 
 <br>
 
