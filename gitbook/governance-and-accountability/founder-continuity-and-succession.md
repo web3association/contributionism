@@ -8,7 +8,7 @@ description: >-
 
 Founders may bring an initial vision, accept substantial uncertainty and coordinate the contributions needed to establish an organisation. Contributionism can recognise these vital contributions without treating founder status as a permanent entitlement to control.
 
-
+<br>
 
 ## Founding contributions
 
@@ -25,7 +25,7 @@ Founding a new organisation can involve:
 
 These contributions should be recorded and evaluated according to the organisation's rules. Registering the organisation is only one small part of this activity.
 
-
+<br>
 
 ## The case for continuity
 
@@ -41,7 +41,7 @@ A founder may reasonably want enough time and authority to execute an agreed pla
 
 This can provide clarity to both founders and later contributors.
 
-
+<br>
 
 ## The limits of founder protection
 
@@ -55,7 +55,7 @@ Continuity should not become immunity from accountability. Even during a foundin
 
 A long initial term should have an identifiable justification. Disclosure alone is not sufficient where later contributors have little realistic power to negotiate.
 
-
+<br>
 
 ## Protecting purpose without permanent personal control
 
@@ -70,7 +70,7 @@ Sometimes the underlying concern is preserving an organisation's mission rather 
 
 These mechanisms can protect continuity without giving a founder unrestricted control over every decision.
 
-
+<br>
 
 ## Family businesses
 
@@ -84,7 +84,7 @@ A family-operated organisation may wish to preserve accumulated expertise, relat
 
 A family member may become a leader through a transparent process. Their parent's contribution should not automatically become an unlimited source of personal governance entitlement. Seasonal and non-family workers should still receive clear compensation and appropriate protections.
 
-
+<br>
 
 ## Specialist and creative organisations
 
@@ -92,7 +92,7 @@ A band, architectural practice or artistic collective may preserve creative auth
 
 The scope should remain specific. Artistic control does not necessarily justify unilateral authority over every employment condition or financial claim.
 
-
+<br>
 
 ## Succession planning
 
@@ -102,7 +102,7 @@ A succession plan can identify interim authority, selection procedures and the i
 
 Historical financial rights should be handled separately from appointment to a leadership role.
 
-
+<br>
 
 ## The intended outcome
 

@@ -12,7 +12,7 @@ Its central aim is to maintain a meaningful connection between contribution, com
 
 An organisation may operate for decades or centuries. During that time, its contributors, activities and sources of value can change substantially. Contributionism asks whether rights created by historical contributions should continue indefinitely, or whether those rights should eventually end so that the organisation remains responsive to the people that are still contributing towards it.
 
-
+<br>
 
 ## The problem Contributionism seeks to address
 
@@ -32,13 +32,13 @@ Meanwhile, later contributors may receive wages or other fixed payments without 
 
 Contributionism treats this potential separation as an organisational design problem.
 
-
+<br>
 
 ## The proposed response
 
 Contributionism proposes that organisations should connect rights more systematically to contributions and prevent those rights from automatically providing unlimited, perpetual claims. The framework has three central features.
 
-
+<br>
 
 **Rights with defined limits**
 
@@ -48,7 +48,7 @@ Governance rights may expire after an agreed period or end when a relevant condi
 
 An important distinction is that limiting future participation does not necessarily mean cancelling a payment that has already become legally owed.
 
-
+<br>
 
 **Contribution-linked rights**
 
@@ -56,7 +56,7 @@ Organisations should apply clear and consistent rules when determining which con
 
 Comparable contributions should not receive fundamentally different treatment merely because one person is an established owner and another is not.
 
-
+<br>
 
 **Organisational self-determination**
 
@@ -71,7 +71,7 @@ Contributionism does not prescribe one voting system, compensation formula or wo
 
 An organisation must make these choices themselves and make them transparent and consistent.
 
-
+<br>
 
 ## Compensation and governance are different
 
@@ -81,7 +81,7 @@ A contributor may need protection for an unpaid financial claim without needing 
 
 Contributionism therefore distinguishes economic entitlements from decision-making authority, even when an organisation chooses to combine them in one instrument.
 
-
+<br>
 
 ## Where the model applies
 
@@ -91,7 +91,7 @@ Organisations exist for different reasons. Some primarily benefit the people who
 
 Many of the examples in this resource assume a market economy in which contributors are compensated using money. Some principles could also apply where organisations distribute benefits through shared facilities, housing, membership services, collective provision or non-monetary recognition. A monetary valuation of contributions is one approach among many, not a universal requirement. See [organisational purpose and intended beneficiaries](../choosing-an-organisational-design/organisational-purpose-and-intended-beneficiaries.md) and [Contributionism beyond organisations](../future-implications-and-broader-interpretations/contributionism-beyond-organisations.md).
 
-
+<br>
 
 ## What Contributionism does not guarantee
 

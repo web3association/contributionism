@@ -8,7 +8,7 @@ description: >-
 
 Labour can be evaluated at different stages. A more useful framework would distinguish between expected contribution, observed performance and longer-term impact. These are related perspectives, not necessarily three amounts that should always be added together.
 
-
+<br>
 
 ## Estimated value
 
@@ -16,7 +16,7 @@ Estimated value is assessed before or during the contribution period. It may ref
 
 Salaries and contracted fees often rely on this type of assessment. The estimate provides predictability. Contributors need to understand what they will receive without waiting years for every outcome to become clear.
 
-
+<br>
 
 ## Performance value
 
@@ -31,7 +31,7 @@ Performance review considers what the contributor actually did. Relevant questio
 
 Performance should not be reduced to output volume. Producing more work of poor quality can create additional costs. Preventing a serious problem from happening can be valuable even when it generates no visible output.
 
-
+<br>
 
 ## Impact value
 
@@ -45,7 +45,7 @@ Impact review considers the wider consequences of a contribution. Examples inclu
 
 Impact may emerge after the contributor's immediate task is complete. However, later success can also depend on subsequent work. Historical impact should not be attributed as though the original contribution acted independently of everything that followed.
 
-
+<br>
 
 ## Avoiding overlapping rewards
 
@@ -58,7 +58,7 @@ Suppose a worker receives a performance bonus for improving an internal system. 
 
 A record of compensation against each type of reward should be documented for clarity and justifying any compensation outcomes.
 
-
+<br>
 
 ## A practical review cycle
 
@@ -71,7 +71,7 @@ An organisation might use:
 
 Not every contribution requires every stage. A small organisation may use a simpler process. A shared-benefit organisation may focus mainly on whether responsibilities were fulfilled and whether improvements deserve recognition.
 
-
+<br>
 
 ## Evidence and uncertainty
 
@@ -79,7 +79,7 @@ Reviews should identify the evidence used. Possible evidence includes completed 
 
 Where attribution is uncertain, the organisation should state that uncertainty. A range, category or shared team allocation may be more honest than an apparently precise individual figure.
 
-
+<br>
 
 ## Review safeguards
 

@@ -10,7 +10,7 @@ Before deciding who receives rights, an organisation should establish why it exi
 
 Contributionism does not require every organisation to have the same purpose. An organisation may exist to provide livelihoods, serve members, deliver public services, support external recipients or pursue a combination of these goals. Its purpose should influence its compensation and governance arrangements.
 
-
+<br>
 
 ## Three separate questions
 
@@ -30,7 +30,7 @@ A charity may involve donors in selecting priorities without giving those donors
 
 Confusing purpose, ownership and governance can lead to unsuitable recommendations.
 
-
+<br>
 
 ## Contributor-benefit organisations
 
@@ -48,7 +48,7 @@ The distinguishing feature is the basis of the beneficiary relationship: priorit
 
 These organisations can still provide substantial benefits to consumers and communities. The classification identifies the primary intended beneficiary relationship, not every effect of their activities.
 
-
+<br>
 
 ## Member-benefit organisations
 
@@ -66,7 +66,7 @@ Membership may require fees, purchases or participation. However, benefits are o
 
 This distinction matters when considering voting rights. One member, one vote can reflect a membership relationship without implying that every member contributes an identical economic amount.
 
-
+<br>
 
 ## Public-benefit organisations
 
@@ -82,7 +82,7 @@ In the classification used here, a public-benefit organisation operates under pu
 
 Their governing mandate is not simply an agreement among current workers. Worker participation may improve operations, but the wider public retains a legitimate interest in priorities, access, service quality and the use of public assets.
 
-
+<br>
 
 ## Recipient-benefit organisations
 
@@ -98,7 +98,7 @@ A recipient-benefit organisation primarily serves people, communities or causes 
 
 Workers and donors help sustain the organisation, but they are not necessarily its primary intended beneficiaries. This creates an important governance question: how are the interests of recipients represented when recipients cannot easily participate or provide financial resources?
 
-
+<br>
 
 ## Using the classification
 

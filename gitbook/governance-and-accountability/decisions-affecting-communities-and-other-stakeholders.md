@@ -8,7 +8,7 @@ description: >-
 
 An organisation's decisions can affect people who do not work for it, invest in it, purchase from it or donate to it. Distinctions are therefore necessary between internal contributor governance and wider responsibilities.
 
-
+<br>
 
 ## External effects
 
@@ -16,13 +16,13 @@ An organisation may affect others through pollution, traffic, noise, resource us
 
 These effects can be significant even where the organisation's internal compensation and voting systems are fair.
 
-
+<br>
 
 ## Contributor agreement is not sufficient
 
 A unanimous internal vote does not justify imposing unlawful or unacceptable harm on others. Workers may favour an activity that preserves their jobs while damaging a local environment. Consumers may favour low prices supported by harmful supply-chain practices. An organisation needs external constraints and accountability as well as internal participation.
 
-
+<br>
 
 ## The role of law and public authority
 
@@ -30,7 +30,7 @@ Applicable law may establish requirements concerning planning approval, environm
 
 The organisation should identify these obligations before deciding that a matter is solely internal. Community consultation is not a substitute for obtaining required legal permission.
 
-
+<br>
 
 ## Identifying affected parties
 
@@ -38,7 +38,7 @@ Relevant parties may include nearby residents, service users, future users, work
 
 Some interests are difficult to represent directly. Future generations and non-human ecosystems cannot simply attend a membership meeting. Independent expertise and public institutions may therefore be necessary.
 
-
+<br>
 
 ## Participation methods
 
@@ -55,13 +55,13 @@ Appropriate methods can include:
 
 Not every affected person needs a vote on every internal decision. The method should reflect the nature, severity and distribution of the effect.
 
-
+<br>
 
 ## Influence based on degree of impact
 
 Giving greater weight to people more strongly affected can be a useful principle. However, measuring the degree of impact is difficult. The organisation should avoid using a seemingly precise formula to disguise contested judgments about health, livelihood, cultural significance, access to essential resources or long-term environmental risks. In some cases, rights and protections should apply regardless of whether the affected group can win a weighted vote.
 
-
+<br>
 
 ## Commitments and follow-through
 
@@ -69,13 +69,13 @@ Participation is meaningful only if the organisation explains how input affects 
 
 A consultation process should not merely provide the appearance of consent after the decision has already been made.
 
-
+<br>
 
 ## Conflicts between internal and external interests
 
 Where interests conflict, the organisation may need to consider revised plans, mitigation, compensation where appropriate, independent mediation, public determination or to make a decision where they do not proceed. There is no simple process or formula for resolving every such conflict.
 
-
+<br>
 
 ## The intended boundary
 

@@ -8,13 +8,13 @@ description: >-
 
 A contribution-based organisation can still be unfair. People may manipulate records, undervalue less visible work, concentrate voting power or change rules for their own benefit. Contributor protections are therefore part of the operating model, not an optional addition.
 
-
+<br>
 
 ## Clear and accessible rules
 
 Contributors should have access to the rules affecting eligibility, compensation, contribution assessment, voting, expiry, transfer, departure, amendment and complaints. Material terms should not be hidden in documents that participants cannot reasonably obtain or understand.
 
-
+<br>
 
 ## Information rights
 
@@ -27,7 +27,7 @@ A contributor may need sufficient evidence to challenge an allocation without re
 * Aggregate information needed to identify inconsistent treatment.
 * Material changes to the organisation's financial position.
 
-
+<br>
 
 ## Conflict-of-interest controls
 
@@ -35,7 +35,7 @@ People should disclose when a decision affects their own financial or governance
 
 It may be impractical to exclude every person affected by a general compensation policy. The process should distinguish ordinary shared interests from particular self-dealing.
 
-
+<br>
 
 ## Protection against retrospective changes
 
@@ -49,7 +49,7 @@ Current majorities should not be able to cancel or dilute existing entitlements 
 
 Different categories may require different approval and legal treatment.
 
-
+<br>
 
 ## Protection for non-voting contributors
 
@@ -63,7 +63,7 @@ A person without general voting rights still needs an effective way to enforce t
 
 Additional compensation is not a substitute for the ability to challenge a breach.
 
-
+<br>
 
 ## Review and appeal
 
@@ -77,13 +77,13 @@ A dispute process might proceed through:
 
 The organisation should specify deadlines, responsibilities and available remedies. The process should not require a contributor to risk their employment merely to question a record.
 
-
+<br>
 
 ## Retaliation and confidentiality
 
 People who raise concerns should be protected against retaliation. Sensitive complaints may require confidential reporting channels, particularly where leadership is involved. Privacy should not be used to hide decisions from legitimate scrutiny, but transparency should not expose complainants unnecessarily.
 
-
+<br>
 
 ## Remedies
 
@@ -91,13 +91,13 @@ Possible remedies for any disputes might involve correcting records, recalculati
 
 Clawing back completed payments raises additional legal and fairness questions. It should not be assumed to be available in every case.
 
-
+<br>
 
 ## External enforcement
 
 Internal governance does not replace courts, regulators, employment protections or other lawful remedies. Arbitration or mediation arrangements should not unlawfully remove rights or create prohibitive costs.
 
-
+<br>
 
 ## Evaluating the protection system
 

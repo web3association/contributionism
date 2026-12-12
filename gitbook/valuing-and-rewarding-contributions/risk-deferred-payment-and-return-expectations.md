@@ -8,7 +8,7 @@ description: >-
 
 People who accept financial uncertainty may reasonably expect different compensation from people receiving secure, immediate payment. Contributionism recognises this distinction while requiring care in how risk is measured and rewarded.
 
-
+<br>
 
 ## Identify what is actually at risk
 
@@ -29,7 +29,7 @@ For a worker, exposure might include:
 
 These risks are not identical. A worker who receives their full agreed pay has not accepted the same unpaid-compensation exposure as a worker who receives nothing. Job insecurity can still matter, but it should be identified separately rather than counted as though the entire salary remained unpaid.
 
-
+<br>
 
 ## Probability, severity and timing
 
@@ -43,7 +43,7 @@ Risk assessment should consider:
 
 The probability that an organisation survives is not necessarily the same as the probability that a particular claim will be paid in full. A company can survive while restructuring debts or failing to meet expected returns.
 
-
+<br>
 
 ## A simplified probability example
 
@@ -55,7 +55,7 @@ Ignoring time, costs and recovery on failure, a payout of approximately £77,778
 
 This is a simplified expected-value calculation, not a complete recommendation for fair compensation. It differs from simply adding 10% to the amount at risk.
 
-
+<br>
 
 ## Why simple multipliers are limited
 
@@ -70,7 +70,7 @@ Multipliers can help illustrate risk, but practical estimates are uncertain. Add
 
 A nominally appropriate multiplier could still produce an economically unworkable agreement.
 
-
+<br>
 
 ## Market capacity and affordability
 
@@ -85,7 +85,7 @@ The organisation should examine whether its plausible future revenue and surplus
 
 Personal enthusiasm can justify voluntarily accepting lower returns. It should not conceal unrealistic promises.
 
-
+<br>
 
 ## Risk is not the same as complexity
 
@@ -95,7 +95,7 @@ Complexity may justify higher compensation because it requires scarce expertise 
 
 Scoring both factors can be useful, but combining them into one multiplier requires justification and may count the same difficulty more than once.
 
-
+<br>
 
 ## Setting terms in advance
 
@@ -105,7 +105,7 @@ Retrospectively declaring a successful project "extremely risky" can allow insid
 
 Later adjustments may be appropriate when genuinely new information emerges, but the process should be protected against self-serving changes.
 
-
+<br>
 
 ## Legal and personal safeguards
 

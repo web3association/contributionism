@@ -8,11 +8,11 @@ description: >-
 
 Contribution valuation helps an organisation decide how to recognise work and resources. This often does not mean discovering an exact, universally correct price for every contribution.
 
-
+<br>
 
 ## Understanding each phase of a contribution
 
-
+<br>
 
 **1. Inviting contribution**
 
@@ -20,7 +20,7 @@ Contribution valuation helps an organisation decide how to recognise work and re
 * **Encouraging:** Clearly communicate the organisation's mission, priorities and rewards to attract the people and resources it needs.
 * **Accepting:** Decide how to select contributors and accept their contributions, using processes suited to the organisation's needs.
 
-
+<br>
 
 **2. Measuring contribution**
 
@@ -28,7 +28,7 @@ Contribution valuation helps an organisation decide how to recognise work and re
 * **Verifying:** Check that contributions are genuine and accurately recorded, especially when they influence rewards or decision-making rights.
 * **Evaluating:** Assess the quality, impact and value of contributions, using internal comparisons and relevant external examples.
 
-
+<br>
 
 **3. Rewarding contribution**
 
@@ -36,7 +36,7 @@ Contribution valuation helps an organisation decide how to recognise work and re
 * **Reflecting:** Review past contributions to recognise their long-term impact and consider additional rewards where appropriate.
 * **Appreciating:** Recognise and celebrate contributions through regular updates, events or other approaches that suit the organisation and its contributors.
 
-
+<br>
 
 ## Different meanings of value
 
@@ -51,7 +51,7 @@ An organisation may be interested in several different quantities:
 
 These quantities can differ substantially. A useful contribution may have been inexpensive to produce. An expensive project may generate little benefit. The organisation should state which meaning of value is being used for each decision.
 
-
+<br>
 
 ## Valuing financial capital
 
@@ -59,7 +59,7 @@ The nominal amount of a financial investment is usually straightforward to recor
 
 The amount invested is known. Its eventual impact and the price of its risk are often not as easily understood.
 
-
+<br>
 
 ## Valuing physical assets
 
@@ -75,7 +75,7 @@ Physical assets can be assessed using:
 
 The agreement must distinguish transferring ownership from lending or leasing the asset. An organisation should not credit the full ownership value of a machine when it has only received temporary use, unless the valuation method explicitly justifies that treatment.
 
-
+<br>
 
 ## Valuing intellectual assets
 
@@ -89,7 +89,7 @@ Intellectual property can be difficult to value before commercial use. Possible 
 
 Development cost is evidence of effort and resources used, but it is not necessarily a reliable measure of market value. Licensing also differs from transferring ownership.
 
-
+<br>
 
 ## Valuing labour
 
@@ -97,7 +97,7 @@ Labour valuation may consider agreed working time, role requirements, market rat
 
 The full effect of work may take time to become visible. Some effects may never be separately measurable. Market rates are useful reference points, but they also reflect bargaining power, scarcity and institutional conditions. They should not automatically be treated as a complete measure of contribution.
 
-
+<br>
 
 ## Joint production
 
@@ -107,7 +107,7 @@ A sales contract may depend on product quality, reputation, technical support an
 
 It cannot be assumed that all individual contributions can be independently added to reconstruct total organisational value.
 
-
+<br>
 
 ## Selecting a practical method
 
@@ -124,7 +124,7 @@ Possible approaches include:
 
 The method should be sufficiently reliable for its purpose and proportionate to the stakes.
 
-
+<br>
 
 ## Valuation is not an automatic debt
 

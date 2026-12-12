@@ -8,7 +8,7 @@ description: >-
 
 A new organisation provides an opportunity to establish contribution-linked arrangements before substantial ownership interests and financial commitments accumulate. However, describing an organisation as Contributionist is not enough. Its agreements, records and operating processes must explain how the model works in practice.
 
-
+<br>
 
 ## Begin with a limited, understandable design
 
@@ -25,7 +25,7 @@ A new organisation does not need to implement every mechanism discussed in this 
 
 Complex contribution scoring and automated governance can be added later if they provide a demonstrable benefit.
 
-
+<br>
 
 ## Establish the legal foundation
 
@@ -41,7 +41,7 @@ The founders should identify a legal structure capable of supporting the intende
 
 The organisation may use an existing company, cooperative, trust or another available form. The suitability of each depends on jurisdiction and purpose. The economic description of a contribution right can be translated into legally meaningful terms.
 
-
+<br>
 
 ## Document the founding agreement
 
@@ -58,7 +58,7 @@ A founding agreement should identify:
 
 Founders should distinguish resources they personally own from resources transferred to the organisation. For example, allowing the organisation to use a founder's equipment is different from transferring ownership of that equipment.
 
-
+<br>
 
 ## Record pre-launch contributions
 
@@ -66,7 +66,7 @@ Founding work often occurs before formal systems exist. The organisation should 
 
 Retrospective estimates may be necessary, but they should identify their evidence and uncertainty. An unexplained founding allocation can become the basis of long-term unfairness even if it is described as contribution-based.
 
-
+<br>
 
 ## Define the first rights
 
@@ -82,7 +82,7 @@ For each initial right, specify:
 
 Organisation should avoid issuing any broad promises such as "a fair future share" without a method for determining what that means.
 
-
+<br>
 
 ## Set initial financial expectations
 
@@ -98,7 +98,7 @@ Contributors should understand:
 
 An internal valuation cannot make an underfunded organisation financially secure. If workers are expected to accept reduced or deferred compensation, the arrangement must be lawful, explicit and genuinely understood.
 
-
+<br>
 
 ## Introduce a basic review cycle
 
@@ -112,7 +112,7 @@ A new organisation might review its arrangements after its first operating perio
 
 Changes should normally apply prospectively. Existing commitments should not become negotiable merely because the organisation is still experimenting.
 
-
+<br>
 
 ## Minimum operating documents
 

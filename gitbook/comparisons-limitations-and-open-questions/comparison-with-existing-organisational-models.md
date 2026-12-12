@@ -12,7 +12,7 @@ Worker participation, profit-sharing, limited financial claims, contribution rec
 
 Comparisons should therefore focus on specific features rather than treating Contributionism and existing models as entirely separate categories.
 
-
+<br>
 
 ## Dimensions for comparison
 
@@ -30,7 +30,7 @@ Useful questions include:
 
 An organisation may resemble Contributionism on some dimensions while differing substantially on others.
 
-
+<br>
 
 ## Conventional shareholder ownership
 
@@ -48,7 +48,7 @@ Contributionism differs primarily by seeking systematic contribution-linked trea
 
 This does not mean conventional companies cannot adopt contribution-related mechanisms. A company may introduce employee participation, profit-sharing, redeemable instruments or other arrangements within its existing legal form.
 
-
+<br>
 
 ## Worker cooperatives
 
@@ -62,7 +62,7 @@ Worker cooperatives commonly connect membership and governance to work within th
 
 Differences depend on the cooperative. Some cooperatives use relatively equal compensation rather than detailed contribution valuation. Some retain indivisible reserves or apply restrictions to the distribution of assets. These are not necessarily conflicts with Contributionism. A cooperative can respect contribution through shared benefits and consistent membership rules without pricing every individual output. The relevant question is how its financial and governance rights operate over time.
 
-
+<br>
 
 ## Multi-stakeholder cooperatives
 
@@ -77,7 +77,7 @@ Multi-stakeholder cooperatives can include workers, consumers, producers or othe
 
 Their existence also demonstrates why mixed participation should not be dismissed simply because it creates complexity. The important issue is whether the complexity is justified and effectively managed.
 
-
+<br>
 
 ## Employee ownership trusts
 
@@ -96,7 +96,7 @@ A trust may own enduring shares while individual employees do not personally hol
 * Can current contributors influence leadership?
 * Can value be extracted by a narrow historical group?
 
-
+<br>
 
 ## Steward-ownership arrangements
 
@@ -104,7 +104,7 @@ Steward-ownership arrangements generally seek to preserve organisational purpose
 
 These features can overlap with Contributionist objectives. However, steward-ownership does not necessarily allocate benefits according to contribution value or give all workers direct voting rights. The comparison should examine how each arrangement protects purpose, compensates contributors and selects those entrusted with control.
 
-
+<br>
 
 ## Profit-sharing and gainsharing
 
@@ -118,19 +118,19 @@ Profit-sharing connects part of worker compensation to organisational results. G
 
 A robust contractual profit-sharing scheme may nevertheless implement a significant part of the financial side of Contributionism. However the absence of legal shares does not make a compensation right unimportant.
 
-
+<br>
 
 ## Redeemable and limited-return instruments
 
 Existing financial arrangements can help with providing redemption, capped returns, fixed terms, revenue-linked payments and limited voting rights. These instruments demonstrate that financial participation need not always take the form of ordinary perpetual equity. However, an instrument's label does not establish its actual economic effect. A redeemable instrument may not be redeemed automatically. A capped claim may remain outstanding indefinitely. Default interest may alter the effective limit. The full terms matter.
 
-
+<br>
 
 ## Dynamic equity models
 
 Dynamic equity models adjust allocations as people contribute labour, money or other resources. They can be useful where early contributions are uncertain and fixed founding percentages would become inaccurate. Their relationship to Contributionism depends on what happens later. Some models use contribution tracking to determine an eventual permanent equity allocation. That improves initial allocation but does not necessarily limit the duration of historical claims. Contributionism adds a separate question: Should the resulting financial and governance rights continue indefinitely, or should they remain responsive to later contributions?
 
-
+<br>
 
 ## Summary comparison
 
@@ -145,7 +145,7 @@ Dynamic equity models adjust allocations as people contribute labour, money or o
 | Limited-return finance        | Defined financial entitlements                               | Are limits effective under transfer, default and renewal?            |
 | Dynamic equity                | Allocation based on changing contributions                   | Does the allocation eventually become perpetual?                     |
 
-
+<br>
 
 ## What is distinctive?
 

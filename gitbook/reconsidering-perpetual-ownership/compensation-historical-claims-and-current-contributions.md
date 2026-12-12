@@ -10,7 +10,7 @@ Ordinary shares commonly have no predetermined expiry date. Depending on their t
 
 This continuity can reward contributions whose value takes time to emerge. However, it can also allow a historical ownership allocation to determine who benefits from value created much later. Contributionism questions whether those financial rights should continue indefinitely without a defined limit or renewed justification.
 
-
+<br>
 
 ## Historical claims can limit financial participation for recent contributors
 
@@ -31,7 +31,7 @@ If every new contribution is instead rewarded with additional perpetual shares, 
 
 Contributionism proposes that recognising new contributions should be a normal feature of the organisation's rules, rather than depending entirely on existing owners agreeing to surrender part of their financial position.
 
-
+<br>
 
 ## Historical contributions can become disproportionately rewarded
 
@@ -46,7 +46,7 @@ The problem is that perpetual shares do not themselves determine when sufficient
 
 From a Contributionist perspective, a reward that was initially justified by contribution and risk can become increasingly disconnected from those grounds. This does not establish that every large return is excessive. Some contributions have unusually large and lasting effects. The concern is that perpetual ownership does not require the duration or scale of the resulting benefit to be justified again. The right continues because the shares remain outstanding. Contributionism therefore argues for explicitly considering both how much recognition a contribution should receive and how long the associated rights should last.
 
-
+<br>
 
 ## Inheritance can transfer continuing financial benefits without a new contribution
 
@@ -59,7 +59,7 @@ There are legitimate reasons to protect inherited savings and outstanding financ
 
 Contributionism questions the second arrangement because it allows the separation between contribution and benefit to continue across generations. The concern is not that inheritance necessarily imposes an additional operating cost or constitutes economic deadweight loss. It is that the right to benefit can persist independently of contribution by the person receiving it.
 
-
+<br>
 
 ## Comparable contributions can receive different financial treatment
 
@@ -67,7 +67,7 @@ Two people may provide similarly valuable contributions but receive very differe
 
 Differences in risk, timing and responsibility can justify different rewards. However, Contributionism argues that those differences should be assessed explicitly. Historical ownership status should not, by itself, determine who is entitled to benefit from future success.
 
-
+<br>
 
 ## Weak financial participation can discourage additional contribution
 
@@ -83,7 +83,7 @@ These outcomes are not inevitable. People also work for purpose, professional sa
 
 Starting a competing organisation may then become a route to financial participation that was unavailable within the existing organisation, even where improving the existing organisation would have required fewer resources.
 
-
+<br>
 
 ## The Contributionist response
 

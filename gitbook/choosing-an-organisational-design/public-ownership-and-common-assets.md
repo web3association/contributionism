@@ -10,13 +10,13 @@ Public ownership and common ownership concern resources whose purpose extends be
 
 Contributionism can inform how people participate in their operation, but it does not automatically determine who owns those resources.
 
-
+<br>
 
 ## Public ownership
 
 Public ownership generally means that assets or organisational interests are held by a government or another public body. Publicly owned organisations may provide infrastructure, healthcare, education, utilities, transport and cultural services. Their purpose and obligations arise from public authority and applicable law. Current workers do not automatically acquire a right to sell public assets merely because their labour helps maintain or improve them.
 
-
+<br>
 
 ## Worker participation within public organisations
 
@@ -35,13 +35,13 @@ Such arrangements can improve the use of practical knowledge without replacing p
 * Workplace decisions.
 * Financial decisions subject to public budgets and law.
 
-
+<br>
 
 ## Compensation in public organisations
 
 Public workers can receive compensation that recognises contribution, responsibility and performance. However, the concept of distributable surplus may be inappropriate or restricted. An unspent public budget is not necessarily a profit available for private distribution. It may be required for future services, reserves or return to the public authority. Contribution records can support recognition and evaluation without creating private ownership claims over public resources.
 
-
+<br>
 
 ## Changes in ownership
 
@@ -57,7 +57,7 @@ Records of historical work do not, by themselves, establish who should receive a
 
 Contribution records may inform a transition, but they cannot substitute for those decisions.
 
-
+<br>
 
 ## Common ownership
 
@@ -71,7 +71,7 @@ Common ownership concerns resources held or governed for a community rather than
 
 The relevant community and the rules governing access must be defined. "Common" does not mean that access is necessarily unrestricted or that no one is responsible for maintenance.
 
-
+<br>
 
 ## Separating resource governance from organisational governance
 
@@ -81,7 +81,7 @@ A community can govern a resource without governing every organisation that uses
 * The organisation manages its own work.
 * Agreements define access, payment, maintenance and acceptable use.
 
-
+<br>
 
 ## Historical contributions to common assets
 
@@ -93,7 +93,7 @@ People who establish or maintain a common resource may deserve compensation and 
 * Who can modify the rules.
 * How the resource's shared purpose is protected.
 
-
+<br>
 
 ## Relationship to Contributionism
 

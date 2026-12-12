@@ -12,7 +12,7 @@ Contributionism is a proposed economic model for organisations that keeps a mean
 
 This resource explains the case for the model, how it could be designed and run, and where its limits lie. It presents Contributionism as a way to organise rights and responsibilities, not as a guarantee that conflict and economic uncertainty will disappear.
 
-
+<br>
 
 ## What is covered
 
@@ -30,7 +30,7 @@ This resource explains the case for the model, how it could be designed and run,
 * **Background:** Other uses of the term Contributionism, and how they differ from the model in this resource.
 * **Resources:** Connections to the related resources, a glossary of the terms used, and sources and further reading.
 
-
+<br>
 
 ## What is not covered
 

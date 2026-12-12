@@ -8,7 +8,7 @@ description: >-
 
 An organisation should select its configuration by working through its actual needs rather than beginning with a preferred label. The following process provides a practical starting point.
 
-
+<br>
 
 ## Step 1: Define the purpose
 
@@ -22,7 +22,7 @@ State:
 
 A clear purpose makes later trade-offs easier to evaluate.
 
-
+<br>
 
 ## Step 2: Identify contribution relationships
 
@@ -36,7 +36,7 @@ List the contributions the organisation expects to rely on. For each relationshi
 
 Do not assume that the same person has only one relationship with the organisation.
 
-
+<br>
 
 ## Step 3: Separate asset ownership from governance
 
@@ -50,7 +50,7 @@ Determine:
 
 This is particularly important for public, charitable and common assets.
 
-
+<br>
 
 ## Step 4: Select a primary governance arrangement
 
@@ -64,7 +64,7 @@ Possible arrangements include:
 
 Identify any groups requiring additional protection even if they do not form the primary governing body.
 
-
+<br>
 
 ## Step 5: Choose compensation mechanisms
 
@@ -79,7 +79,7 @@ Specify how the organisation will handle:
 
 Avoid creating multiple overlapping mechanisms without explaining how they interact.
 
-
+<br>
 
 ## Step 6: Define the lifecycle of rights
 
@@ -94,13 +94,13 @@ For each right, document:
 * Treatment on departure or death.
 * Protection against amendment.
 
-
+<br>
 
 ## Step 7: Select a proportionate evaluation process
 
 Choose a method that the organisation can realistically maintain. A simple and consistently applied method may be preferable to a complex system that generates unreliable precision.
 
-
+<br>
 
 ## Step 8: Test difficult scenarios
 
@@ -117,7 +117,7 @@ Before adoption, consider the response if any of the following happens:
 
 If the proposed rules do not produce understandable answers, more design work is needed.
 
-
+<br>
 
 ## Step 9: Document and review
 
@@ -125,7 +125,7 @@ The organisation should produce a concise configuration statement covering its p
 
 Review dates should be specified, but reviews should not imply that existing rights can be rewritten without protection.
 
-
+<br>
 
 ## Illustrative configurations
 

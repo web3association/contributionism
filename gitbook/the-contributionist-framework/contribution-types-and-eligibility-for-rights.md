@@ -8,7 +8,7 @@ description: >-
 
 Contributionism distinguishes contribution relationships because different contributions can justify different compensation and governance arrangements. The central requirement is to make those arrangements explicit and apply them consistently.
 
-
+<br>
 
 ## Labour
 
@@ -27,7 +27,7 @@ These categories can overlap within the same job. A healthcare role, for example
 
 Comparable labour contributions should normally have access to the same applicable reward structure. Governance eligibility may include workplace participation, leadership selection, representative membership or other decision-specific rights. Any restrictions should have a documented rationale.
 
-
+<br>
 
 ## Capital
 
@@ -38,7 +38,7 @@ Capital investment can be highly beneficial to organisations at different stages
 * **Intellectual capital:** Intellectual assets such as patents, trademarks, copyrights or proprietary technology.
 * **Social capital:** Networks, relationships and social structures that can help with facilitating cooperation and economic transactions.
 
-
+<br>
 
 ## Consumption
 
@@ -46,7 +46,7 @@ In a market economy, consumption is the purchasing of goods or services. This is
 
 In some cases consumption might represent a form of participation in a consumer or member based organisation. This participation could result in the issuance of governance rights for influencing certain aspects of the organisation such as the priorities or general strategic direction.
 
-
+<br>
 
 ## Donation
 
@@ -54,7 +54,7 @@ People might make donations to certain organisations to help them with achieving
 
 Restrictions attached to donations, charitable duties and recipient interests must be respected. Voluntary labour should be distinguished clearly from work performed in expectation of compensation.
 
-
+<br>
 
 ## Eligibility matrix
 
@@ -66,13 +66,13 @@ Restrictions attached to donations, charitable duties and recipient interests mu
 | Donation                      | No ordinary financial return                                                        | Appropriate information or governance involvement within the organisation's purpose |
 | Voluntary labour              | Agreed non-financial treatment or benefits                                          | Participation according to clear organisational rules                               |
 
-
+<br>
 
 ## Contributions must be accepted or recognised
 
 A person should not be able to create an enforceable claim merely by declaring that they have helped an organisation. The organisation needs a process for requesting contributions, accepting offers, agreeing terms and recognising exceptional contributions after the event. This is particularly important for handling unsolicited work and subjective claims of influence.
 
-
+<br>
 
 ## Multiple contributions
 

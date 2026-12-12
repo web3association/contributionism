@@ -8,7 +8,7 @@ description: >-
 
 Contributionism includes ethical commitments, theoretical arguments and empirical predictions. These should be distinguished so that readers understand what is being proposed, what follows from a model and what has been demonstrated.
 
-
+<br>
 
 ## Ethical commitments
 
@@ -22,7 +22,7 @@ Examples include the view that:
 
 These are normative commitments. Evidence can inform their application, but it cannot establish them solely through a financial calculation.
 
-
+<br>
 
 ## Theoretical propositions
 
@@ -35,7 +35,7 @@ Theoretical propositions concern how arrangements are expected to behave. Exampl
 
 These claims may follow under specified assumptions. Their relevance depends on whether those assumptions fit actual organisations.
 
-
+<br>
 
 ## Empirical predictions
 
@@ -51,7 +51,7 @@ Empirical predictions concern real-world outcomes, such as:
 
 These require observation. The fact that a mechanism is intended to improve incentives does not demonstrate that it does so.
 
-
+<br>
 
 ## What illustrative models can establish
 
@@ -73,7 +73,7 @@ It cannot establish:
 
 The distinction should remain explicit.
 
-
+<br>
 
 ## Evidence from related models
 
@@ -81,7 +81,7 @@ Existing research on cooperatives, employee ownership, profit-sharing, participa
 
 For example, evidence about employee ownership does not automatically establish the effect of expiring financial rights. Evidence about profit-sharing does not necessarily establish the value of contribution-weighted voting. The mechanism being tested must match the claim being made.
 
-
+<br>
 
 ## Priority 1: Define the minimum model
 
@@ -97,7 +97,7 @@ Research should first clarify what counts as a Contributionist arrangement. This
 
 A model cannot be evaluated consistently if its defining features change between examples.
 
-
+<br>
 
 ## Priority 2: Compare practical alternatives
 
@@ -112,7 +112,7 @@ Testing should compare complete arrangements rather than an ideal Contributionis
 
 The comparison should include administrative and financing costs.
 
-
+<br>
 
 ## Priority 3: Study valuation reliability
 
@@ -126,7 +126,7 @@ Research should examine whether different evaluators reach similar conclusions. 
 
 A system that produces unstable valuations may be unsuitable for allocating large financial or governance consequences.
 
-
+<br>
 
 ## Priority 4: Test financing
 
@@ -141,7 +141,7 @@ Relevant questions include:
 
 These questions are especially important for high-risk and capital-intensive activity.
 
-
+<br>
 
 ## Priority 5: Study long-term incentives
 
@@ -157,7 +157,7 @@ Short pilots may miss the effects of expiry. Longer observation should examine:
 
 The core proposal concerns change over time, so evidence must eventually cover that change.
 
-
+<br>
 
 ## Priority 6: Examine distributional effects
 
@@ -172,7 +172,7 @@ Research should report outcomes for different groups rather than only organisati
 
 A favourable average can conceal systematic disadvantage.
 
-
+<br>
 
 ## Standards for evidence reporting
 

@@ -8,13 +8,13 @@ description: >-
 
 Contributionism can be implemented using ordinary organisational tools. The priority is reliable rules and records, not technological complexity.
 
-
+<br>
 
 ## A practical documentation set
 
 An organisation may use the following templates.
 
-
+<br>
 
 **Configuration statement**
 
@@ -27,7 +27,7 @@ Summarises:
 * Compensation approach.
 * Treatment of historical rights.
 
-
+<br>
 
 **Contributor agreement**
 
@@ -40,13 +40,13 @@ Records:
 * Duration.
 * Departure and dispute terms.
 
-
+<br>
 
 **Contribution and rights registers**
 
 Track contributions, active entitlements, payments and expiry.
 
-
+<br>
 
 **Distribution worksheet**
 
@@ -59,25 +59,25 @@ Calculates:
 * Payments.
 * Remaining entitlements.
 
-
+<br>
 
 **Leadership mandate**
 
 Defines authority, duration, review and removal.
 
-
+<br>
 
 **Decision log**
 
 Records proposals, approvals, conflicts of interest and implementation responsibilities.
 
-
+<br>
 
 **Departure statement**
 
 Summarises the rights and obligations remaining when someone leaves.
 
-
+<br>
 
 ## A recurring operating cycle
 
@@ -95,7 +95,7 @@ A typical cycle might include:
 
 The timing can be monthly, quarterly, annually or linked to milestones. Not every process must occur at the same frequency.
 
-
+<br>
 
 ## Spreadsheets
 
@@ -111,7 +111,7 @@ Spreadsheets can be sufficient for a small organisation. Useful safeguards inclu
 
 A spreadsheet should not silently change historical rights when a parameter is edited.
 
-
+<br>
 
 ## Dedicated software
 
@@ -127,13 +127,13 @@ As complexity grows, software may provide:
 
 Software should support the agreed rules rather than introduce hidden assumptions.
 
-
+<br>
 
 ## Automation and AI
 
 Automation can reduce repetitive work. AI may assist with summarising contribution evidence or identifying inconsistencies, but its output should not be treated as an authoritative valuation. Potential problems include bias, missing context, inaccurate attribution, overweighting measurable outputs, inability to explain a decision and exposure of confidential information. People should be able to challenge consequential automated assessments.
 
-
+<br>
 
 ## Blockchain and smart contracts
 
@@ -147,7 +147,7 @@ A blockchain may help record transactions or execute defined payment rules. Howe
 
 Automated execution can make errors harder to correct. Upgrade, pause and dispute mechanisms require careful design.
 
-
+<br>
 
 ## Administrative proportionality
 

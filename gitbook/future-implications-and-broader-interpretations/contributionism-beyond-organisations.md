@@ -10,7 +10,7 @@ The organisational model described in this resource can be understood as one app
 
 This broader interpretation is related to the organisational proposal, but it is not identical to it.
 
-
+<br>
 
 ## The narrower organisational model
 
@@ -24,7 +24,7 @@ The narrower model concerns:
 
 Its boundaries are relatively identifiable because an organisation can define membership, contracts and decision-making procedures.
 
-
+<br>
 
 ## The broader economic question
 
@@ -41,7 +41,7 @@ At the level of an economy, the relevant contributions are much more difficult t
 
 These benefits cannot always be attributed to a current organisation or an identifiable individual claimant. A broad contribution-based economy therefore requires additional principles beyond those used for internal organisational accounting.
 
-
+<br>
 
 ## Organisational contribution is not total social contribution
 
@@ -56,31 +56,31 @@ A person's paid work does not capture everything they contribute to society. Imp
 
 Conversely, an activity that generates substantial organisational revenue may impose wider social costs. Financial success and social contribution should not be treated as identical.
 
-
+<br>
 
 ## Contribution and need
 
 Some people cannot provide the types of contribution that markets or organisations reward. Others provide valuable work that is difficult to measure. A broader framework must therefore consider how rights and access arise from need, citizenship, residency, disability, childhood, care obligations, shared ownership and basic human protections. Not every legitimate entitlement needs to be earned through a recorded contribution.
 
-
+<br>
 
 ## Public governance
 
 Democratic participation ordinarily rests on political membership and legal equality, not on an assessment of economic productivity. Contributionism is not a proposal to give wealthier or more productive citizens greater political voting power. Organisational governance and public governance have different purposes and sources of legitimacy. Temporary residence or changing community membership may affect local eligibility, but those questions should be resolved through appropriate democratic and legal principles.
 
-
+<br>
 
 ## Non-market settings
 
 Where goods and services are not allocated primarily through market exchange, contribution can still matter. An organisation may use agreed responsibilities, shared access, collective provision, rotating tasks, mutual support or recognition to influence these allocations. Detailed monetary valuations may be unnecessary or inappropriate. The framework's principles of clarity, accountability and respect for commitments can remain relevant without requiring every benefit to be priced.
 
-
+<br>
 
 ## Avoiding a universal contribution score
 
 A broad interpretation should not imply that every person needs a permanent, comprehensive contribution rating. Such a system could create surveillance, exclusion, bias, pressure to perform measurable activity, loss of privacy and excessive central control. Different communities and organisations can recognise contribution in different ways. A local assessment should not become a universal judgment of a person's worth.
 
-
+<br>
 
 ## Defining the broader project honestly
 

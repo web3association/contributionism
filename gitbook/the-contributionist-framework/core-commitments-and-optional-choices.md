@@ -13,7 +13,7 @@ Contributionism addresses two connected organisational problems:
 
 The framework therefore combines limits on historical rights with consistent rules for recognising new contributions.
 
-
+<br>
 
 ## Core commitment: contribution-linked compensation
 
@@ -23,7 +23,7 @@ For labour, a recommended default is that comparable workers have access to the 
 
 Capital may be compensated through a different instrument, such as a defined repayment or contingent financing agreement. Equal treatment does not require treating different contribution relationships as identical.
 
-
+<br>
 
 ## Core commitment: appropriate governance participation
 
@@ -37,7 +37,7 @@ Governance rights should reflect the decisions involved and the relevant contrib
 
 Not every contribution must create every governance right. However, exclusions should not simply reproduce unaccountable control by an established group.
 
-
+<br>
 
 ## Core commitment: limits on historical rights
 
@@ -51,7 +51,7 @@ A contribution should not automatically create unlimited, perpetual financial pa
 
 The type of limit must fit the right. A debt that remains unpaid is not equivalent to an unlimited claim on future surplus. Expiry of future eligibility should not erase an accrued payment obligation.
 
-
+<br>
 
 ## Core commitment: protection of issued rights
 
@@ -66,13 +66,13 @@ A right must be more than an expression of goodwill. The organisation should res
 
 Current decision-makers should not be able to remove historical rights arbitrarily or avoid them through self-serving financial decisions.
 
-
+<br>
 
 ## Core commitment: accountable differences
 
 Different rights or rewards should have an identifiable basis. Organisations may adopt different roles, compensation levels and decision-making powers. They should explain those differences and provide a way to challenge inconsistent treatment. Transparent explanation is necessary, but not sufficient where a restriction is unlawful or substantively abusive.
 
-
+<br>
 
 ## Core commitment: transparent arrangements
 
@@ -86,7 +86,7 @@ Contributors should be able to understand the rules relevant to their participat
 * Dispute resolution.
 * Relevant risks.
 
-
+<br>
 
 ## Optional mechanisms
 
@@ -103,7 +103,7 @@ Organisations can choose among:
 
 No single scoring system or technology is required.
 
-
+<br>
 
 ## Remaining specification questions
 

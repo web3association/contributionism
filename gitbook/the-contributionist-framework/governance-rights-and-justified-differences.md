@@ -8,7 +8,7 @@ description: >-
 
 Governance rights allow contributors to influence specified decisions. They should be designed around responsibility, relevant interests and accountability rather than issued as an undifferentiated reward.
 
-
+<br>
 
 ## Governance is not one indivisible power
 
@@ -26,7 +26,7 @@ An organisation makes many kinds of decisions, including:
 
 These decisions do not need to use the same electorate or voting method. For example, a technical team may select its working tools, while the wider workforce selects directors and investors receive protection against specified changes to financing terms.
 
-
+<br>
 
 ## Separate eligibility, scope and voting weight
 
@@ -46,7 +46,7 @@ A person can have strong rights over decisions affecting their financial claim w
 
 No approach is automatically the fairest in every situation.
 
-
+<br>
 
 ## Historical and current contributors
 
@@ -57,7 +57,7 @@ Historical contributors may retain financial interests after their active involv
 
 Current participation can justify ordinary governance eligibility. Historical claims may justify narrower protections. Linking the duration of governance rights automatically to the duration of every compensation claim is therefore one option, not a universal necessity.
 
-
+<br>
 
 ## Default participation
 
@@ -72,7 +72,7 @@ For worker-governed organisations, a useful default is that eligible workers hav
 
 The exact arrangement can vary.
 
-
+<br>
 
 ## Justified restrictions
 
@@ -87,7 +87,7 @@ Some organisations may restrict particular decisions to a subset of contributors
 
 Relevant reasons may include specialist responsibility, a founding mandate, financial protection or a legally defined public purpose. A reason for controlling one decision should not automatically justify control over all others.
 
-
+<br>
 
 ## Capital-provider protections
 
@@ -101,13 +101,13 @@ Investors may need protection against misuse of funds or changes that undermine 
 
 Protective rights do not necessarily require general operational control. The scope should reflect the risk and purpose of the agreement.
 
-
+<br>
 
 ## Delegation and accountability
 
 Contributors may delegate authority to teams, elected representatives, executives, specialist committees or external advisers with a defined mandate. Delegation should identify the decisions covered, the duration, reporting obligations, limits and review or removal procedures. A person need not participate directly in every decision to possess meaningful governance rights.
 
-
+<br>
 
 ## Compensation does not replace every governance protection
 
@@ -121,13 +121,13 @@ Additional compensation may be appropriate where a contributor agrees to a narro
 
 The organisation should not assume that a payment makes every exclusion reasonable.
 
-
+<br>
 
 ## Historical contributors
 
 Former contributors may retain financial claims after their ordinary governance eligibility ends. Their interests can be protected through agreements, information rights or targeted consent provisions. General operational voting need not continue merely because some financial entitlement remains outstanding.
 
-
+<br>
 
 ## External interests
 

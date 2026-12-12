@@ -8,7 +8,7 @@ description: >-
 
 Some organisations may appropriately give consumers or donors a substantial role in governance. These arrangements should be evaluated according to their purpose, participation structure and decision-making responsibilities. They should not be assumed to require every consumer or donor to vote on every operational matter.
 
-
+<br>
 
 ## Consumer governance
 
@@ -23,7 +23,7 @@ Consumer governance gives users or purchasers influence over an organisation tha
 
 Examples can include consumer cooperatives, mutual services and community facilities. The relevant relationship may be membership rather than the value of each purchase.
 
-
+<br>
 
 ## Consumer voting eligibility
 
@@ -39,7 +39,7 @@ A spending-based voting system gives greater influence to larger purchasers. Tha
 
 One member, one vote provides a different balance. It recognises equal membership standing rather than proportional spending. The choice should follow the organisation's purpose.
 
-
+<br>
 
 ## Donor governance
 
@@ -52,7 +52,7 @@ Donor governance gives people who provide donations influence over relevant orga
 
 Donor involvement can increase trust and engagement. However, donations do not automatically justify general ownership or control. Charitable and other restricted assets may be subject to legal duties that cannot be displaced by donor preferences.
 
-
+<br>
 
 ## Protecting recipients
 
@@ -69,7 +69,7 @@ A suitable arrangement may therefore include:
 
 The ability to donate more does not automatically determine whose needs will be considered the most important.
 
-
+<br>
 
 ## Participation and scale
 
@@ -87,7 +87,7 @@ The important questions are:
 
 These questions also arise in worker and shareholder governance.
 
-
+<br>
 
 ## Relationship with workers
 
@@ -97,7 +97,7 @@ A consumer-governed organisation can therefore delegate operations to workers wh
 
 Similarly, donors might influence programme priorities without determining individual staff schedules.
 
-
+<br>
 
 ## Maintaining current eligibility
 

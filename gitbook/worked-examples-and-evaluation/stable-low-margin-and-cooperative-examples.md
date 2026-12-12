@@ -8,7 +8,7 @@ description: >-
 
 Not every organisation experiences substantial growth or generates large surpluses. Contributionism must also make sense where current compensation and service quality are more important than exceptional financial returns.
 
-
+<br>
 
 ## Example A: A low-margin restaurant
 
@@ -18,13 +18,13 @@ Temporary compensation rights may still exist, but they produce no payment durin
 
 The quality of current pay, scheduling, working conditions and governance may matter more than a hypothetical future dividend. The organisation should not use compensation rights to imply that low wages will inevitably be corrected later.
 
-
+<br>
 
 ## A later modest distribution
 
 Suppose the restaurant later has £12,000 available under its distribution policy. If all five workers hold equal eligible participation, each receives £2,400. Alternatively, an agreed approach could use some resources for additional paid leave, improved equipment, training or shared benefits. The organisation must distinguish a collectively selected benefit from an individual payment already owed. An existing individual entitlement cannot automatically be redirected simply because a majority prefers another use.
 
-
+<br>
 
 ## Example B: A professional cooperative
 
@@ -38,7 +38,7 @@ A professional cooperative may prioritise:
 
 It might assess contributions using role commitments and working time rather than detailed impact scoring. This can be consistent with Contributionism when eligibility is fair, commitments are clear, historical claims have defined limits and contributors can challenge unequal treatment. The absence of an individual impact multiplier does not mean contributions are being ignored.
 
-
+<br>
 
 ## Example C: A maintenance-intensive organisation
 
@@ -53,7 +53,7 @@ A stable organisation may need substantial annual spending on equipment replacem
 
 Otherwise temporary rights may appear generous on paper while rarely producing payments.
 
-
+<br>
 
 ## Example D: A member facility
 
@@ -67,7 +67,7 @@ A community sports facility may rely mainly on membership fees, with a small amo
 
 In such an organisation, contribution recognition is primarily about fair participation and treatment rather than creating a financial claim for every activity.
 
-
+<br>
 
 ## What these examples reveal
 

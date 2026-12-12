@@ -15,7 +15,7 @@ However, establishing that a contribution deserves a reward does not, by itself,
 
 The following arguments explain why these questions should not be treated as equivalent.
 
-
+<br>
 
 ## "They accepted a serious risk of loss"
 
@@ -32,7 +32,7 @@ However, recognising risk does not automatically determine the appropriate durat
 
 These factors can support a substantial return without automatically establishing a permanent claim on every future outcome.
 
-
+<br>
 
 **Financial contribution example**
 
@@ -52,7 +52,7 @@ With perpetual shares, the investor may continue benefiting through dividends or
 
 Contributionism argues that organisations should explicitly consider limits rather than assume that indefinite participation is the only way to compensate risk. The argument is not that a finite investment mathematically proves a particular cap. It is that risk justifies compensation, while perpetuity requires a further justification.
 
-
+<br>
 
 ## "They took the initiative"
 
@@ -67,7 +67,7 @@ However, initiative is not exclusive to founders or early investors. Later contr
 
 The fact that initiative occurred early does not, by itself, justify giving it unlimited priority over equally valuable initiative occurring later.
 
-
+<br>
 
 ## "They started the organisation"
 
@@ -83,7 +83,7 @@ Starting an organisation involves more than registering a legal entity. It can r
 
 These contributions are important. However, founding is still a set of contributions that can be identified, evaluated and rewarded. Founder status alone does not explain why someone should retain a permanent claim over work performed decades later, including work in activities that did not exist when the organisation began. A founder may receive substantial compensation, longer compensation rights or a defined leadership mandate without receiving unlimited authority by default.
 
-
+<br>
 
 ## "Without their contribution, the organisation would not exist"
 
@@ -97,7 +97,7 @@ Some early contributions are necessary conditions for the organisation's existen
 
 An organisation's continued existence usually depends on a sequence of contributions. Contributionism therefore asks how those contributions should be recognised together rather than treating the earliest necessary contribution as permanently decisive.
 
-
+<br>
 
 ## "Their capital is still supporting the organisation"
 
@@ -111,7 +111,7 @@ Capital can continue producing benefits after it is initially supplied. Equipmen
 
 Continuing benefit can justify continuing compensation under appropriate terms. It does not automatically establish that the original investor should govern unrelated future activities indefinitely.
 
-
+<br>
 
 ## "Permanent rights are necessary to attract investors"
 
@@ -126,7 +126,7 @@ Contributionism cannot assume that ordinary loans can reproduce all of these fea
 
 The Contributionist argument is therefore not that perpetual equity serves no purpose. It is that its usefulness should be weighed against its long-term consequences, and alternatives should be tested where they may achieve a better balance.
 
-
+<br>
 
 ## "Stable control is needed to protect the original vision"
 
@@ -141,7 +141,7 @@ Continuity can be valuable, particularly during a long development process. Howe
 
 This can preserve continuity without assuming that the founder must retain permanent control.
 
-
+<br>
 
 ## The central rationale
 

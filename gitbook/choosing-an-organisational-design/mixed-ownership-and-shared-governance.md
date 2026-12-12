@@ -8,7 +8,7 @@ description: >-
 
 An organisation may have several groups with legitimate interests in its activities. Workers, consumers, donors, investors and communities can each contribute something important. The challenge is to give those interests appropriate protection without making every decision unnecessarily complex.
 
-
+<br>
 
 ## Mixed ownership and mixed governance are different
 
@@ -18,7 +18,7 @@ For example, workers may govern ordinary operations while consumers elect a serv
 
 Conversely, several groups can hold financial interests while ordinary management remains delegated to one leadership team.
 
-
+<br>
 
 ## Potential benefits
 
@@ -32,7 +32,7 @@ Shared governance can:
 
 A community bank, for example, may benefit from both professional operational knowledge and community representation.
 
-
+<br>
 
 ## Potential difficulties
 
@@ -46,7 +46,7 @@ Mixed arrangements can also create:
 
 These problems are especially likely when all groups are given broad authority over the same decisions without a clear process for resolving disagreement.
 
-
+<br>
 
 ## Decision-specific authority
 
@@ -63,7 +63,7 @@ One approach is to divide responsibility by subject. For example:
 
 These are just example suggestions. The appropriate allocation depends on the organisation and legal setting.
 
-
+<br>
 
 ## Representative governance
 
@@ -78,7 +78,7 @@ Another approach is a board containing representatives from several groups. The 
 
 Representatives should understand whether they act solely as advocates for their group or owe duties to the organisation as a whole. Legal duties may constrain the answer.
 
-
+<br>
 
 ## Separate approval requirements
 
@@ -86,7 +86,7 @@ Some decisions may require approval from more than one group. For example, chang
 
 Such protections can prevent unilateral action, but excessive veto rights can produce deadlock. The organisation should establish escalation, mediation and fallback procedures.
 
-
+<br>
 
 ## Delegated rights and protected rights
 
@@ -102,7 +102,7 @@ A mixed-governance arrangement should therefore state which responsibilities are
 * Constitutionally reserved.
 * Required by law.
 
-
+<br>
 
 ## Choosing the simplest adequate arrangement
 
