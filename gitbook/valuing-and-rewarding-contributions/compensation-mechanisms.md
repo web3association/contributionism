@@ -8,7 +8,7 @@ description: >-
 
 An organisation can use several compensation mechanisms. The aim is not to adopt all of them, but to select a combination that is understandable, affordable and aligned with its priorities.
 
-
+<br>
 
 ## Salaries and wages
 
@@ -16,7 +16,7 @@ Salaries and wages provide predictable compensation for current work. They can r
 
 Predictable pay is particularly important for contributors who cannot afford to make their livelihood dependent on uncertain future distributions.
 
-
+<br>
 
 ## Individual bonuses
 
@@ -24,7 +24,7 @@ Individual bonuses recognise performance or outcomes beyond an agreed baseline. 
 
 Risks include favouritism, metric manipulation, excessive focus on short-term outcomes or undervaluing collaboration. Bonuses should not routinely become a substitute for paying a reasonable agreed base amount.
 
-
+<br>
 
 ## Team bonuses
 
@@ -37,7 +37,7 @@ Team bonuses recognise collective outcomes. They can be appropriate where:
 
 The organisation still needs a fair method for distributing the team award. Some possible approaches include equal allocation, working-time adjustment or a combination of shared and role-based elements.
 
-
+<br>
 
 ## Deferred or retention bonuses
 
@@ -45,7 +45,7 @@ Some bonuses may be paid over time or depend on continued participation. Any agr
 
 These arrangements can have different legal consequences. A contributor should not discover after leaving that an apparently earned reward was actually conditional on remaining for several more years.
 
-
+<br>
 
 ## Contribution dividends
 
@@ -60,7 +60,7 @@ Contribution dividends provide eligible contributors with a share of distributab
 
 The legal classification of the payment will depend on the arrangement.
 
-
+<br>
 
 ## Capital compensation
 
@@ -75,7 +75,7 @@ Capital providers may receive returns through:
 
 These mechanisms have different implications for cash flow and risk. Revenue-sharing can require payments even when the organisation has no profit. Fixed debt payments can create distress. Contingent surplus participation can reduce immediate pressure but provide less certainty to the contributor.
 
-
+<br>
 
 ## Shared benefits
 
@@ -91,7 +91,7 @@ Shared benefits may include:
 
 They can be particularly valuable where contributors prefer stability and community over highly differentiated financial outcomes. Eligibility should be clear and consistent.
 
-
+<br>
 
 ## Recognition and intrinsic motivation
 
@@ -106,7 +106,7 @@ Not every valuable incentive is compensation. People may also value:
 
 Organisations should support these motivations without using them to justify unfair financial treatment. Meaningful work does not eliminate the need to honour payment commitments.
 
-
+<br>
 
 ## Choosing a balanced package
 

@@ -8,7 +8,7 @@ description: >-
 
 Shares can provide more than financial benefits. They can also give holders authority over an organisation's leadership and major decisions. Ordinary voting shares commonly have no predetermined expiry date. Their holders may therefore retain influence long after their original contribution or active involvement has ended. Contributionism questions whether historical ownership should automatically provide continuing authority over an organisation whose contributors, activities and circumstances have changed.
 
-
+<br>
 
 ## Governance rights can be purchased without ongoing involvement
 
@@ -23,7 +23,7 @@ Contributionism's concern is that authority can be acquired and retained through
 
 Allowing temporary governance rights to be transferred would still create some separation between contribution and control. The difference is that the transferred rights would retain their original limits rather than automatically becoming permanent.
 
-
+<br>
 
 ## Historical rights can restrict the influence of later contributors
 
@@ -38,7 +38,7 @@ The issue is not necessarily an ever-growing number of historical votes. A fixed
 
 Contributionism argues that governance should have a way to respond to changes in relevant participation, rather than relying solely on established owners voluntarily issuing new voting rights.
 
-
+<br>
 
 ## Existing holders may resist issuing new rights
 
@@ -48,7 +48,7 @@ Issuing voting rights to new contributors can reduce the relative influence of e
 
 Contributionism seeks to reduce that dependence by establishing eligibility and issuance rules in advance. The same concern applies within a contribution-based system. Existing members should not be able to preserve control by arbitrarily preventing new contributors from qualifying.
 
-
+<br>
 
 ## Leadership can remain accountable to historical owners rather than current contributors
 
@@ -67,7 +67,7 @@ Current workers may have limited influence over this chain unless they also hold
 
 Historical shareholders may nevertheless support the leadership because it produces satisfactory financial returns. The concern is not that worker preferences must override every other interest. It is that people responsible for the organisation's continuing operation may lack a meaningful formal route to influence those governing them.
 
-
+<br>
 
 ## Historical governance rights can create information and coordination problems
 
@@ -81,7 +81,7 @@ People who are no longer involved may have less direct knowledge of the organisa
 
 Perpetual rights do not necessarily increase the number of shareholders, and representative governance can manage many of these difficulties. Rights that only last temporarily would still require administration. The more precise concern is that indefinite eligibility can preserve governance influence after the practical basis for informed participation has weakened.
 
-
+<br>
 
 ## Inheritance can transfer authority without contribution or selection
 
@@ -95,7 +95,7 @@ A person may inherit voting shares and gain influence over an organisation witho
 
 The recipient may exercise that authority responsibly. However, their entitlement does not depend on demonstrating competence or alignment with current contributors. Contributionism distinguishes protecting inherited financial interests from inheriting indefinite authority over other people's work. An estate may reasonably retain a payment claim without automatically receiving permanent control over the organisation owing that payment.
 
-
+<br>
 
 ## The Contributionist response
 

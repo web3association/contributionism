@@ -14,7 +14,7 @@ Three principles guide the design of contribution-linked rights:
 
 They connect the framework's mechanisms to the problems it is intended to address.
 
-
+<br>
 
 ## Equal treatment of contributions
 
@@ -28,7 +28,7 @@ Equal treatment means that comparable contributions are considered under consist
 
 Existing members should not be able to preserve their position simply by preventing others from becoming eligible contributors without a valid organisational reason.
 
-
+<br>
 
 ## Transparent priorities
 
@@ -45,7 +45,7 @@ Contributors should know what the organisation is trying to achieve and how that
 
 Those priorities should not be used retrospectively to disregard existing commitments. They should inform the agreements people accept and the decisions made through the organisation's governance process. Priorities can also conflict. An organisation might choose lower short-term distributions to improve resilience or reduce environmental harm. Those choices should be communicated clearly. Transparency helps people decide whether the organisation matches their values and expectations.
 
-
+<br>
 
 ## Accountable leadership
 
@@ -61,7 +61,7 @@ Leadership can help organisations coordinate complex work, make difficult decisi
 
 A capable leader can serve for many years. What matters is that continuing authority remains justified and accountable.
 
-
+<br>
 
 ## Less dependence on goodwill
 
@@ -74,7 +74,7 @@ These principles seek to make fair treatment more reliable. Contributors should 
 
 Goodwill remains valuable, but it should complement rights rather than substitute for them.
 
-
+<br>
 
 ## The combined standard
 

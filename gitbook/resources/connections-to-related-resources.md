@@ -2,7 +2,7 @@
 
 Contributionism sits alongside several other resources that examine related institutions. They share a concern with unearned income, self-government and the rewards of contribution, but each makes its own case and needs its own evidence.
 
-
+<br>
 
 ## Economy2
 
@@ -12,19 +12,19 @@ Contributionism sits alongside several other resources that examine related inst
 
 The page on [relationship to land, money and wider economic reform](../future-implications-and-broader-interpretations/relationship-to-land-money-and-wider-economic-reform.md) explores these links in more depth, including the ideas of Henry George and Silvio Gesell.
 
-
+<br>
 
 ## Politics2
 
 * [**Nationalism**](https://docs.nationalism.io)**:** Examines self-determination and governance at the level of nations and regions. Contributionism applies a related idea—organisational self-determination—to organisations without proposing changes to public or political governance, making Nationalism useful reading for seeing how those governance principles differ in the political sphere.
 
-
+<br>
 
 ## Web3 Treasuries
 
 * [**Treasuries**](https://docs.web3treasuries.org)**:** Examines how shared funds should be held, governed and spent. Its framework is directly relevant to how a Contributionist organisation decides on [allocating surplus and funding reinvestment](../valuing-and-rewarding-contributions/allocating-surplus-and-funding-reinvestment.md).
 
-
+<br>
 
 ## Each case stands on its own
 

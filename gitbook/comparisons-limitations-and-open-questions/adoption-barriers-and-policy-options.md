@@ -10,13 +10,13 @@ Contributionism can develop through voluntary organisational experiments, suppor
 
 An organisation does not need an economy-wide transformation before testing clearer contribution records or broader participation. Conversely, some proposed rights cannot be implemented reliably without suitable legal support.
 
-
+<br>
 
 ## Barrier: existing owners may not wish to convert
 
 Existing owners may reasonably expect compensation for giving up valuable interests. A conversion can therefore require negotiation, valuation, financing, tax planning, consent and a credible transition plan. The proposal should not assume that voluntary conversion will be attractive to every owner. New organisations may be a more practical starting point for testing the full arrangement.
 
-
+<br>
 
 ## Barrier: legal uncertainty
 
@@ -32,7 +32,7 @@ Participants may be reluctant to adopt unfamiliar rights where their classificat
 
 Legal clarity can be as important as software.
 
-
+<br>
 
 ## Barrier: unfamiliar administration
 
@@ -47,7 +47,7 @@ Accountants, payroll providers, lawyers and governance advisers may lack establi
 
 Templates should be adapted to local law rather than presented as universally valid.
 
-
+<br>
 
 ## Barrier: contributor uncertainty
 
@@ -63,43 +63,43 @@ Prospective contributors may find unfamiliar rights difficult to compare with or
 
 Complexity can reduce informed consent even where the underlying intention is fair.
 
-
+<br>
 
 ## A staged adoption path
 
 A practical development path could proceed through several stages.
 
-
+<br>
 
 **Stage 1: Clarify the specification**
 
 Resolve the minimum requirements and the most important lifecycle questions.
 
-
+<br>
 
 **Stage 2: Produce worked designs**
 
 Develop complete examples with legal, financial and governance assumptions stated.
 
-
+<br>
 
 **Stage 3: Run limited pilots**
 
 Test specific mechanisms in organisations able to manage the risks.
 
-
+<br>
 
 **Stage 4: Evaluate independently**
 
 Publish benefits, costs, failures and changes.
 
-
+<br>
 
 **Stage 5: Develop reusable infrastructure**
 
 Improve templates, software, professional support and training based on observed needs.
 
-
+<br>
 
 **Stage 6: Consider wider policy**
 
@@ -107,13 +107,13 @@ Use evidence to assess whether legal recognition, incentives or mandatory protec
 
 The stages may overlap, but large-scale promotion should not substitute for resolving basic implementation problems.
 
-
+<br>
 
 ## Existing cooperatives and employee-owned organisations
 
 These organisations may provide useful environments for testing contribution records, temporary compensation rights or revised governance arrangements. However, they should not be treated as incomplete versions of Contributionism. Some may already achieve the relevant objectives through different mechanisms and may have little reason to adopt additional complexity.
 
-
+<br>
 
 ## Conventional businesses
 
@@ -127,7 +127,7 @@ A conventional company may adopt selected mechanisms, including:
 
 Such changes can be valuable even without complete conversion. Descriptions should state which parts of the framework have actually been adopted.
 
-
+<br>
 
 ## Digital and Web3 organisations
 
@@ -141,7 +141,7 @@ Digital organisations may find it easier to record some transactions and operate
 
 No technology makes an organisation Contributionist by itself.
 
-
+<br>
 
 ## Possible legal reforms
 
@@ -157,7 +157,7 @@ Depending on evidence and jurisdiction, reforms might support:
 
 These are possible policy areas, not a complete legislative programme.
 
-
+<br>
 
 ## Mandatory issuance of rights
 
@@ -173,7 +173,7 @@ A legal requirement that all qualifying labour or capital contributions receive 
 
 The desirability of broad distribution of compensation right does not remove the need to evaluate the consequences involved with this change.
 
-
+<br>
 
 ## Voluntary identity and verification
 

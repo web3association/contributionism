@@ -8,7 +8,7 @@ description: >-
 
 This example follows a small organisation through four years. It illustrates how short term payment and temporary compensation and governance rights can be kept separate. The figures are hypothetical. They are not pilot results, a recommended compensation level or a complete accounting model.
 
-
+<br>
 
 ## The arrangement
 
@@ -22,7 +22,7 @@ Alice starts a small design organisation in year one. Bob joins in year two. Ali
 
 The compensation figures assume work and legal conditions under which the arrangement is permitted.
 
-
+<br>
 
 ## Initial finance
 
@@ -33,7 +33,7 @@ An investor provides £20,000. The organisation spends £12,000 on equipment, le
 
 The investor receives no ordinary worker voting rights and no unlimited participation in later profits. The agreement provides appropriate information and financial protections.
 
-
+<br>
 
 ## Distribution policy
 
@@ -46,7 +46,7 @@ The organisation adopts the following simplified policy:
 
 The example assumes that each distribution is also legally permissible and supported by distributable funds under the actual legal structure. Cash availability alone would not establish that legal condition.
 
-
+<br>
 
 ## Operating cash flows
 
@@ -70,7 +70,7 @@ In year three, £16,000 remains after the financing payment. Half is distributed
 
 In year four, the financing has been repaid. Half of the £24,000 operating cash generated is distributed.
 
-
+<br>
 
 ## Current compensation
 
@@ -85,7 +85,7 @@ These payments are included in ordinary cash costs. There is no unpaid salary in
 
 Their additional compensation payments are calculated separately.
 
-
+<br>
 
 ## Participation units
 
@@ -104,7 +104,7 @@ Her year-two units expire after the year-four distribution.
 
 Bob continues receiving new units for his work.
 
-
+<br>
 
 ## Distribution payments
 
@@ -116,7 +116,7 @@ Bob continues receiving new units for his work.
 
 Rounding is applied consistently. The figures show that Alice can receive recognition for historical work after leaving, while Bob's participation increases through continuing work and the expiry of older claims.
 
-
+<br>
 
 ## Governance
 
@@ -130,13 +130,13 @@ Alice no longer votes on ordinary operations, but Bob cannot simply cancel her r
 
 The constitution and agreements should also prevent avoidance through excessive related-party payments, asset transfers or other actions intended to defeat her entitlement.
 
-
+<br>
 
 ## What happens to retained cash?
 
 At the end of year four, the organisation retains £37,000. That money belongs to the organisation. It is not automatically Bob's personal property merely because he is the remaining active worker. The governing documents must specify how retained assets are treated on future distributions, sale or dissolution.
 
-
+<br>
 
 ## What the example establishes
 

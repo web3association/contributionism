@@ -8,7 +8,7 @@ description: >-
 
 A model should be tested under adverse conditions, not only successful ones. Stress tests reveal whether rights remain understandable and whether protections work when interests conflict.
 
-
+<br>
 
 ## Test 1: No surplus before expiry
 
@@ -23,13 +23,13 @@ An organisation issues three-year duration compensation rights but generates no 
 
 A contingent right can legitimately produce no payment, but it should not have been presented as guaranteed compensation.
 
-
+<br>
 
 ## Test 2: Success immediately after expiry
 
 A major product becomes profitable shortly after early rights expire. This tests the balance between contractual certainty and retrospective fairness. The organisation should apply its disclosed late-impact policy rather than inventing a rule to favour whichever group currently controls the vote.
 
-
+<br>
 
 ## Test 3: Deliberate postponement
 
@@ -44,7 +44,7 @@ Current controllers could retain resources until historical rights expire, then 
 
 A fixed expiry date without anti-avoidance protections can create strong incentives for manipulation.
 
-
+<br>
 
 ## Test 4: Revenue collapse
 
@@ -59,13 +59,13 @@ Revenue falls by half while compensation and financing obligations remain. The m
 
 Participation units cannot absorb a cash shortfall unless the underlying agreements actually make those payments contingent.
 
-
+<br>
 
 ## Test 5: Failure before loan repayment
 
 The organisation closes with insufficient assets to repay all claims. The model should apply plausible legal priorities and recovery assumptions. It should not automatically distribute remaining assets according to contribution units if creditors have superior claims.
 
-
+<br>
 
 ## Test 6: A disputed contribution assessment
 
@@ -80,13 +80,13 @@ A contributor's valuation is reduced shortly before a distribution or election. 
 
 The process must be usable before the disputed decision becomes irreversible.
 
-
+<br>
 
 ## Test 7: Departure before payment
 
 A worker leaves after completing a contribution period but before distribution. The outcome should follow the agreement, not the current group's preference. The model should also test dismissal immediately before a threshold or vesting date.
 
-
+<br>
 
 ## Test 8: A dominant contributor
 
@@ -100,7 +100,7 @@ One person's contribution score gives them a governing majority. Questions inclu
 
 Temporary dominance can still be harmful.
 
-
+<br>
 
 ## Test 9: Acquisition or asset transfer
 
@@ -113,7 +113,7 @@ An attractive sale offer arrives shortly before rights expire. The model should 
 * Residual assets.
 * Conflicts of interest.
 
-
+<br>
 
 ## Recording the result
 

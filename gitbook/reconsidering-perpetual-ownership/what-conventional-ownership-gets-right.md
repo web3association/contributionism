@@ -8,7 +8,7 @@ description: >-
 
 A proposed alternative should explain how it will preserve the useful functions of the arrangement it seeks to change. Conventional equity addresses several genuine organisational problems.
 
-
+<br>
 
 ## Financing uncertain activity
 
@@ -22,7 +22,7 @@ This arrangement can be attractive where outcomes are highly uncertain and ordin
 
 A Contributionist financing model must address the same uncertainty rather than assume that every investment can safely become a conventional loan.
 
-
+<br>
 
 ## Sharing gains and losses
 
@@ -30,7 +30,7 @@ Equity exposes investors to both upside and downside. Fixed or capped financial 
 
 This does not mean that perpetual equity is necessary. It establishes a problem that any alternative instruments must solve.
 
-
+<br>
 
 ## Rewarding contributions before their value is known
 
@@ -40,7 +40,7 @@ Equity provides a relatively simple way to share later outcomes without trying t
 
 Contributionism also recognises uncertain and delayed value. Its challenge is to create workable limits without requiring unrealistically precise predictions.
 
-
+<br>
 
 ## Protecting long-term commitments
 
@@ -52,7 +52,7 @@ A contribution-based organisation needs credible protection against the same pro
 
 The expiry of a right should follow the agreed arrangement instead of being a convenient decision by whichever group currently holds a majority.
 
-
+<br>
 
 ## Transferability and liquidity
 
@@ -64,7 +64,7 @@ Restricting transfer may protect contributor alignment, but it can also make an 
 
 Temporary instruments therefore need explicit transfer and liquidity arrangements.
 
-
+<br>
 
 ## Scalable governance
 
@@ -74,7 +74,7 @@ Although this structure can create accountability problems, delegation itself is
 
 Contributionism can preserve delegation while changing who appoints leaders, how authority is renewed and which protections apply.
 
-
+<br>
 
 ## Recognising entrepreneurship accurately
 
@@ -86,7 +86,7 @@ These are substantive contributions that deserve evaluation.
 
 The Contributionist position is not that founding work is trivial. It is that founding work should be rewarded for its value, impact and risk without automatically justifying unlimited rights over every later contribution.
 
-
+<br>
 
 ## The standard for an alternative
 

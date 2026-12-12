@@ -12,7 +12,7 @@ These example data models are provided to explore some simple implementations of
 
 The current data models can be found here: [https://docs.google.com/spreadsheets/d/1XasP4CGMToaDjvrL0S-T8NUE20WeTgNQPN\_P31PH3xs](https://docs.google.com/spreadsheets/d/1XasP4CGMToaDjvrL0S-T8NUE20WeTgNQPN_P31PH3xs)
 
-
+<br>
 
 ## Novel product
 
@@ -23,7 +23,7 @@ The novel product example looks to show an organisation that goes through large 
 * Risk: 10/10, product has never been created before.
 * Complexity: 8/10, product is complex and no existing examples, required capital investment loan to get started.
 
-
+<br>
 
 ## SaaS
 
@@ -34,7 +34,7 @@ A SaaS product example looks to show an organisation with modest growth but that
 * Risk: 6/10, Moderate risk but also a lot of other example companies who have done similar business models.
 * Complexity: 7/10, Software startups are fairly complex and require a high level of skill and expertise across different domain areas.
 
-
+<br>
 
 ## Clothing producer
 
@@ -45,7 +45,7 @@ The clothing company example shows a fairly fast growth company that repays all 
 * Risk: 6/10, Moderate risk as it is often a competitive market and often requires the development of a strong brand image to attract and retain consumers.
 * Complexity: 5/10, Moderate complexity with handling distribution, online administration and marketing at different scales as the organisation grows.
 
-
+<br>
 
 ## Marketing agency
 
@@ -56,7 +56,7 @@ The marketing agency example shows an organisation that immediately starts makin
 * Risk: 4/10, Fairly low risk as it is a very similar business model to what exists in the market and there is proven demand for this type of marketing work.
 * Complexity: 6/10, Moderate complexity as the most effective marketing approaches and skills needed can often change over time.
 
-
+<br>
 
 ## Restaurant
 

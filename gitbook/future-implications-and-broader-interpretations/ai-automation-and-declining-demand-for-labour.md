@@ -8,7 +8,7 @@ description: >-
 
 AI, robotics and other forms of automation may change how organisations create value and how people contribute to them. The scale and timing of these changes remain uncertain. Contributionism can be considered against several possible outcomes rather than assume one inevitable future.
 
-
+<br>
 
 ## Automation can complement or replace work
 
@@ -23,7 +23,7 @@ Technology can:
 
 The effect on total labour demand depends on more than technical capability. Costs, regulation, consumer preferences, organisational adoption and new uses of labour also matter.
 
-
+<br>
 
 ## Attribution becomes more difficult
 
@@ -40,7 +40,7 @@ An AI-assisted output may depend on:
 
 It may be misleading to attribute the entire result to the person who entered the final instruction. Equally, using an automated tool does not make the operator's judgment irrelevant. Contribution valuation could examine the actual combination of inputs rather than assuming that visible final actions account for all value.
 
-
+<br>
 
 ## AI as an evaluation tool
 
@@ -63,7 +63,7 @@ However, it might also:
 
 An AI-generated contribution score should not be treated as an objective measurement merely because it is numerical. Consequential assessments require human accountability and a meaningful appeal process.
 
-
+<br>
 
 ## Ownership of automated productive systems
 
@@ -71,7 +71,7 @@ If an organisation becomes highly automated, a relatively small group may contro
 
 For example, if current labour becomes the primary basis for governance while very little labour remains necessary, a small maintenance team could gain control over assets serving a large population. This outcome may be inconsistent with the intended purpose of the organisation. The appropriate response may involve consumer, public or common ownership rather than simply recalculating worker contribution units.
 
-
+<br>
 
 ## The problem of creating work to retain rights
 
@@ -85,7 +85,7 @@ If rights depend heavily on continuing human activity, participants may have an 
 
 These responses change the relationship between contribution and entitlement and should be acknowledged as substantive design choices.
 
-
+<br>
 
 ## Distribution beyond participating workers
 
@@ -98,7 +98,7 @@ If automation substantially reduces the need for paid labour, organisational com
 * Broader ownership of productive assets.
 * Reduced working time.
 
-
+<br>
 
 ## Meaningful contribution beyond necessity
 
@@ -106,7 +106,7 @@ People may continue collaborating even where survival depends less on paid work.
 
 Transparent priorities, accountable leadership and fair recognition can remain useful in these settings. However, access to basic necessities should not automatically be made conditional on a detailed organisational contribution score.
 
-
+<br>
 
 ## The main implication
 

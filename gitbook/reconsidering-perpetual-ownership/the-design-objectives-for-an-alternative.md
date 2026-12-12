@@ -10,7 +10,7 @@ Contributionism should be evaluated against explicit objectives.
 
 No organisational structure will maximise every desirable outcome simultaneously. The purpose of these objectives is to make trade-offs visible.
 
-
+<br>
 
 ## 1. Consistent treatment of contributions
 
@@ -20,7 +20,7 @@ Differences in compensation or authority should have an identifiable justificati
 
 Consistency does not require identical outcomes.
 
-
+<br>
 
 ## 2. Recognition of historical value
 
@@ -28,7 +28,7 @@ People should be able to receive rewards for work and investment whose benefits 
 
 An organisation should not treat a contribution as irrelevant merely because its contributor has left.
 
-
+<br>
 
 ## 3. Meaningful participation for recent contributors
 
@@ -36,7 +36,7 @@ Historical rights should not indefinitely prevent current contributors from part
 
 The framework should make room for new contributions without depending entirely on voluntary concessions from established rights holders.
 
-
+<br>
 
 ## 4. Protection of commitments
 
@@ -44,7 +44,7 @@ Agreed rights should be clear and enforceable.
 
 Current majorities should not be free to cancel historical claims, redefine contributions opportunistically or change distribution rules solely for their own benefit.
 
-
+<br>
 
 ## 5. Financial sustainability
 
@@ -52,7 +52,7 @@ Compensation arrangements must be compatible with the organisation's resources a
 
 An internal contribution valuation does not create cash. Promised rewards need to distinguish between guaranteed obligations and contingent participation in uncertain outcomes.
 
-
+<br>
 
 ## 6. Effective governance
 
@@ -60,7 +60,7 @@ The organisation must be capable of making informed, timely decisions.
 
 Inclusive participation should be balanced with appropriate delegation, expertise and clear responsibility.
 
-
+<br>
 
 ## 7. Proportionate administrative effort
 
@@ -70,7 +70,7 @@ A small organisation may need a simple process. A larger organisation may requir
 
 More measurement will not always mean better measurement.
 
-
+<br>
 
 ## 8. Protection against exploitation
 
@@ -84,7 +84,7 @@ The model should protect people with limited bargaining power, including contrib
 
 Transparency alone is not sufficient protection.
 
-
+<br>
 
 ## 9. Respect for external obligations
 
@@ -92,7 +92,7 @@ Internal contributor agreement cannot justify harming others or overriding publi
 
 Organisations must respect applicable law, community interests and restrictions on public or charitable assets.
 
-
+<br>
 
 ## 10. Capacity to learn
 
@@ -100,7 +100,7 @@ Contributionism is a developing proposal. Organisations should be able to test a
 
 However, experimentation should not become a justification for retrospectively weakening existing commitments.
 
-
+<br>
 
 ## The central balance
 

@@ -12,7 +12,7 @@ These differences are better understood as design choices than as a strict oppos
 
 A cooperative can compete effectively in a market. An organisation with differentiated individual rewards can also rely heavily on teamwork.
 
-
+<br>
 
 ## A shared-benefit approach
 
@@ -30,7 +30,7 @@ Such an organisation may choose not to assign a detailed financial value to ever
 
 It still needs to recognise differences in responsibility, identify problems and ensure that commitments are fulfilled. Simplicity does not mean an absence of accountability.
 
-
+<br>
 
 ## A contribution-proportional approach
 
@@ -53,7 +53,7 @@ This approach can provide strong incentives for exceptional work. It also introd
 
 The method should therefore be selected for its practical usefulness, not because every contribution is assumed to have a precise objective value.
 
-
+<br>
 
 ## Combining approaches
 
@@ -67,7 +67,7 @@ An organisation can combine shared and differentiated rewards. For example:
 
 Similarly, equal voting rights can coexist with differentiated compensation. Financial value does not automatically establish competence to govern every subject.
 
-
+<br>
 
 ## Individual and collective performance
 
@@ -75,7 +75,7 @@ Many outcomes depend on complementary contributions. A product may require excel
 
 Team rewards can help preserve cooperation where individual attribution is uncertain. Individual recognition can still be appropriate where a person's contribution is clearly distinguishable.
 
-
+<br>
 
 ## Freedom of choice and meaningful consent
 
@@ -87,7 +87,7 @@ Contributors should be able to understand an organisation's approach before join
 * Minimum standards.
 * Clear amendment procedures.
 
-
+<br>
 
 ## What remains common
 

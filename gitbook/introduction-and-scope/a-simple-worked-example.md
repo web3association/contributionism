@@ -10,7 +10,7 @@ A small example can illustrate how contribution-linked rights might operate.
 
 This example is deliberately simplified. It demonstrates the distinction between payment, temporary financial participation and governance. It is not a complete legal or accounting model.
 
-
+<br>
 
 ## Starting the organisation
 
@@ -18,7 +18,7 @@ Alice starts a design organisation in year one. She receives an agreed salary fo
 
 Each annual allocation remains active during the year in which it is issued and the following two years. Units issued in year one therefore expire at the end of year three. The units are contractual participation measures in this example. They are not assumed to be ordinary legal shares.
 
-
+<br>
 
 ## A second contributor joins
 
@@ -29,7 +29,7 @@ Bob joins at the beginning of year two. Alice and Bob both complete a full year 
 
 Bob has 100 active units from year two. If the organisation makes a distributable surplus payment at the end of year two, the agreed formula allocates two thirds to Alive and one third to Bob. This reflects the organisation's chosen method of recognising recent historical contributions. It does not claim that Alice necessarily created exactly twice as much economic value as Bob. An organisation could use a different allocation method, including differentiated contribution values or equal shared benefits.
 
-
+<br>
 
 ## Alice leaves
 
@@ -47,7 +47,7 @@ Alice stops receiving new contribution units, but her existing units remain acti
 
 The table assumes distributions occur immediately before the relevant year-end expiry and that Bob continues receiving 100 units each year. Alice can therefore continue benefiting from her historical work for a limited period after leaving. Her original contributions do not create a claim on every future year of the organisation's success.
 
-
+<br>
 
 ## Governance is handled separately
 
@@ -59,7 +59,7 @@ However, the organisation cannot simply cancel her remaining financial entitleme
 
 More consequential changes affecting outstanding rights could require additional consent or another protective process.
 
-
+<br>
 
 ## An investor provides capital
 
@@ -71,7 +71,7 @@ The agreement might also contain protective conditions, such as restrictions on 
 
 The example assumes the investor's agreed financial return is represented by the loan rather than by labour participation units. Whether particular capital arrangements should also participate in surplus distributions is a design question that the organisation must settle explicitly.
 
-
+<br>
 
 ## What happens if there is no surplus?
 
@@ -79,7 +79,7 @@ Contribution units do not guarantee that a surplus will exist. If the organisati
 
 This is different from an earned salary or a loan repayment that has become legally due. Those obligations cannot simply be treated as optional surplus distributions. Likewise, the expiry of Alice's future participation units would not automatically cancel a payment that is still owed to her.
 
-
+<br>
 
 ## What the example demonstrates
 

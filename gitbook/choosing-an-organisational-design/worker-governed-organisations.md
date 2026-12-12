@@ -8,7 +8,7 @@ description: >-
 
 A worker-governed organisation gives people who contribute labour meaningful authority over its direction or operation. Worker governance is a compelling starting point for many organisations because workers often have the most continuous involvement in their activities. However, worker governance and worker ownership are not identical. An organisation can have worker participation while its assets are held by a trust, public body or another legal structure.
 
-
+<br>
 
 ## Why worker governance can be appropriate
 
@@ -24,7 +24,7 @@ They also have a continuing interest in organisational stability because their l
 
 These are potential advantages, not guarantees. Workers can disagree, lack information or make decisions that favour themselves over others.
 
-
+<br>
 
 ## Establishing eligibility
 
@@ -38,7 +38,7 @@ An organisation should define who qualifies as a worker for governance purposes.
 
 Eligibility rules should reflect genuine organisational needs. A reasonable onboarding period may help people become informed. An excessively long waiting period may instead preserve incumbent control.
 
-
+<br>
 
 ## Voting arrangements
 
@@ -52,7 +52,7 @@ Worker governance can use several approaches:
 
 The appropriate method depends on the decisions involved. A worker should not need to vote on every technical or administrative issue to have meaningful influence over leadership and major organisational policies.
 
-
+<br>
 
 ## Financial participation
 
@@ -62,7 +62,7 @@ For example, an organisation could use equal voting rights while allocating some
 
 Alternatively, it could use relatively equal compensation while delegating substantial operational authority to elected leaders.
 
-
+<br>
 
 ## Historical workers
 
@@ -74,7 +74,7 @@ A person who leaves may retain financial rights arising from earlier contributio
 
 A former worker may need access to relevant financial information or consent rights over changes to their entitlement without participating in routine staffing decisions.
 
-
+<br>
 
 ## Protecting people outside the governing group
 
@@ -84,7 +84,7 @@ Particular attention is needed where an organisation relies heavily on workers w
 
 If a small worker-owner group employs a much larger non-member workforce, the organisation may reproduce the separation between ownership and labour that Contributionism seeks to address.
 
-
+<br>
 
 ## When worker governance may be less suitable as the primary model
 

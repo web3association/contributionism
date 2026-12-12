@@ -8,7 +8,7 @@ description: >-
 
 The term Contributionism has already been used a number of times across different resources.
 
-
+<br>
 
 ## Ubuntu Contributionism: A Blueprint for Human Prosperity
 
@@ -24,7 +24,7 @@ Tellinger's ideas extend beyond theory; he has also founded the Ubuntu Liberatio
 
 The book suggests a radical shift in how we can think about economics, politics, and community, challenging the status quo and proposing a new way of living that prioritises collective well-being over individual profit.
 
-
+<br>
 
 ## [Contributionism.info](http://contributionism.info)
 
@@ -32,7 +32,7 @@ Link: [contributionism.info](https://contributionism.info)
 
 This website explores the opportunity of an economic system that is rooted in human contribution over profit. Capitalism is identified as a system that facilitates the exploitation of human labor and the extraction of resources in service to corporate profits. Contributionism is defined as a framework that defines an economy in terms of contribution. It emphasises people and planet over profit.
 
-
+<br>
 
 ## Intro to the Philosophy of Contributionism
 
@@ -40,7 +40,7 @@ Link: [medium.com/words-of-tomorrow/intro-to-the-philosophy-of-contributionism-b
 
 In this article Martin Renzy outlines the idea for a new social media system that would allow for productive communication. Martin identified that what needs to be encouraged in a communication platform, as well as incentivised above all within a working community, is contribution. The article explores how such a system could work and some of the issues it will face such as censorship and rewarding constructive communication before then discussing the existing usage of the term Contributionism in the book Ubuntu Contributionism.
 
-
+<br>
 
 ## Roads to the Radical Right: Understanding Different Forms of Electoral Support for Radical Right-Wing Parties in France and the Netherlands
 

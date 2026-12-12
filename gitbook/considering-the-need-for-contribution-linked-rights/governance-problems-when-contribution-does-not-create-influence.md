@@ -8,7 +8,7 @@ description: >-
 
 People can be responsible for operating an organisation without having an established way to influence those who govern it. This can occur even where the organisation's ownership rights are temporary. The problem is therefore not only how long governance rights last. It is also whether relevant contributions create an appropriate route to decision-making authority.
 
-
+<br>
 
 ## Leadership can become difficult to challenge
 
@@ -22,7 +22,7 @@ In conventional corporate governance, shareholders generally influence board app
 
 Workers may attempt to persuade leaders informally, organise collectively or leave. These options can be important, but they are not the same as an established governance mechanism.
 
-
+<br>
 
 ## Stagnation can continue despite changes in contribution
 
@@ -30,7 +30,7 @@ An organisation may develop new activities, recruit different expertise and beco
 
 The organisation can therefore become less responsive to the knowledge and preferences of its current contributors. Long-serving leadership is not inherently stagnant. A capable leader may retain broad support for decades. The concern is leadership that persists because contributors lack a practical route to review or replace it.
 
-
+<br>
 
 ## Influence depends on access and goodwill
 
@@ -44,7 +44,7 @@ A worker may be heard because they have a good relationship with a founder or ma
 
 These factors do not necessarily identify the people with the most relevant knowledge. Formal participation rights can reduce the need for contributors to rely on personal access or goodwill.
 
-
+<br>
 
 ## Leaving is not an adequate answer to every disagreement
 
@@ -59,7 +59,7 @@ A contributor may support most of an organisation's activities while wanting to 
 
 A credible internal route to change can allow contributors to improve an organisation rather than abandon it.
 
-
+<br>
 
 ## Existing decision-makers may resist sharing authority
 
@@ -70,7 +70,7 @@ Giving new contributors governance rights can reduce the relative influence of e
 
 Contribution-linked eligibility rules can reduce that conflict by establishing the conditions in advance. Those rules must themselves be protected against arbitrary amendment or exclusion.
 
-
+<br>
 
 ## Financial fairness does not remove every need for voice
 
@@ -86,7 +86,7 @@ An organisation might provide generous compensation while excluding workers from
 
 Additional compensation does not automatically resolve these concerns. The relevant question is which forms of participation and protection are appropriate, not whether higher pay can substitute for every governance right.
 
-
+<br>
 
 ## Contributor governance is not unrestricted worker control
 
@@ -99,7 +99,7 @@ Workers do not necessarily have exclusive authority over every decision. Consume
 
 The objective is justified and accountable authority, not an assumption that one contributor group should control everything.
 
-
+<br>
 
 ## The Contributionist response
 

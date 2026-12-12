@@ -8,7 +8,7 @@ description: >-
 
 A governance system must identify who participates and how their participation affects decisions. Eligibility and voting weight should be designed separately.
 
-
+<br>
 
 ## Eligibility
 
@@ -16,7 +16,7 @@ Eligibility determines whether a person can participate in a particular decision
 
 Not every decision requires the same eligible group. Eligibility rules should be clear enough to avoid disputes immediately before important votes.
 
-
+<br>
 
 ## One eligible person, one vote
 
@@ -24,7 +24,7 @@ Equal voting gives each eligible person the same formal influence. It can help b
 
 The main design questions concern who qualifies and whether the same electorate is suitable for every decision.
 
-
+<br>
 
 ## Contribution-weighted voting
 
@@ -34,7 +34,7 @@ This can recognise differences in participation, but it introduces valuation dis
 
 A large financial contribution does not necessarily indicate expertise in workplace safety. High performance in one role does not necessarily establish competence in every strategic question.
 
-
+<br>
 
 ## Hybrid voting
 
@@ -42,7 +42,7 @@ Hybrid systems combine equal and weighted components. For example, half of a vot
 
 Any adopted formula should be understandable to participants and tested for concentration effects.
 
-
+<br>
 
 ## Stacked participation
 
@@ -50,7 +50,7 @@ An organisation may recognise several recent periods of participation. For examp
 
 This provides continuity without allowing voting weight to grow indefinitely. However, tenure is not identical to contribution value or decision-making competence. A stacked system recognises sustained participation.
 
-
+<br>
 
 ## Thresholds and caps
 
@@ -58,19 +58,19 @@ Possible safeguards might include maximum individual voting shares, minimum equa
 
 These safeguards can reduce concentration but may also weaken the intended relationship between weight and contribution. Their purpose need to be explicit.
 
-
+<br>
 
 ## Updating the electorate
 
 The organisation should define when eligibility and weights are calculated. A record date can establish the electorate for a particular decision. Without such a rule, last-minute changes in membership or contribution recording could alter the outcome opportunistically.
 
-
+<br>
 
 ## Absence and protected participation
 
 Eligibility rules should address factors such as illness, disability, parental leave, temporary secondment and other agreed absences. Automatic loss of influence during every interruption may unfairly exclude people with a continuing relationship to the organisation.
 
-
+<br>
 
 ## Access to participation
 

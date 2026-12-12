@@ -8,7 +8,7 @@ description: >-
 
 Equal treatment does not require every contributor to have identical authority over every decision. Some differences in governance rights are reasonable. Others merely preserve an established group's power. An organisation should be able to explain the distinction.
 
-
+<br>
 
 ## Start with the decision, not the person's status
 
@@ -18,7 +18,7 @@ The first question should be:
 
 This is more useful than asking whether a particular person should receive all governance rights or none. A technical team may reasonably select its tools without seeking a vote from every donor. A lender may require protection against additional borrowing without controlling employee schedules.
 
-
+<br>
 
 ## Possible reasons for differentiated authority
 
@@ -35,7 +35,7 @@ Differences may be justified by:
 
 The scope of the authority should correspond to the reason. A valid reason for control over one subject does not automatically justify control over unrelated matters.
 
-
+<br>
 
 ## Family organisations and creative groups
 
@@ -53,7 +53,7 @@ These concerns may justify specific leadership or creative rights. They do not a
 
 This allows continuity without treating all non-core contributors as having no legitimate voice.
 
-
+<br>
 
 ## Delegation is different from exclusion
 
@@ -61,7 +61,7 @@ An eligible contributor may prefer to delegate decisions to an elected leader. T
 
 Likewise, not wanting to vote frequently does not necessarily mean consenting to permanent exclusion. Organisations can reduce governance burdens through delegation without removing the underlying accountability relationship.
 
-
+<br>
 
 ## Compensation for narrower governance rights
 
@@ -75,7 +75,7 @@ Some contributors may prefer greater financial compensation and fewer governance
 
 There is no established universal percentage that fairly compensates for reduced governance rights. A proposed bonus should be evaluated in context rather than treated as a standard price for giving up influence.
 
-
+<br>
 
 ## Documenting an exclusion
 
@@ -90,13 +90,13 @@ Where an otherwise relevant contributor does not receive a particular governance
 
 A general statement that "the founders prefer control" is not equivalent to a decision-specific rationale.
 
-
+<br>
 
 ## Reviewing the rationale
 
 Circumstances change. A restriction appropriate during an initial development phase may become unnecessary once the organisation is established. A seasonal worker may become a long-term contributor. A specialist responsibility may disappear. A founder's initial mandate may be completed. Governance differences should therefore be reviewable rather than automatically becoming permanent features.
 
-
+<br>
 
 ## The intended standard
 

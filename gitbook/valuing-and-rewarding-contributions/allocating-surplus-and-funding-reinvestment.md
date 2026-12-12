@@ -8,13 +8,13 @@ description: >-
 
 An organisation must decide how to use resources remaining after meeting its obligations and maintaining a sustainable operation. Contribution-based compensation approaches do not remove the need to fund future activity.
 
-
+<br>
 
 ## Profit and available cash are different
 
 An organisation can report accounting profit while having limited cash. Revenue may not yet have been collected. Equipment purchases, loan repayments and other cash commitments may absorb resources. Conversely, borrowing can increase cash without creating profit available for distribution. Distribution decisions should therefore consider both financial performance and liquidity.
 
-
+<br>
 
 ## Establish the applicable obligations
 
@@ -22,7 +22,7 @@ Before distributing surplus, the organisation should understand its situation ar
 
 An internal list of priorities cannot override applicable creditor, employment or insolvency law.
 
-
+<br>
 
 ## Provide for continuing operations
 
@@ -30,7 +30,7 @@ The organisation may need resources for working capital, maintenance, replacemen
 
 Calling all retained resources "reinvestment" without a clear purpose can also become a way to avoid honouring legitimate distribution commitments.
 
-
+<br>
 
 ## Separate obligations from discretionary allocations
 
@@ -44,7 +44,7 @@ A useful financial policy distinguishes:
 
 The exact ordering depends on law and the terms of the agreements. There isn't one universal rule that capital always ranks ahead of labour, or historical claims always rank ahead of every current need.
 
-
+<br>
 
 ## Balancing historical and current contributions
 
@@ -52,7 +52,7 @@ After determining a lawful and sustainable distribution pool, the organisation c
 
 Any separation should avoid rewarding the same contribution twice without justification.
 
-
+<br>
 
 ## An illustrative allocation
 
@@ -62,7 +62,7 @@ Three eligible contributors hold 50%, 30% and 20% of the applicable contribution
 
 This calculation does not establish that £12,000 should have been distributed in the first place. That prior decision depends on the organisation's obligations, reserves and agreed policy.
 
-
+<br>
 
 ## Retained earnings and contribution claims
 
@@ -77,7 +77,7 @@ For example, keeping £20,000 for new equipment does not automatically create ad
 
 This distinction prevents retained surplus from automatically renewing historical rights while ensuring that genuine reinvestments are recognised.
 
-
+<br>
 
 ## Distribution policy
 

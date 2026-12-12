@@ -11,7 +11,7 @@ Contributionism addresses both the duration of rights and the rules through whic
 1. When should existing rights end?
 2. Which contributions should create new rights?
 
-
+<br>
 
 ## Temporary rights can still be distributed unfairly
 
@@ -19,13 +19,13 @@ Suppose an organisation issues shares that expire after ten years. The founder a
 
 The expiry date limits how long the original holders benefit. It does not establish how other contributions will be recognised during those ten years or who receives rights afterwards. The organisation could simply issue another allocation to the same favoured group. Temporary rights therefore need to be accompanied by consistent eligibility and issuance rules.
 
-
+<br>
 
 ## Broad participation does not resolve perpetuity
 
 Now suppose an organisation gives shares to every worker and investor. This creates a stronger connection between contribution and ownership. However, if every allocation lasts indefinitely, the organisation must still address the continuing influence and financial claims of historical holders. A person may leave, sell their shares or pass them to an heir while the rights continue. Broad issuance improves access to rights. It does not answer how long those rights should remain active.
 
-
+<br>
 
 ## Compensation and governance require different rules
 
@@ -45,7 +45,7 @@ Contributionism should therefore distinguish:
 
 Not everyone needs identical authority. However, those differences should still have a clear rationale and should not leave contributors without meaningful protection.
 
-
+<br>
 
 ## Existing wages are already compensation rights
 
@@ -53,7 +53,7 @@ Workers in conventional organisations do not necessarily lack financial rights a
 
 Similarly, workers may have statutory consultation or representation rights without possessing shareholder votes. The documentation should recognise those protections while examining where important gaps remain.
 
-
+<br>
 
 ## From discretionary recognition to established entitlement
 

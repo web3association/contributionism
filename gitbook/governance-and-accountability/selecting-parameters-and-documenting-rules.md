@@ -8,13 +8,13 @@ description: >-
 
 Contributionist mechanisms often depend on parameters. Examples include eligibility thresholds, participation periods, voting weights and distribution formulas. These parameters should be treated as policy choices requiring justification, not as scientifically established constants.
 
-
+<br>
 
 ## Categories of parameters
 
 An organisation may need to specify:
 
-
+<br>
 
 **Eligibility parameters**
 
@@ -23,7 +23,7 @@ An organisation may need to specify:
 * Treatment of temporary absence.
 * Dates used to determine voting eligibility.
 
-
+<br>
 
 **Valuation parameters**
 
@@ -33,7 +33,7 @@ An organisation may need to specify:
 * Treatment of joint work.
 * Risk adjustments.
 
-
+<br>
 
 **Financial parameters**
 
@@ -43,7 +43,7 @@ An organisation may need to specify:
 * Payment caps.
 * Return calculations.
 
-
+<br>
 
 **Governance parameters**
 
@@ -53,7 +53,7 @@ An organisation may need to specify:
 * Delegation limits.
 * Leadership terms.
 
-
+<br>
 
 **Lifecycle parameters**
 
@@ -64,7 +64,7 @@ An organisation may need to specify:
 * Death.
 * Sale and dissolution.
 
-
+<br>
 
 ## Begin with the purpose of each parameter
 
@@ -77,7 +77,7 @@ Before choosing a number, state what it is intended to achieve. For example:
 
 The organisation should then examine whether the parameter actually serves that purpose.
 
-
+<br>
 
 ## Avoid unsupported precision
 
@@ -92,7 +92,7 @@ A formula that multiplies a risk score by a complexity score can produce an exac
 
 Illustrative parameters in a model should not automatically become contractual promises.
 
-
+<br>
 
 ## Test boundaries and unusual cases
 
@@ -109,7 +109,7 @@ A formula should produce understandable results when:
 
 These cases should be handled explicitly.
 
-
+<br>
 
 ## Use worked examples
 
@@ -122,7 +122,7 @@ Each important formula should have a plain-language explanation and at least one
 
 For an expiry rule, it should show whether the final distribution occurs before or after expiry.
 
-
+<br>
 
 ## Maintain a parameter register
 
@@ -140,7 +140,7 @@ A parameter register can include:
 
 This makes changes traceable.
 
-
+<br>
 
 ## Version control
 
@@ -152,7 +152,7 @@ The organisation should preserve the rules that applied when a right was issued.
 
 The answer should not depend on whichever version of the spreadsheet is currently open.
 
-
+<br>
 
 ## Review without opportunism
 

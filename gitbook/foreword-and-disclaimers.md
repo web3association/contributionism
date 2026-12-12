@@ -28,7 +28,7 @@ One day, my attention might return to the ideas that led to Contributionism. For
 
 _George Lovegrove_
 
-
+<br>
 
 ## Disclaimers
 

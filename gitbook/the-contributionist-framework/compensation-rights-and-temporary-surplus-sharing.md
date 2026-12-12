@@ -10,7 +10,7 @@ Compensation rights are entitlements to payment or other agreed benefits.
 
 Temporary surplus-sharing rights are one form of compensation right. They provide a protected entitlement to a share of future distributable surplus under agreed conditions for a defined period.
 
-
+<br>
 
 ## A protected right with a conditional outcome
 
@@ -20,7 +20,7 @@ The distinction is:
 
 An organisation may never generate distributable surplus. A surplus-sharing right therefore does not guarantee additional income. However, the organisation must honour the agreed eligibility, allocation and distribution rules. It should not be able to exclude a contributor merely because paying them has become inconvenient.
 
-
+<br>
 
 ## Consistent eligibility
 
@@ -33,7 +33,7 @@ Where an organisation adopts surplus-sharing for a category of labour contributi
 
 Thresholds should be proportionate and should not be manipulated to exclude people who perform substantially equivalent work.
 
-
+<br>
 
 ## Allocation
 
@@ -48,7 +48,7 @@ Rights may be allocated using:
 
 Consistency does not require claiming that the formula measures each person's exact economic value. The method should be understandable, reviewable and appropriate to the organisation.
 
-
+<br>
 
 ## Relationship with current compensation
 
@@ -62,7 +62,7 @@ The agreement should distinguish:
 
 A surplus-sharing right should not be used to obscure a legal obligation to pay wages. Likewise, receiving a salary does not, by itself, settle whether someone should qualify for the organisation's additional reward system. That question should be answered explicitly and consistently.
 
-
+<br>
 
 ## Distribution conditions
 
@@ -77,7 +77,7 @@ The rules should define:
 
 "Payment if funds become available" is insufficient if no one knows who determines availability or under what criteria. Compensation rights are not a guarantee that an organisation will succeed and be able to pay out any surplus as a form of contribution dividend.
 
-
+<br>
 
 ## Shared and non-financial benefits
 
@@ -95,7 +95,7 @@ A cooperative approach can respect contribution without attempting to price ever
 
 Some organisations may prefer shared benefits rather than individual surplus payments. That can still provide consistent recognition where the arrangement is clear and appropriate. Public and charitable organisations may also face restrictions on private distributions. The framework should accommodate those settings without implying that every organisation must distribute surplus to individuals.
 
-
+<br>
 
 ## Risk and compensation
 
@@ -111,7 +111,7 @@ A simple probability multiplier can illustrate a break-even calculation, but it 
 
 For example, a 10% chance of receiving ten times an investment produces nominal break-even expected proceeds under a simplified model with no recovery on failure. It does not account for the time value of money, costs or other risks. Risk should also not be counted repeatedly through overlapping bonuses, multipliers and interest without clear justification.
 
-
+<br>
 
 ## Fully paid contributions
 
@@ -123,7 +123,7 @@ An important question is whether a contribution paid at its agreed rate should a
 
 A general promise of a "fair reward" is not enough. Contributors need understandable procedures and enforceable terms explaining how rewards are determined, challenged and paid.
 
-
+<br>
 
 ## Expiry and accrued payments
 

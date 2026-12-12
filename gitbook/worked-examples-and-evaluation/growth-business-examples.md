@@ -8,7 +8,7 @@ description: >-
 
 Growth businesses can place particular pressure on contribution-linked systems. Early work may be highly uncertain, while later expansion can rapidly change who contributes and who governs. The examples below illustrate issues to test rather than validated business outcomes.
 
-
+<br>
 
 ## Example A: Rapid workforce growth
 
@@ -31,7 +31,7 @@ At the end of year three:
 
 Each founder holds 300 units, so together they hold 600 units, or 20% of the active financial participation weight.
 
-
+<br>
 
 ## What this reveals
 
@@ -51,7 +51,7 @@ Possible responses include:
 
 The organisation should avoid responding by creating unexplained permanent founder control.
 
-
+<br>
 
 ## Separate financial recognition from leadership
 
@@ -63,7 +63,7 @@ The arrangement should specify milestones, limits and review.
 
 Founder financial rewards and founder operational authority should be evaluated separately.
 
-
+<br>
 
 ## Example B: A long-development-cycle product
 
@@ -86,7 +86,7 @@ Each approach allocates risk differently.
 
 A right beginning only at commercial launch can remain dormant for a long time. It therefore needs rules for abandonment, restructuring and cancellation.
 
-
+<br>
 
 ## Example C: Moderate growth with extended underpayment
 
@@ -107,7 +107,7 @@ The model should compare:
 
 The choice should be an informed financial decision rather than an assumption that future growth will solve every unpaid claim.
 
-
+<br>
 
 ## What growth models should report
 

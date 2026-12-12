@@ -10,7 +10,7 @@ Shares can provide access to financial benefits that are not available to contri
 
 The problem is not simply that shareholders sometimes receive large returns. It is that the organisation may lack a consistent process connecting those returns to the contributions that helped generate them.
 
-
+<br>
 
 ## Comparable contributions can receive different financial treatment
 
@@ -18,7 +18,7 @@ Two people may provide similar skills, effort and value while receiving differen
 
 Contributionism questions arrangements in which comparable contributions receive fundamentally different financial treatment simply because one person already belongs to the ownership group.
 
-
+<br>
 
 ## Differences in compensation can grow with success
 
@@ -26,7 +26,7 @@ A salary-only contributor and a shareholder may initially receive similar total 
 
 This divergence is not inevitable. The organisation may fail, remain unprofitable or offer generous bonuses and profit-sharing. The structural concern is that later success does not necessarily trigger a corresponding reward for contributors without ownership.
 
-
+<br>
 
 ## Reward can depend more on bargaining power than contribution
 
@@ -40,7 +40,7 @@ Compensation is influenced by the alternatives available to each person. A contr
 
 These factors are not always reliable measures of contribution. Contributionism seeks to reduce this dependence by establishing consistent rules rather than expecting every contributor to negotiate an individual exception.
 
-
+<br>
 
 ## Exceptional work may not create an entitlement to exceptional recognition
 
@@ -54,7 +54,7 @@ A worker may make an unusually valuable contribution without having an agreed cl
 
 The organisation may reward that work, but the contributor can remain dependent on managerial or shareholder discretion. A contribution-linked arrangement should explain how exceptional work is assessed and how any additional reward relates to compensation already received. This does not require pretending that the full value of every contribution can be measured precisely.
 
-
+<br>
 
 ## Weak financial participation can discourage additional effort
 
@@ -68,7 +68,7 @@ If contributors believe that additional effort mainly increases other people's f
 
 Financial incentives are not the only motivation for work. Purpose, autonomy, relationships and professional pride also matter. However, those motivations do not remove the importance of credible financial treatment.
 
-
+<br>
 
 ## Contributors may leave to obtain rights elsewhere
 
@@ -83,7 +83,7 @@ A worker may prefer the organisation's product, colleagues and mission while obj
 
 Competition can produce innovation, resilience and better services. The concern is not competition itself. It is avoidable duplication driven primarily by an organisation's unwillingness to provide contributors with a fair route to financial participation.
 
-
+<br>
 
 ## Dependence on goodwill creates uncertainty
 
@@ -97,7 +97,7 @@ An owner may voluntarily recognise valuable work through bonuses or ownership gr
 
 A contributor may therefore have little confidence that similar work will receive similar treatment in the future. An established compensation right is more reliable than an informal expectation that someone will eventually recognise the contribution.
 
-
+<br>
 
 ## The Contributionist response
 
