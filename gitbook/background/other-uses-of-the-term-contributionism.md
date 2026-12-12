@@ -30,7 +30,7 @@ The book suggests a radical shift in how we can think about economics, politics,
 
 Link: [contributionism.info](https://contributionism.info)
 
-This website explores the opportunity of an economic system that is rooted in human contribution over profit. Capitalism is identified as a system that facilitates the exploitation of human labor and the extraction of resources in service to corporate profits. Contributionism is defined as a framework that defines an economy in terms of contribution. It emphasises people and planet over profit.
+This website explores the opportunity of an economic system that is rooted in human contribution over profit. Capitalism is identified as a system that facilitates the exploitation of human labour and the extraction of resources in service to corporate profits. Contributionism is defined as a framework that defines an economy in terms of contribution. It emphasises people and planet over profit.
 
 <br>
 
