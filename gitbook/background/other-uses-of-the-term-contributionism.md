@@ -26,7 +26,7 @@ The book suggests a radical shift in how we can think about economics, politics,
 
 <br>
 
-## [Contributionism.info](http://contributionism.info)
+## [Contributionism.info](https://contributionism.info)
 
 Link: [contributionism.info](https://contributionism.info)
 
