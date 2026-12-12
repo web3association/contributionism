@@ -44,7 +44,7 @@ Suppose an investor provides £100,000 to a highly uncertain startup. For illust
 
 A £10 million payout in the successful case would produce expected proceeds of £100,000:
 
-**1% × £10 million = £100,000**
+> 1% × £10 million = £100,000
 
 Under these simplified assumptions, that is nominal expected-value break-even. It is not proof that £10 million is a uniquely fair maximum return. The calculation excludes time, costs, uncertainty about the probabilities and other considerations. An investor may reasonably require different terms. The example nevertheless identifies a useful question: the investment and its risks can be examined when negotiating a defined financial arrangement.
 
