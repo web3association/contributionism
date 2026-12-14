@@ -1,4 +1,4 @@
-# Connections to related resources
+# Connections to related topics
 
 Contributionism sits alongside several other topics that examine related institutions. They share a concern with unearned income, self-government and the rewards of contribution, but each makes its own case and needs its own evidence.
 
