@@ -6,7 +6,7 @@ description: >-
 
 # Contributionism beyond organisations
 
-The organisational model described in this resource can be understood as one application of a broader idea: economic arrangements should recognise contribution rather than allow historical asset ownership to determine every future benefit.
+The organisational model described in this documentation can be understood as one application of a broader idea: economic arrangements should recognise contribution rather than allow historical asset ownership to determine every future benefit.
 
 This broader interpretation is related to the organisational proposal, but it is not identical to it.
 

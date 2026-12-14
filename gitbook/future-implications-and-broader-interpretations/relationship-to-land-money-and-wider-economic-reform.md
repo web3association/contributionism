@@ -99,6 +99,6 @@ A broader Contributionist project could seek an economy in which:
 * Control over assets does not automatically create unlimited power over others.
 * Historical commitments are respected without creating perpetual economic relationships.
 
-This is a broader ambition than the organisational model developed in the main resource.
+This is a broader ambition than the organisational model developed in the main sections.
 
 The organisational proposal is best understood as one possible part of that discussion: a framework for maintaining a deliberate, revisable relationship between contribution, compensation and authority as organisations change over time.
