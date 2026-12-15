@@ -6,13 +6,9 @@ description: >-
 
 # Common questions
 
-Short answers to the questions most often raised, with links to the full explanations.
-
-<br>
-
 ## What is Contributionism?
 
-A proposed economic model for organisations that keeps a meaningful connection between contribution, compensation and decision-making as an organisation develops. See [Contributionism at a glance](contributionism-at-a-glance.md).
+A proposed economic model for organisations that keeps a meaningful connection between contribution, compensation and decision-making as an organisation develops. See [the argument in brief](the-argument-in-brief.md).
 
 <br>
 
