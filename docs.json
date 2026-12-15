@@ -12,20 +12,16 @@
     "default": "dark"
   },
   "navigation": {
-    "groups": [
-      {
-        "group": "Contributionism",
-        "pages": [
-          "overview",
-          "foreword-and-disclaimers"
-        ]
-      },
+    "pages": [
+      "overview",
+      "scope",
+      "foreword-and-disclaimers",
       {
         "group": "Introduction",
         "pages": [
-          "introduction-and-scope/contributionism-at-a-glance",
-          "introduction-and-scope/a-simple-worked-example",
-          "introduction-and-scope/common-questions"
+          "introduction/the-argument-in-brief",
+          "introduction/a-simple-worked-example",
+          "introduction/common-questions"
         ]
       },
       {
