@@ -1,0 +1,13 @@
+{
+  "images": {
+    "contributionism-logo-filled.png": {
+      "width": 188,
+      "left": true
+    }
+  },
+  "spaceBefore": {
+    "resources/sources-and-further-reading.md": [
+      "Other writers have used the word Contributionism"
+    ]
+  }
+}
