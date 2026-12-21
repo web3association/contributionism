@@ -10,7 +10,7 @@ It is a way to organise rights and responsibilities, not a guarantee that confli
 
 <br>
 
-## Outcomes
+## Desired outcomes
 
 * The people contributing to an organisation share in its success and have an appropriate say in its direction.
 * Past contributors are rewarded for work and investment whose value emerges later, without holding unlimited claims on the people who come after them.
