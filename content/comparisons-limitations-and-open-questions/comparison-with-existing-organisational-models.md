@@ -6,11 +6,7 @@ description: >-
 
 # Comparison with existing organisational models
 
-Contributionism combines ideas that have precedents in existing organisational arrangements.
-
-Worker participation, profit-sharing, limited financial claims, contribution records and accountable leadership are not individually new. The distinguishing proposal is to organise these mechanisms around a continuing connection between contribution and rights, while limiting the claims created by historical contributions.
-
-Comparisons should therefore focus on specific features rather than treating Contributionism and existing models as entirely separate categories.
+An employer can promise exactly the same three-year share as a Contributionist organisation. If both pay in full, what difference could a change of control make? It matters when someone must choose what the organisation does next and who can replace the people making that choice.
 
 ## Dimensions for comparison
 
@@ -46,7 +42,7 @@ This does not mean conventional companies cannot adopt contribution-related mech
 
 ## Worker cooperatives
 
-Worker cooperatives commonly connect membership and governance to work within the organisation. Many use one member, one vote and distribute benefits according to rules established by their members. Potential similarities with Contributionism include:
+The [International Cooperative Alliance's principles](https://ica.coop/en/cooperatives/cooperative-identity) specify equal votes in primary cooperatives and allow members to retain reserves or benefit in proportion to their dealings with the cooperative. For a worker cooperative, the following features can also meet Contributionist commitments.
 
 * Participation linked to an active organisational relationship.
 * Worker influence over leadership.
@@ -86,6 +82,8 @@ A trust may own enduring shares while individual employees do not personally hol
 * Can current contributors influence leadership?
 * Can value be extracted by a narrow historical group?
 
+For a concrete example, [HMRC's trustee independence test](https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual/cg67827) for UK employee ownership trust tax relief examines who can exercise powers such as appointing or removing trustees as well as who sits on the board. A further question for workers is whether they can replace a trustee who persistently ignores them.
+
 ## Steward-ownership arrangements
 
 Steward-ownership arrangements generally seek to preserve organisational purpose and separate control from unrestricted private financial extraction. Depending on the structure, they may involve restrictions on selling control, limits on financial returns, governance by people connected to the organisation and protections on assets or purpose.
@@ -102,7 +100,7 @@ Profit-sharing connects part of worker compensation to organisational results. G
 * Short participation periods.
 * Limited protection after departure.
 
-A robust contractual profit-sharing scheme may nevertheless implement a significant part of the financial side of Contributionism. However the absence of legal shares does not make a compensation right unimportant.
+An enforceable [profit share](evidence-assumptions-and-research-priorities.md#evidence-from-related-models) can cover leavers and give them access to accounts. It can provide all the protection needed where the problem is unpaid recognition of earlier work.
 
 ## Redeemable and limited-return instruments
 
@@ -110,7 +108,7 @@ Existing financial arrangements can help with providing redemption, capped retur
 
 ## Dynamic equity models
 
-Dynamic equity models adjust allocations as people contribute labour, money or other resources. They can be useful where early contributions are uncertain and fixed founding percentages would become inaccurate. Their relationship to Contributionism depends on what happens later. Some models use contribution tracking to determine an eventual permanent equity allocation. That improves initial allocation but does not necessarily limit the duration of historical claims. Contributionism adds a separate question: Should the resulting financial and governance rights continue indefinitely, or should they remain responsive to later contributions?
+[Mike Moyer's Slicing Pie](https://slicingpie.com/) adjusts a start-up's split as people contribute work, funds and other inputs. This can improve on a founding split agreed before anyone knows who will carry the risk. If a team then fixes those percentages as permanent shares, later entrants still face terms decided by an earlier group. The model for allocating the first shares and the rule for changing them later answer different questions.
 
 ## Summary comparison
 
@@ -127,4 +125,8 @@ Dynamic equity models adjust allocations as people contribute labour, money or o
 
 ## What is distinctive?
 
-Contributionism's most distinctive commitment is not one specific instrument. It is the proposal that organisations should continually examine the relationship between contribution, compensation and authority, rather than allowing an original ownership allocation to settle that relationship indefinitely. Whether this combination produces better outcomes in practice remains a question for implementation and results to provide further evidence.
+Return to a care service that provides training. Keep the same funding, pay, protected share of later course receipts, worker representatives and independent complaints process under both arrangements. Suppose the proprietor pays every trainer correctly, then closes training to use the building for a more profitable activity. Workers and recipients still lose a service they value.
+
+If continuity is the only outstanding concern, agree a minimum service or a right for another team to use the materials. Give both models those options. When a well-funded successor can take over, changing ownership of the whole business may add cost for little gain.
+
+If successive decisions about staffing, access and sale can defeat each narrow protection, give those who depend on the service a continuing power to choose and replace its leaders. [Full adoption](../the-contributionist-framework/core-commitments-and-optional-choices.md) is attractive where historical financial claims also crowd out new contributors, suitable [finance](../implementation-and-organisational-lifecycle/financing-agreements-and-investor-protections.md) is available and the benefits justify the costs of changing and enforcing the rules. A cooperative or trust may already qualify. Where the service needs a continuing private stake to survive, protect participation by contract and describe the result as partial.

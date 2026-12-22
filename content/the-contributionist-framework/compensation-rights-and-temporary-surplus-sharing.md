@@ -12,11 +12,7 @@ Temporary surplus-sharing rights are one form of compensation right. They provid
 
 ## A protected right with a conditional outcome
 
-The distinction is:
-
-> _**The entitlement is protected; the financial outcome is conditional.**_
-
-An organisation may never generate distributable surplus. A surplus-sharing right therefore does not guarantee additional income. However, the organisation must honour the agreed eligibility, allocation and distribution rules. It should not be able to exclude a contributor merely because paying them has become inconvenient.
+If there is no distributable surplus, a person's share can be worth nothing. They can still insist on seeing how the organisation calculated the surplus and how it would split a positive amount. The cost of enforcing that right matters, especially [after departure](../governance-and-accountability/contributor-protections-and-dispute-resolution.md).
 
 ## Consistent eligibility
 
@@ -81,7 +77,7 @@ Compensation need not be entirely individual or monetary. Contributors may prefe
 
 A cooperative approach can respect contribution without attempting to price every individual action. However, collective benefits should not be used to obscure legal payment obligations.
 
-Some organisations may prefer shared benefits rather than individual surplus payments. That can still provide consistent recognition where the arrangement is clear and appropriate. Public and charitable organisations may also face restrictions on private distributions. The framework should accommodate those settings without implying that every organisation must distribute surplus to individuals.
+Check who can use a shared benefit. A training day next spring could help the whole current team while leaving departed trainers with nothing for the work that made it possible. Agree a portable training allowance or cash alternative where the benefit is meant to reward earlier work. Public and charitable organisations should check any restrictions on private distributions.
 
 ## Risk and compensation
 
@@ -99,13 +95,13 @@ For example, a 10% chance of receiving ten times an investment produces nominal 
 
 ## Fully paid contributions
 
-An important question is whether a contribution paid at its agreed rate should also receive future compensation rights to potentially benefit from something like dividend payments. As long as contributions are treated equally across the organisation this decision is up to each organisation to decide themselves. A complete implementation would state which approach it adopts such as:
+Payment at an agreed rate can settle the whole price of a job. It can also be the secure part of a larger bargain. Specify which offer people can take before they start.
 
 * Pay plus temporary surplus participation for all eligible labour.
 * Fully specified compensation with no additional entitlement.
 * Shared benefits rather than individual surplus claims.
 
-A general promise of a "fair reward" is not enough. Contributors need understandable procedures and enforceable terms explaining how rewards are determined, challenged and paid.
+Where workers regularly create shared gains, let them decide together whether to take money, use shared benefits or reinvest. An individual offer to take wages alone should be genuinely voluntary and should explain what the person gives up. Contributors need understandable procedures and enforceable terms explaining how rewards are determined, challenged and paid.
 
 ## Expiry and accrued payments
 

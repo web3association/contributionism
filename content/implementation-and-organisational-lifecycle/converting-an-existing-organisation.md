@@ -47,11 +47,11 @@ Workers, a trust, the organisation or another permitted body may purchase owners
 
 An organisation may begin the transition with worker representation, transparent profit-sharing, contribution records, defined leadership terms or additional rights for future contributions. This can improve participation without immediately eliminating existing perpetual interests.
 
-Such an organisation should describe itself as a partial or transitional implementation rather than claiming that every part of the model has already been adopted.
+Describe the particular rights already in force as partial adoption. To claim a transition, have a binding agreement covering both income and control, with no new perpetual claims, dated stages, a way to enforce them and evidence that transfers are happening. If a stage is missed, report what remains and withdraw the claim until the transfer is back on course.
 
 **New activities under a different structure**
 
-A new subsidiary, project or organisation may adopt contribution-linked arrangements. Transfers of assets, opportunities or staff must respect the duties and rights associated with the existing organisation. Creating a new entity doesn't mean that the value can be stripped away from existing claimants.
+A new subsidiary, project or organisation may adopt contribution-linked arrangements. Transfers of assets, opportunities or staff must respect the duties and rights associated with the existing organisation. Check also whether a parent can still divert a project's receipts or remove its elected leaders. Limit any claim of adoption to rights the project can protect.
 
 ## Valuing the transition
 
@@ -90,7 +90,9 @@ A conversion can burden future contributors if its financing consumes most futur
 * Expected distributions.
 * Downside scenarios.
 
-Existing owners, current workers and future contributors have different interests. A sustainable transition needs to consider all three.
+Suppose sellers will take £60,000 in three equal annual instalments with no interest, a concession for waiting. The service expects £24,000 a year after pay, operations and necessary reserves. £4,000 remains after each payment. A year with only £12,000 available creates an £8,000 shortfall. Even after one good year, carrying forward £4,000 leaves a £4,000 gap.
+
+An agreed payment of £12,000 in year two and £28,000 in year three would still total £60,000 and use every pound of the first year's saving if year three is normal. A second weak year would leave £12,000 + £4,000 against £28,000 due. Sellers would have to accept further delay or someone else would have to finance the £12,000 gap. If neither will do so, pursue narrower rights now. Do not promise workers the same £4,000 for distribution and debt service.
 
 ## Communicating the outcome
 
@@ -102,4 +104,4 @@ The final transition agreement should make clear:
 * When the new arrangements take full effect.
 * What happens if financial assumptions are not met.
 
-A phased transition should have identifiable stages rather than an indefinite promise of eventual reform.
+Check both handovers. If the sellers give up half their shares but keep the power to appoint every director until the final instalment, describe exactly when control passes and the effect of any delay. A timetable for payments alone cannot establish the transfer of authority.

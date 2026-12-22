@@ -46,7 +46,7 @@ Contributionism seeks to reduce that dependence by establishing eligibility and 
 
 In a conventional corporate structure, shareholders generally elect directors, and the board oversees executive leadership, including appointing senior executives under the applicable arrangements.
 
-This creates an indirect chain of authority: **Shareholder voting power → Board composition → Executive leadership**
+A change in who can elect directors can therefore change management even if no worker's employment agreement changes.
 
 Current workers may have limited influence over this chain unless they also hold voting rights or have separate representation. Consequently, leadership can remain in place even when most active contributors oppose it. Workers may disagree about:
 
@@ -93,4 +93,6 @@ Contributionism proposes that governance authority should have a defined basis, 
 * Defined investor protections.
 * Separate consent rights for changes affecting outstanding claims.
 
-The objective is not to require constant leadership turnover. A capable leader may be repeatedly selected or have moderately long durations of authority. The distinction is between continuing authority that is renewed through an accountable process and authority that continues automatically because of a historical ownership allocation. Protecting historical contributors does not always require giving them general operational control. Information rights, contractual protections and targeted consent rights may protect their interests more precisely.
+Start with a firm where workers receive every payment promised and can elect a representative. Its founder alone can replace the other directors and close the local service. If the problem is closure, reserve that decision for a wider vote or negotiate an enforceable service obligation. If the same conflict recurs over staffing, access and investment, give affected groups a [continuing role in appointments](../choosing-an-organisational-design/mixed-ownership-and-shared-governance.md).
+
+A capable leader could retain that role for decades through genuine renewal. Check who can nominate a replacement, who can vote and whether a founder could make a successful challenger unable to operate by [withdrawing a vital asset](../governance-and-accountability/founder-continuity-and-succession.md).

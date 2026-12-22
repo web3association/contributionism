@@ -1,7 +1,6 @@
 ---
 description: >-
-  The common arguments for permanent ownership rights, and why each supports a
-  fair reward but not rights that never end.
+  Why the case for a substantial reward leaves open how long a claim should last.
 ---
 
 # Contributions deserve rewards but not perpetual rights
@@ -42,7 +41,7 @@ A £10 million payout in the successful case would produce expected proceeds of 
 
 > 1% × £10 million = £100,000
 
-Under these simplified assumptions, that is nominal expected-value break-even. It is not proof that £10 million is a uniquely fair maximum return. The calculation excludes time, costs, uncertainty about the probabilities and other considerations. An investor may reasonably require different terms. The example nevertheless identifies a useful question: the investment and its risks can be examined when negotiating a defined financial arrangement.
+Under these simplified assumptions, that is nominal expected-value break-even. It is not proof that £10 million is a uniquely fair maximum return. The calculation excludes time, costs, uncertainty about the probabilities and other considerations. An investor may reasonably require different terms. Lower the chance to 0.8% and a £10 million ceiling allows at most £80,000 in expectation. Nominal break-even now takes £12.5 million on success. A percentage of a single sale can pay that much without continuing after settlement.
 
 With perpetual shares, the investor may continue benefiting through dividends or share-price appreciation after receiving very substantial returns. There is no built-in point at which the financial right ends because an agreed level of reward has been reached.
 
@@ -52,7 +51,7 @@ Contributionism argues that organisations should explicitly consider limits rath
 
 Initiative can create substantial value. Someone may identify an opportunity, solve a difficult problem, recruit a team or undertake work that others were unwilling to begin. Those contributions deserve recognition.
 
-However, initiative is not exclusive to founders or early investors. Later contributors can also transform an organisation through exceptional judgment and effort. A contribution-based approach should therefore recognise initiative whenever it occurs. The relevant questions are:
+However, initiative is not exclusive to founders or early investors. Later contributors can also transform an organisation through exceptional judgement and effort. A contribution-based approach should therefore recognise initiative whenever it occurs. The relevant questions are:
 
 * What did the person contribute?
 * What value or impact did it create?
@@ -110,7 +109,7 @@ Perpetual equity can make some uncertain investments easier to finance. Investor
 
 Contributionism cannot assume that ordinary loans can reproduce all of these features without cost. Alternative arrangements may need to offer substantial contingent returns, transfer opportunities and credible protections. Whether they can attract sufficient capital is an empirical question.
 
-The Contributionist argument is therefore not that perpetual equity serves no purpose. It is that its usefulness should be weighed against its long-term consequences, and alternatives should be tested where they may achieve a better balance.
+If no limited offer meets the [funder's requirements](../implementation-and-organisational-lifecycle/financing-agreements-and-investor-protections.md), compare the cost of continuing equity with delaying or losing the project. A continuing private stake may be preferable where it supports worthwhile work and enforceable participation for others. It rules out full adoption. A finite investment alone cannot prove that any particular limit is fair.
 
 ## "Stable control is needed to protect the original vision"
 
@@ -127,12 +126,6 @@ This can preserve continuity without assuming that the founder must retain perma
 
 ## The central rationale
 
-Contributionism does not reject rewards for founding, initiative, capital or risk. It challenges the step from:
+An early contributor can negotiate on behalf of their own interests. People who later depend on the organisation for work or an essential service had no part in that bargain. The more difficult it is for them to leave or create an alternative, the stronger the case for limiting the power others can exercise over them.
 
-> _**"This contribution deserves substantial recognition."**_
-
-to:
-
-> _**"Therefore, the resulting compensation and governance rights received should never lapse or expire."**_
-
-A contribution may justify a large reward and a long period of protection. The duration, scope and limits of those rights should still be considered and justified more explicitly.
+Agree limits before taking the money or work. Keeping earlier promises protects future entrants too. Otherwise each new majority could take the gains from a project just as the previous group finishes it. Where existing rights are open-ended, [negotiate a change](../implementation-and-organisational-lifecycle/converting-an-existing-organisation.md).

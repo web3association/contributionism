@@ -81,11 +81,11 @@ The full effect of work may take time to become visible. Some effects may never 
 
 ## Joint production
 
-Organisational outcomes often arise from complementary work.
+A care service earns £6,000 from a course after other costs. Without a trainer it earns nothing. Without a colleague to adapt the handbook for the new group it also earns nothing. Each can truthfully say that removing their work costs the service £6,000. Adding the two losses claims £12,000 from £6,000.
 
-A sales contract may depend on product quality, reputation, technical support and previous customer relationships. Crediting the entire value to the final salesperson would overlook those inputs.
+Now suppose a replacement trainer would cost £800 and a replacement editor £500. Those figures can help set fees before the work starts. They cannot tell the team how to divide all the remaining £4,700. A shared award may fit work that depends on both people. Extra pay for one person might reflect extra hours, scarce skills or risk. Explain which difference the payment recognises.
 
-It cannot be assumed that all individual contributions can be independently added to reconstruct total organisational value.
+The same issue arises when a salesperson closes a contract that also depends on product quality, reputation and technical support.
 
 ## Selecting a practical method
 
@@ -113,3 +113,5 @@ Recording a contribution value does not necessarily create an obligation to pay 
 * Contractual entitlements.
 
 Without that distinction, a valuation system can create misunderstandings and financially unrealistic expectations.
+
+Have a second reviewer assess a sample without names and compare disputed results, missing care work and the cost of resolving differences. If more detail rarely changes an award, [simplify the record](../superintelligence-and-organisations/comparing-contributions.md).

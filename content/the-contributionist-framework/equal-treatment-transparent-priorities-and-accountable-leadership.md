@@ -26,6 +26,8 @@ Equal treatment means that comparable contributions are considered under consist
 
 Existing members should not be able to preserve their position simply by preventing others from becoming eligible contributors without a valid organisational reason.
 
+Suppose everyone who completes three supervised shifts can join the service and share its surplus. Members allocate all supervised shifts to relatives. The reward formula treats every qualifying shift equally but others can never qualify. Publish vacancies, rotate access among suitable applicants and let someone outside the selection panel hear refusals. Keep a safety requirement if it protects recipients. Test whether an equivalent qualification could serve the same purpose.
+
 ## Transparent priorities
 
 Contributors should know what the organisation is trying to achieve and how that affects rewards and decisions. An organisation may prioritise:
@@ -78,4 +80,4 @@ A Contributionist organisation should be able to explain:
 6. How commitments are protected.
 7. How unfair decisions can be challenged.
 
-This provides the bridge between the two problem groups: historical rights should have appropriate limits, and new contributions should have a consistent route to appropriate rights.
+Check the answers against a rejected application, a new member's first allocation and a former member's final payment. The same rule can look fair to the people who got in and very different to those who could never qualify.

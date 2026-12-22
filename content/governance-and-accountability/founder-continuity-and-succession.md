@@ -84,7 +84,7 @@ The scope should remain specific. Artistic control does not necessarily justify 
 
 The organisation should prepare for planned retirement, unexpected incapacity, death, resignation, removal and changes in the skills required.
 
-A succession plan can identify interim authority, selection procedures and the information needed for continuity.
+Suppose the founder licenses a set of course materials to the service. Members can appoint a successor each year, but the licence ends immediately if the founder loses. The founder effectively controls succession if the next course depends on the materials. Secure continued use long enough to prepare replacements, agree a price for that use and test that another trainer can deliver the course. If no such agreement is possible, disclose the dependence before promising a free choice of leader.
 
 Historical financial rights should be handled separately from appointment to a leadership role.
 

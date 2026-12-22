@@ -45,7 +45,7 @@ These concerns may justify specific leadership or creative rights. They do not a
 * Financial rights.
 * Leadership accountability.
 
-This allows continuity without treating all non-core contributors as having no legitimate voice.
+Choosing an encore can be an artistic decision and a change to the crew's working hours. Agree a finishing time and a process for consenting to extensions with the crew. Leave the choice of song to the performers.
 
 ## Delegation is different from exclusion
 
@@ -84,10 +84,4 @@ Circumstances change. A restriction appropriate during an initial development ph
 
 ## The intended standard
 
-Contributionism should favour appropriate participation while allowing justified differences. The standard is not:
-
-> _**Every contribution receives identical authority.**_
-
-It is:
-
-> _**Relevant contributors should have appropriate influence and protection, and restrictions should be specific, transparent, proportionate and accountable.**_
+Offer a contributor who wants fewer meetings the option to [delegate](../governance-and-accountability/direct-delegated-and-representative-decision-making.md) before asking them to accept narrower rights. Where a restriction remains necessary, keep it specific, proportionate and open to review by someone able to change it.

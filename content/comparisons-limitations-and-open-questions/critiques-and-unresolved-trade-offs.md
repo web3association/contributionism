@@ -6,7 +6,7 @@ description: >-
 
 # Critiques and unresolved trade-offs
 
-Contributionism addresses genuine organisational questions, but its proposed mechanisms introduce difficulties of their own. A useful critique should identify the strongest version of each concern and explain what remains unresolved. Pointing to problems in conventional ownership is not, by itself, an answer to problems that can exist with Contributionism.
+A rule can pay every person exactly what it promises and still make the organisation worse off. A deadline may encourage an early sale, a larger reward for risk may exclude those who cannot afford to wait and an expensive review may consume the money being disputed.
 
 ## Is contribution value sufficiently measurable?
 
@@ -16,7 +16,7 @@ Many contributions are jointly produced, difficult to observe or only partly con
 * Mistake confidence for competence.
 * Favour people who are good at documenting themselves.
 * Encourage competition over attribution.
-* Create disputes about subjective judgments.
+* Create disputes about subjective judgements.
 
 Simpler methods can reduce these problems, but they also weaken claims that rewards precisely reflect contribution. The framework must therefore accept a trade-off between measurement ambition and reliability. It should not promise exact meritocratic outcomes where the underlying value cannot be separated or measured.
 
@@ -34,7 +34,7 @@ Independent review, appeals and conflict-of-interest controls can help. They als
 
 ## Does finite exposure justify a capped return?
 
-Contributionism questions unlimited compensation rights arising from a finite original contribution. However, the fact that an investment's maximum loss is finite does not, by itself, prove that a particular return cap is the correct approach. A conventional investor accepts uncertainty across a range of possible outcomes. Exceptional successes can compensate for numerous failures. An unlimited upside possibility also does not mean an investment has infinite present value. Future returns are uncertain and are normally discounted. The argument for limiting returns therefore requires a normative judgment about what fair compensation rights should look like, not merely the observation that the original investment was finite. The organisation must still explain how its proposed limits preserve sufficient incentives for valuable risk-taking.
+Contributionism questions unlimited compensation rights arising from a finite original contribution. However, the fact that an investment's maximum loss is finite does not, by itself, prove that a particular return cap is the correct approach. A conventional investor accepts uncertainty across a range of possible outcomes. Exceptional successes can compensate for numerous failures. An unlimited upside possibility also does not mean an investment has infinite present value. Future returns are uncertain and are normally discounted. The argument for limiting returns therefore requires a value judgement about what fair compensation rights should look like, not merely the observation that the original investment was finite. Compare [the same investment with two different limits](../implementation-and-organisational-lifecycle/financing-agreements-and-investor-protections.md) before rejecting the project.
 
 ## Can temporary rights discourage long-term investment?
 
@@ -82,7 +82,7 @@ Temporary rights can make the timing of these actions especially important. Prot
 
 Yes. Long durations, large founding allocations, risk multipliers and repeated renewals can preserve concentrated control. An arrangement can be formally temporary while giving one person effective control for most of the organisation's useful life. Its actual effects should be assessed rather than relying on the fact that governance rights are temporary.
 
-Contributors could continuously try to game the contribution system to get as much power and influence over an organisation as possible. If a small group is able to gain a governance majority due to their contributions they could try to exploit other contributors or change the rules unfairly in their favour. Governance decisions will need to be well documented and be publicly shared across all contributors that will be impacted by these decisions.
+Suppose three founders have the votes to appoint the panel that rates their next three years of work. Each new award can be valid for only three years and they can still keep renewing their majority. Ask a separate electorate to choose the panel. Publish decisions and reasons to the people affected while keeping individual records confidential. Check who controls admission to that electorate.
 
 ## Is there still a risk that earlier contributions are excessively rewarded?
 
@@ -98,14 +98,9 @@ Contribution-based allocation does not eliminate unequal starting conditions. Pe
 
 ## Is flexibility making the model too broad?
 
-Contributionism is not a completed model for organisations. It permits several ownership types, compensation methods and governance systems. That flexibility supports adaptation, but it can make the model difficult to distinguish from a general commitment to fair organisations. A clearer specification is needed to determine:
+A ban on permanent private claims rules out an organisation in which a family can always take a share of future sale proceeds. A formal end date also falls short if that family can keep renewing the right. The [six commitments](../the-contributionist-framework/core-commitments-and-optional-choices.md) leave room for different voting systems and payment methods but allow these cases to be rejected.
 
-* Which requirements are essential.
-* Which are optional.
-* Which existing arrangements qualify.
-* Which practices would contradict the model.
-
-Without that boundary, almost any organisation could claim alignment by adopting one or a few minor features.
+The harder question is whether a term, although defensible for the first group, prevents later recruitment. Show new applicants what would be left after the largest possible early payments. Track refusals and compare the cost of improving the offer with the cost of a shorter initial term. If shortening it prevents the original team from joining, compare a larger secure fee or accept that this design cannot attract both groups.
 
 ## What remains unresolved?
 

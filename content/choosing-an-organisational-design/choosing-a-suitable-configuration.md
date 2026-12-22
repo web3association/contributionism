@@ -6,7 +6,7 @@ description: >-
 
 # Choosing a suitable configuration
 
-An organisation should select its configuration by working through its actual needs rather than beginning with a preferred label. The following process provides a practical starting point.
+Start with a decision that repeatedly goes wrong. If the team is paid fairly, new members can join and service users can hold leaders to account, keep the present arrangement unless a change offers a clear gain.
 
 ## Step 1: Define the purpose
 
@@ -109,10 +109,8 @@ Review dates should be specified, but reviews should not imply that existing rig
 
 ## Illustrative configurations
 
-A small professional cooperative might use equal member voting, role-based pay, shared surplus and a short time-period for rewarding people with dividends from future surplus.
+* A small professional cooperative could use equal votes, role-based pay and a short [share of later gains](../worked-examples-and-evaluation/stable-low-margin-and-cooperative-examples.md). A current bonus may suffice if the work pays off immediately.
+* A high-risk product team could use [contingent finance](../implementation-and-organisational-lifecycle/financing-agreements-and-investor-protections.md), rewards tied to launch and a founder's term through development. A continuing investment stake may be worth accepting if no limited term can secure enough capital.
+* A public service could put operating decisions in workers' hands and keep access and ownership under public authority. A budget saving that simply transfers work to families is a poor basis for a bonus.
 
-A high-risk product organisation might use differentiated compensation, contingent finance, longer historical time-periods for receiving compensation from future surplus and defined founder leadership.
-
-A public service might use public ownership, worker governance participation and performance recognition without private surplus ownership.
-
-These are examples of configurations, not complete recommended legal structures.
+Price the smallest change that would work. If a course provider can protect leavers by adding one clause on receipts, compare its legal and record-keeping costs with the [cost of converting](../implementation-and-organisational-lifecycle/converting-an-existing-organisation.md). Include the same independent review and provision for weak years in each. If the clause holds through a change of owner and no other problem remains, keep the narrower agreement. If payment, succession and control of assets repeatedly undermine one another, [change them together](../comparisons-limitations-and-open-questions/comparison-with-existing-organisational-models.md#what-is-distinctive) where the service can finance and enforce the whole arrangement.

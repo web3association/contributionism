@@ -44,11 +44,11 @@ Any separation should avoid rewarding the same contribution twice without justif
 
 ## An illustrative allocation
 
-Suppose an organisation has determined that £12,000 is available for a particular contribution distribution.
+Suppose £30,000 in accessible cash is available before the next bills. Allow £8,000 for those bills and a further £10,000 for the agreed reserve. If the agreement distributes all the remaining cash and other requirements are met, £12,000 is available.
 
-Three eligible contributors hold 50%, 30% and 20% of the applicable contribution weighted values. Their payments would be £6,000, £3,600 and £2,400 respectively.
+Three eligible contributors hold 50%, 30% and 20% of the eligible weight. Their payments would be £6,000, £3,600 and £2,400 respectively.
 
-This calculation does not establish that £12,000 should have been distributed in the first place. That prior decision depends on the organisation's obligations, reserves and agreed policy.
+What if £5,000 expected from a customer has yet to arrive? With only £25,000 accessible at the calculation date, £7,000 is available. The same shares give £3,500, £2,100 and £1,400. Agree which contributors share the late receipt, especially if someone's rights expire tomorrow. If an award was already earned before the delay, the organisation has a financing problem. It cannot resolve it by quietly reducing the amount due.
 
 ## Retained earnings and contribution claims
 
@@ -75,4 +75,4 @@ A written policy can specify:
 * Reporting obligations.
 * Protections against deliberate avoidance.
 
-A fixed dividend-to-bonus ratio may be one experimental parameter, but that cannot be treated as universally appropriate for every organisation.
+A fixed [dividend-to-bonus ratio](../worked-examples-and-evaluation/organisation-parameter-examples.md) is one way of dividing a pool once it is available.

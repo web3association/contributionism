@@ -90,8 +90,6 @@ A mixed-governance arrangement should therefore state which responsibilities are
 
 ## Choosing the simplest adequate arrangement
 
-The objective is not to maximise the number of groups voting on every issue. It is to ensure that relevant interests are represented and protected at a proportionate administrative cost.
+Workers can choose the evening rota within an agreed service standard. If recipients can enforce that standard, they may have little reason to approve each shift change. Give recipients a protected say before the team can change the standard itself. Calling a cut to [the evening round](../governance-and-accountability/decisions-affecting-communities-and-other-stakeholders.md) a rota change should not let the team bypass that protection.
 
-A single primary governing group with targeted protections may be sufficient. In other circumstances, genuine multi-stakeholder ownership or representation may be preferable.
-
-Mixed ownership and mixed governance models could increase the overall complexity of operating an organisation. Although this might be true, whether these approaches are suitable or not is ultimately up to the contributors involved to decide themselves.
+A recurring dispute over what counts as adequate cover strengthens the case for a joint board. Agree who can authorise temporary cover while the groups disagree. If a binding service agreement settles the issue at lower cost, keep routine decisions with the team.

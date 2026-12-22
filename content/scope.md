@@ -3,23 +3,24 @@
 ## What is covered
 
 * **Introduction:** The argument in brief, including where the model applies, a simple worked example and answers to common questions.
-* **Reconsidering perpetual ownership:** How conventional share ownership works, how it separates compensation and control from current contribution, what it gets right, and the design objectives for an alternative.
-* **Considering the need for contribution-linked rights:** Why limiting historical rights is not enough on its own, the compensation, governance and incentive problems that arise when contribution does not create rights, and when different governance rights are justified.
-* **The contributionist framework:** The core commitments and optional choices, which contributions earn rights, compensation and governance rights, how rights are issued, expire and transfer, and the requirements for equal treatment and accountable leadership.
-* **Choosing an organisational design:** Matching the design to an organisation's purpose and beneficiaries, from worker, consumer and donor governance to public, mixed and cooperative models, and choosing a suitable configuration.
-* **Valuing and rewarding contributions:** Approaches to valuing contributions, accounting for performance, risk and deferred payment, compensation mechanisms, allocating surplus and reinvestment, and reviewing historical contributions.
-* **Governance and accountability:** Voting eligibility and power, forms of decision-making, leadership roles and contracts, founder succession, contributor protections and disputes, decisions affecting wider stakeholders, and documenting the rules.
-* **Implementation and organisational lifecycle:** Starting a new organisation or converting an existing one, recording contributions, financing and investor protections, joining and leaving, restructuring and dissolution, and practical tools and templates.
-* **Worked examples and evaluation:** End-to-end, growth-business and cooperative examples, stress tests for failure and delayed returns, sensitivity to different parameters, and data modelling.
-* **Comparisons, limitations and open questions:** How the model compares with existing organisational models, its critiques and unresolved trade-offs, the evidence and assumptions behind it, and barriers to adoption.
-* **Future implications and broader interpretations:** The effects of AI and automation on the demand for labour, how the idea might apply beyond organisations, and its relationship to land, money and wider economic reform.
-* **Background:** Other uses of the term Contributionism, and how they differ from the model described here.
-* **Resources:** Connections to related topics, a glossary of the terms used, and sources and further reading.
+* **Reconsidering perpetual ownership:** What shares provide, why investors value them and how claims can outlast the work or investment that created them.
+* **Considering the need for contribution-linked rights:** How access to rewards and influence can remain unequal even when old claims expire.
+* **The contributionist framework:** Six commitments for full adoption, optional mechanisms and separate limits for income and control.
+* **Choosing an organisational design:** How workers, members, donors, recipients and public authorities can share responsibility.
+* **Valuing and rewarding contributions:** How to assess joint work, recognise delayed impact, reward risk and finance future work.
+* **Governance and accountability:** Voting, delegation, leadership, succession, appeals and the protection of people outside the organisation.
+* **Implementation and organisational lifecycle:** Establishing and verifying rights through conversion, finance, changes in membership, sale and closure.
+* **Superintelligence:** How falling demand for work affects cooperation, contribution records and the distribution of gains, including [a possible change in the costs of finding and confirming a design](superintelligence-and-organisations/if-p-equals-np-who-keeps-the-gains-from-automation.md).
+* **Worked examples and evaluation:** Four years of studio accounts, five business scenarios and the effect of changing terms or losing income.
+* **Comparisons, limitations and open questions:** When selected changes suffice, where full adoption could help and what evidence would change the choice.
+* **Future implications and broader interpretations:** [Work lost elsewhere](future-implications-and-broader-interpretations/ai-automation-and-declining-demand-for-labour.md), care, shared knowledge and the limits of reform within one organisation.
+* **Background:** Other uses of the term Contributionism.
+* **Resources:** Related topics, a glossary and sources for further reading.
 
 ## What is not covered
 
 * A single required voting system, compensation formula or legal structure. Each organisation makes these choices within the framework.
-* Problems outside an organisation's internal structure, such as environmental damage, monopoly power, unequal access to education or capital, poverty outside participating organisations and conflicts with the wider public.
+* A full comparison of which ownership model best suits each kind of enterprise. Organisations takes up that wider question. The focus here is what adopting Contributionism means and when its particular commitments are justified.
 * Problems in monetary systems and the distribution of land and natural resources, which the [Money](https://money.economy2.org), [Land](https://land.economy2.org) and [Tax](https://tax.economy2.org) documentation covers.
 * Public and political governance. The model is not a proposal to give more productive citizens greater political voting power.
-* Legal or tax advice, or which legal structures are available in a particular country.
+* Legal or tax advice. Examples from individual countries illustrate specific constraints on a design.

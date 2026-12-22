@@ -12,7 +12,7 @@ A contribution right requires both a fair issuance process and a clear lifecycle
 * How comparable contributions are treated.
 * Whether the right concerns compensation, governance or both.
 * Its allocation method and scope.
-* Its duration or financial limit.
+* Its endpoint and any separate financial limit.
 * The reasons for any governance restrictions.
 * Transfer and inheritance conditions.
 * Amendment and enforcement protections.
@@ -56,21 +56,15 @@ The rules should address these incentives rather than assume expiry is sufficien
 
 ## Payout-limited rights
 
-A payout-limited right ends once a defined financial entitlement has been satisfied.
+A trainer can claim up to £3,000 from handbook sales. If sales stop after the trainer receives £1,500, the cap alone leaves the trainer entitled to share in any revival of sales, however distant. A cap limits the amount but cannot by itself qualify the claim as temporary.
 
-For example, an agreement might provide payments totalling a specified amount.
-
-This gives greater certainty about the maximum contractual payout, but not necessarily about the time required to reach it.
-
-A payout-limited claim is therefore not automatically temporary in the calendar sense.
-
-The model needs to distinguish a bounded financial obligation from an unlimited claim on future profits.
+For [full adoption](core-commitments-and-optional-choices.md), specify a deadline or an independently verifiable end even when the cap is never met. For a single publication project, use final settlement or verified abandonment and specify who can require a decision if the project stalls. If nobody can bring it to a close, use a fixed deadline. Keep any sum already earned payable.
 
 ## Combined limits
 
-An arrangement can combine duration and payout conditions.
+Suppose a trainer earns 10% of handbook receipts until the earlier of £3,000 in total payments or the end of year three. With receipts of £20,000 a year, the trainer earns £2,000 in year one and only £1,000 in year two. With receipts of £5,000 a year, they earn £500 each year and finish with £1,500. The missing £1,500 is never due.
 
-However, the wording matters. A right ending at the **earlier** of a deadline or payout threshold differs fundamentally from one ending at the **later** of those events. The first can expire before the expected payout is received. The second can remain outstanding long after the initial deadline. Contributors must understand which arrangement they are accepting.
+Change "earlier" to "later" and let the 10% share run until both conditions are met. On high receipts the trainer earns £6,000 through year three. On low receipts the share runs for six years if sales continue. If sales stop, the right could remain open indefinitely without generating another payment. A promise to pay any shortfall in year three would instead put the risk of weak sales on the publisher. Price that promise separately. The later-of rule needs a further endpoint for full adoption because the cap might never be reached.
 
 ## Gradual reduction
 
@@ -80,7 +74,7 @@ For example, a contribution's distribution weight might reduce over several year
 
 This can smooth the transition between historical and recent contributors, but it adds calculation complexity.
 
-A declining right is not necessarily a capped right: its total payout can still depend on organisational performance.
+The total payout can still grow if receipts rise faster than the weight falls.
 
 ## Expiry does not cancel payments already owed
 
@@ -108,7 +102,7 @@ An organisation should state whether rights can be sold, gifted or inherited. Po
 * A claim can be inherited without extending its original term.
 * No transfer is permitted except in specified circumstances.
 
-A transfer would not commonly have any impact on the right's duration. Otherwise repeated transfers could recreate perpetuity.
+Carry forward the original end date and any amount already used. Selling the high-receipts claim after year one under the earlier limit leaves the buyer at most £1,000. Resetting the limit would allow repeated sales to recreate perpetuity.
 
 ## Renewal
 
@@ -117,3 +111,7 @@ Renewal requires similar care. A new contribution may justify new rights. Merely
 ## Amendment
 
 The organisation should distinguish changes applying to future contributions from changes affecting existing entitlements. Future rules may be revised through normal governance. Changes to existing rights may require additional consent, legal safeguards or independent review.
+
+## After a role ends
+
+[An automated sale](../superintelligence-and-organisations/claims-on-automated-production.md) can pay a former member for earlier work while their voting eligibility has ended. Record the date of expiry for each type of right separately.

@@ -14,7 +14,7 @@ Contributors should have access to the rules affecting eligibility, compensation
 
 ## Information rights
 
-A contributor may need sufficient evidence to challenge an allocation without receiving unrestricted access to every colleague's personal information. Information rights could help with ensuring they can protect their interests. However they must be balanced with privacy and confidentiality. Relevant information may include:
+A contributor may need sufficient evidence to challenge an allocation without receiving unrestricted access to every colleague's personal information. Let a reviewer inspect sensitive comparisons in confidence. Relevant information may include:
 
 * The contributor's own records.
 * The basis of an assessment.
@@ -63,7 +63,9 @@ A dispute process might proceed through:
 4. Mediation.
 5. Independent determination or legal proceedings where appropriate.
 
-The organisation should specify deadlines, responsibilities and available remedies. The process should not require a contributor to risk their employment merely to question a record.
+Consider a former trainer owed £200. An independent hearing costs £300. Even a certain win would leave the trainer £100 worse off if they alone pay. If the same error affects ten trainers, one review can identify £2,000 due. Fund a shared route out of the operating budget and authorise the reviewer to correct all ten calculations, including for people who never complained. Recovering £2,000 for contributors costs the service the payment it already owed plus £300 for review.
+
+If an irreversible vote or sale is imminent, let the reviewer pause the disputed part before the normal sequence finishes. Ask who can release the money and set a deadline to check that the correction reached every leaver. Preserve access to external proceedings and their time limits.
 
 ## Retaliation and confidentiality
 

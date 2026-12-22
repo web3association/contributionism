@@ -8,7 +8,7 @@ description: >-
 
 A broader interpretation of Contributionism may question financial returns that arise primarily from control of scarce assets rather than continuing personal contribution.
 
-Land and money are two important areas of discussion which are related to the term unearned income. Unearned income is income received from sources that do not require active labour, employment or services.
+Income received without current work can include a fee for earlier work, compensation for loss or delay and the return from controlling something others need. Calling all three "unearned" obscures what to change. Ask which returns remain after costs and risks and what the recipient can do with them.
 
 ## Land and location value
 
@@ -18,7 +18,7 @@ A landowner may benefit from these changes without personally creating them. Thi
 
 ## Henry George and land value taxation
 
-Henry George is associated with the argument that the value of land, distinguished from improvements produced through labour and capital, provides a suitable basis for public revenue.
+[Henry George](https://www.econlib.org/library/YPDBooks/George/grgPP.html?chapter_num=36) argued that the value of land, distinguished from improvements produced through labour and capital, provides a suitable basis for public revenue.
 
 A land value tax aims to tax the unimproved or site value of land rather than buildings and other improvements. The distinction matters. Constructing and maintaining a building involves contributions and costs. A payment for using a building cannot automatically be treated as equivalent to a return arising solely from control of a valuable location. Questions for evaluation include:
 
@@ -30,7 +30,9 @@ A land value tax aims to tax the unimproved or site value of land rather than bu
 
 ## Relationship to the organisational model
 
-An organisation may operate on rented land or in a leased building. Contributionism's internal rights framework does not, by itself, determine whether those rental payments are fair or whether land should be taxed differently.
+Suppose a station opens beside a workshop. The business can now afford £6,000 more in annual site rent without any change to the building. If the landlord can collect all £6,000 at renewal, the team cannot divide the £6,000 through its own surplus rule. If a public charge collects half this additional rent from the owner and the tenant still pays the same higher rent, £3,000 goes to the community and £3,000 remains with the owner. The workshop gains no direct saving under either assumption.
+
+A long fixed lease could keep the benefit with the workshop for a time. Separate spending on the roof, equipment and repairs from the site rent when comparing what each party contributed. The [Land documentation](https://land.economy2.org) explores how to assess location value.
 
 ## Money and financial returns
 
@@ -40,7 +42,7 @@ A loan secured by collateral is not necessarily risk-free. Collateral may fall i
 
 ## Silvio Gesell and demurrage
 
-Silvio Gesell is associated with proposals for money subject to a holding charge, often described as demurrage. Such proposals seek to change incentives associated with holding money rather than spending or investing it. A holding charge on money is different from an income tax, a wealth tax or a general prohibition on interest. It should not be assumed that a holding charge automatically removes every source of financial income or improves all economic outcomes.
+[Silvio Gesell](https://www.silvio-gesell.de/the-natural-economic-order.html) is associated with proposals for money subject to a holding charge, often described as demurrage. Such proposals seek to change incentives associated with holding money rather than spending or investing it. A holding charge on money is different from an income tax, a wealth tax or a general prohibition on interest. It should not be assumed that a holding charge automatically removes every source of financial income or improves all economic outcomes.
 
 ## Relationship to Contributionist finance
 
@@ -52,7 +54,9 @@ The organisational model allows compensation for providing capital and accepting
 * Returns arising from scarcity or market power.
 * Claims that continue far beyond the intended compensation.
 
-Those distinctions require explicit reasoning as many forms of capital income will not be income that is unearned.
+Suppose someone with £40,000 receives £1,200 a year after costs at little risk. Assume a holding charge applies to that entire opening balance. A 1% charge costs £400 and leaves £800 to reinvest. A 3% charge costs £1,200. If the funds are lent out and only money balances are charged, the lender may no longer hold the money. Check who bears the charge and whether the lending terms change. The [Money documentation](https://money.economy2.org) examines those choices.
+
+With £800 reinvested, wealth rises 2% to £40,800. If total wealth stays at £400,000, the person's share rises from 10% to 10.2%. If the total also grows 2%, the share stays at 10%. If the person spends the £800, there is no increase in their holdings from this return. An expired claim in one company still leaves the recipient free to use past payments to acquire the next one.
 
 ## Inheritance
 
@@ -83,4 +87,4 @@ A broader Contributionist project could seek an economy in which:
 
 This is a broader ambition than the organisational model developed in the main sections.
 
-The organisational proposal is best understood as one possible part of that discussion: a framework for maintaining a deliberate, revisable relationship between contribution, compensation and authority as organisations change over time.
+A workshop can honour temporary claims and admit new contributors under existing rent and money arrangements. Neither measure ensures that its landlord or lender cannot dictate terms. Test the benefits of each reform where the others never arrive.

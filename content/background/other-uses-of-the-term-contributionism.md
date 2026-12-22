@@ -6,36 +6,22 @@ description: >-
 
 # Other uses of the term Contributionism
 
-The term Contributionism has already been used a number of times across different resources.
+Different writers use the word Contributionism for different questions. The [organisational model](../the-contributionist-framework/core-commitments-and-optional-choices.md) concerns who receives financial and governance rights, when those rights end and how people can enforce them.
 
 ## Ubuntu Contributionism: A Blueprint for Human Prosperity
 
-Link: [ubuntucontributionism.org](https://www.ubuntucontributionism.org/)
+Michael Tellinger's Ubuntu Contributionism envisages communities producing more of what they need together and reducing dependence on money. In his [One Small Town manifesto](https://michaeltellinger.com/ubuntu/), he proposes sharing the benefits of community projects with residents who contribute three hours a week during the transition. Residents could keep their jobs as the scheme develops.
 
-The book "Ubuntu Contributionism", by Michael Tellinger, explores the concept of Contributionism as an alternative to the conventional economic and social systems that dominate modern societies. The philosophy outlined in the book is rooted in the ancient African idea of "Ubuntu" which emphasises unity within the community and the belief that an individual's well-being is deeply connected to the well-being of others.
-
-The book proposes a society where money is no longer a driving force, and instead, people contribute their skills, talents, and labour to the community in exchange for access to the resources and services they need. Tellinger argues that this system would eliminate many of the inequalities and injustices caused by capitalism, such as financial slavery and the concentration of wealth in the hands of a few.
-
-Tellinger envisions a world where communities are self-sufficient, relying on collaboration and mutual support rather than competition. He describes practical steps for achieving this vision, including the establishment of small towns that operate on Contributionism principles. These communities would focus on local production, sustainable energy, and the equitable distribution of goods and services, making them independent of external economic forces.
-
-Tellinger's ideas extend beyond theory; he has also founded the Ubuntu Liberation Movement and political parties in various countries to promote this system. His approach targets local elections, aiming to implement Contributionism on a small scale as a model for larger societal change.
-
-The book suggests a radical shift in how we can think about economics, politics, and community, challenging the status quo and proposing a new way of living that prioritises collective well-being over individual profit.
+That proposal concerns the organisation of a community. A firm can limit the claims arising from past employment while continuing to pay wages and use money. A separate question is [how to support residents who cannot take part](../future-implications-and-broader-interpretations/contributionism-beyond-organisations.md).
 
 ## [Contributionism.info](https://contributionism.info)
 
-Link: [contributionism.info](https://contributionism.info)
-
-This website explores the opportunity of an economic system that is rooted in human contribution over profit. Capitalism is identified as a system that facilitates the exploitation of human labour and the extraction of resources in service to corporate profits. Contributionism is defined as a framework that defines an economy in terms of contribution. It emphasises people and planet over profit.
+The site's [articles](https://contributionism.info/feed/) use the name for a wider interest in how people contribute to society. The practical question for someone joining an organisation remains which terms it has agreed to honour.
 
 ## Intro to the Philosophy of Contributionism
 
-Link: [medium.com/words-of-tomorrow/intro-to-the-philosophy-of-contributionism-b0afc91330d2](https://medium.com/words-of-tomorrow/intro-to-the-philosophy-of-contributionism-b0afc91330d2)
-
-In this article Martin Renzy outlines the idea for a new social media system that would allow for productive communication. Martin identified that what needs to be encouraged in a communication platform, as well as incentivised above all within a working community, is contribution. The article explores how such a system could work and some of the issues it will face such as censorship and rewarding constructive communication before then discussing the existing usage of the term Contributionism in the book Ubuntu Contributionism.
+[Martin Rezny](https://medium.com/words-of-tomorrow/intro-to-the-philosophy-of-contributionism-b0afc91330d2) uses the term for a proposed communication platform and the way its team could work together. He explores how to encourage constructive participation, recognise different kinds of contribution and reward people who build the platform. He also discusses Ubuntu Contributionism.
 
 ## Roads to the Radical Right: Understanding Different Forms of Electoral Support for Radical Right-Wing Parties in France and the Netherlands
 
-Link: [academic.oup.com/book/31927/chapter-abstract/267629858](https://academic.oup.com/book/31927/chapter-abstract/267629858)
-
-The book "Roads to the Radical Right" by Koen Damhuis uses the term Contributionism to describe a form of support for radical right parties.
+[Koen Damhuis](https://academic.oup.com/book/31927/chapter-abstract/267629858) uses "contributionism" in chapter seven to describe one pattern of support for radical right parties. The people he describes see themselves as contributing too much in tax and object to how they believe it is redistributed. This is a classification of political attitudes.

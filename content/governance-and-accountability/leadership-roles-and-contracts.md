@@ -36,7 +36,7 @@ The role should identify:
 * Financial limits.
 * Authority to delegate further.
 
-Specific authority is easier to evaluate than a general policy to "run the organisation".
+For example, a coordinator may commission up to £2,000 of work on one course. Two orders for £1,200 each exceed the limit even if placed on different days. A £200 monthly subscription with a minimum term of 12 months also commits £2,400. Count the whole commitment and require approval before placing the order that takes it over the limit.
 
 ## Duration
 
@@ -72,7 +72,7 @@ The review process should consider:
 * Whether the role remains necessary.
 * Whether its scope should change.
 
-Renewal should be a real decision rather than an automatic formality.
+Name who can nominate another candidate and give that person the information needed to take over. Ask the team to test a handover before voting on renewal.
 
 ## Early removal
 

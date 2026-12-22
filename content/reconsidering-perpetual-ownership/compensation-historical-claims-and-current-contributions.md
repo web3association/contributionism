@@ -23,9 +23,11 @@ An organisation's later success may depend heavily on people who were not involv
 
 However, their contributions do not ordinarily create an automatic entitlement to a share of the organisation's future financial success. If substantial financial rights remain with historical shareholders, current contributors may receive their agreed wages while most residual financial benefits continue flowing to existing owners.
 
-The concern is not necessarily that the number of shares keeps increasing. It is that historical claims can remain dominant even as the people and activities responsible for the organisation's success change.
+A new issue can change that result even if no share ever expires. Suppose new contributors receive 10% of the enlarged company each year, with all earlier holdings diluted proportionally. A founder who started with everything has 90% after one issue, 81% after two and about 35% after ten (0.9 to the power of ten). Each new group faces the same dilution as the founder in later rounds.
 
-If every new contribution is instead rewarded with additional perpetual shares, a different allocation problem arises: historical and recent claims accumulate without any built-in endpoint. The organisation must continually decide how much ownership to issue and how existing holders will be diluted.
+If total dividends grow from £10,000 before the first issue to £40,000 after ten, the founder now receives roughly £13,950. A smaller share need not mean less money. With one vote per share, the founder has lost an outright majority but can still block a change requiring two thirds of all votes.
+
+An enforceable issue rule may be enough where later participation is the concern. It still lets earlier holders share in entirely new activities forever and relies on [admitting new contributors](../the-contributionist-framework/equal-treatment-transparent-priorities-and-accountable-leadership.md). Expiry removes the first feature. It cannot fix closed admission.
 
 Contributionism proposes that recognising new contributions should be a normal feature of the organisation's rules, rather than depending entirely on existing owners agreeing to surrender part of their financial position.
 
@@ -40,7 +42,7 @@ The problem is that perpetual shares do not themselves determine when sufficient
 * The organisation has changed its principal activities.
 * Later contributors have created most of its current capabilities.
 
-From a Contributionist perspective, a reward that was initially justified by contribution and risk can become increasingly disconnected from those grounds. This does not establish that every large return is excessive. Some contributions have unusually large and lasting effects. The concern is that perpetual ownership does not require the duration or scale of the resulting benefit to be justified again. The right continues because the shares remain outstanding. Contributionism therefore argues for explicitly considering both how much recognition a contribution should receive and how long the associated rights should last.
+Large receipts alone cannot settle the issue. The venture may have been one success among [many failures](contributions-deserve-rewards-but-not-perpetual-rights.md), the original asset may still be essential and the holder may still risk the full value of the shares. Ask what that exposure secures for the organisation now and what an equally well-funded alternative would cost.
 
 ## Inheritance can transfer continuing financial benefits without a new contribution
 

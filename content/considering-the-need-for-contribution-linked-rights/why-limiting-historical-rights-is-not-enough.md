@@ -33,17 +33,13 @@ Governance is more decision-specific. A contribution may justify:
 * Access to information.
 * No authority over unrelated technical or operational matters.
 
-Contributionism should therefore distinguish:
-
-> _**A consistent entitlement to appropriate compensation arrangements from an entitlement to every governance decision.**_
-
-Not everyone needs identical authority. However, those differences should still have a clear rationale and should not leave contributors without meaningful protection.
+People doing the same work can share equally in its proceeds and still delegate a decision to a specialist. Someone excluded from that decision needs to know why and how to challenge misuse of the power.
 
 ## Existing wages are already compensation rights
 
-Workers in conventional organisations do not necessarily lack financial rights altogether. Wages, contractual bonuses and other benefits are compensation rights. The concern is more specific: additional rewards associated with organisational success may depend primarily on ownership status rather than consistent treatment of contributions.
+Workers in conventional organisations do not necessarily lack financial rights altogether. Wages, contractual bonuses and other benefits are compensation rights. Additional rewards associated with organisational success may depend primarily on ownership status rather than consistent treatment of contributions.
 
-Similarly, workers may have statutory consultation or representation rights without possessing shareholder votes. The documentation should recognise those protections while examining where important gaps remain.
+Similarly, workers may have statutory consultation or representation rights without possessing shareholder votes. Check what those rights already let workers do. If a representative can secure a binding change to the rota, a shareholder vote may add little on that question.
 
 ## From discretionary recognition to established entitlement
 
@@ -56,4 +52,4 @@ An organisation may voluntarily reward a valuable contributor. That is different
 * How long they last.
 * How they can be enforced.
 
-The objective is to make fair treatment part of the organisation's structure rather than something contributors must repeatedly request from those already in control.
+Ask the next recruit to apply the terms to their own work. If the only answer is that the founder decides who gets the next ten-year allocation, expiry has left the original problem in place.

@@ -62,7 +62,7 @@ For worker-governed organisations, a useful default is that eligible workers hav
 * Workplace consultation with defined obligations.
 * Access to proposals and complaints.
 
-The exact arrangement can vary.
+A team that can propose a safer rota, get a reasoned decision before the next shift and seek review has more influence than one asked to comment after the work is done.
 
 ## Justified restrictions
 
@@ -107,8 +107,8 @@ The organisation should not assume that a payment makes every exclusion reasonab
 
 ## Historical contributors
 
-Former contributors may retain financial claims after their ordinary governance eligibility ends. Their interests can be protected through agreements, information rights or targeted consent provisions. General operational voting need not continue merely because some financial entitlement remains outstanding.
+A former trainer's claim depends on the income from a handbook. Selling the publication rights to a director's relative for a token price could leave it worthless. Give the trainer notice, a chance to inspect the valuation and a route to pause that transfer pending independent review. Let the team appoint its new supervisor without the trainer's approval. End the specific protection when the claim and any outstanding dispute are settled.
 
 ## External interests
 
-Governance arrangements must also respect consumers, recipients, communities and public obligations. People outside the organisation may be affected by the organisations activities. Contribution-linked governance is not a licence for current contributors to disregard those that are affected by the organisation.
+A neighbour may need to challenge night deliveries without ever joining the organisation. Specify [who can intervene and what they can require](../governance-and-accountability/decisions-affecting-communities-and-other-stakeholders.md). Even unanimous contributor approval cannot settle what risks neighbours should bear.

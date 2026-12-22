@@ -61,6 +61,8 @@ An organisation can combine shared and differentiated rewards. For example:
 
 Similarly, equal voting rights can coexist with differentiated compensation. Financial value does not automatically establish competence to govern every subject.
 
+Suppose a team has £600 to share. A carer spends 20 hours on a course and a trainer 10. Equal shares give £300 each. Payment by time gives £400 and £200. Sharing half equally and half by time gives £350 and £250. The rule moves £50 from the trainer to the carer compared with equal shares. It leaves open whether the trainer already received a higher fee for specialist knowledge. Check total pay before rewarding that difference again.
+
 ## Individual and collective performance
 
 Many outcomes depend on complementary contributions. A product may require excellent design, reliable manufacturing, effective administration and good customer support. Attempting to attribute the entire outcome to one visible contribution can distort incentives.
@@ -89,3 +91,5 @@ Regardless of the chosen approach, Contributionism seeks:
 * A meaningful connection between contribution and benefit.
 
 The framework does not require every organisation to maximise individual financial differentiation.
+
+Try [the same distribution four ways](../superintelligence-and-organisations/comparing-contributions.md). Record more detail only where it changes recruitment, fairness or performance enough to justify checking it. [Greater freedom to refuse work](../superintelligence-and-organisations/cooperation-and-secure-income.md) may change what members prefer.

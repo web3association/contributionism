@@ -10,11 +10,11 @@ Contributionism distinguishes contribution relationships because different contr
 
 ## Labour
 
-Labour includes any of the work, skills and expertise that is involved with creating and operating an organisation. These contributions are commonly looking for fair compensation for the labour that has been provided. Labour contributions can come with the risk that the contribution is not fully rewarded in the future if the organisation fails in the future.
+People contribute time, judgement, skill and effort to start and run an organisation. Someone who waits for payment also bears the risk that the organisation will fail before it can pay.
 
 ![](../../assets/images/contributionism-logo-filled.png)
 
-The four types of labour include:
+Work can combine several kinds of labour.
 
 * 🧪 **Intellectual labour:** Involves tasks that require mental effort, analytical thinking, problem-solving and specialised knowledge, such as research, analysis, education, professional services and technical work.
 * 🔧 **Physical labour:** Involves tasks that require physical effort and skills, such as construction, manufacturing, farming, maintenance and transportation.
@@ -27,7 +27,7 @@ Comparable labour contributions should normally have access to the same applicab
 
 ## Capital
 
-Capital investment can be highly beneficial to organisations at different stages of their development. Capital could be used to help start an organisation or it could help with its maintenance and growth. Capital investments are commonly looking for a return on investment. These contributions can also come with the risk that they lose some or all of their capital that they invest. A capital agreement should handle how ownership of capital is transferred to the organisation, how to handle the temporary use of an asset, whether it's a secured or unsecured loan, a license or a contingent financial investment. Some common types of capital include:
+When someone provides money, equipment or knowledge, establish what the organisation acquires. A care service might buy a vehicle, borrow money to pay for it or hire it for a year. The seller, lender and owner of a hired vehicle face different losses and can reasonably ask for different protections. Record any security, terms of use and responsibility for repairs or loss.
 
 * **Financial capital:** Financial assets such as fiat currencies, gold or cryptocurrencies.
 * **Physical capital:** Physical assets such as buildings, machinery, vehicles or electronics.
@@ -36,15 +36,15 @@ Capital investment can be highly beneficial to organisations at different stages
 
 ## Consumption
 
-In a market economy, consumption is the purchasing of goods or services. This is a consumer based contribution. Consumer purchases that generate profit for an organisation are often required for many organisations to survive over the long term. In other economic structures, such as those that are based on gifting, needs or that are access based, consumption is still a form of contribution as the demand for a good or service will still have an influence on determining whether more labour and resources get directed towards certain organisations over others. Consumption comes with the expectation for a service or good in return for payment.
+Buying care helps sustain a service. The immediate claim is to the agreed care. A member may separately help elect the board. The person paying the bill and the person receiving care may be different. Give the recipient a say over the service even where someone else makes every payment.
 
-In some cases consumption might represent a form of participation in a consumer or member based organisation. This participation could result in the issuance of governance rights for influencing certain aspects of the organisation such as the priorities or general strategic direction.
+Use can also signal where more resources would help when a community provides a service free of charge. Check unmet demand too. People unable to book a place will be missing from the attendance figures.
 
 ## Donation
 
-People might make donations to certain organisations to help them with achieving their mission and goals. Donations can be an important contribution for sustaining not-for-profit and charity based organisations. Donations do not often come with an expectation for a specific outcome, often they just want to support an organisation with achieving its goals and objectives by supporting them with a donation. Those that donate may still have some influence over how they use the donation or what the organisation is going to focus on.
+A donor may pay for training without expecting repayment. Agree any restrictions and how the service will report on the use of the money. A gift towards training gives little reason to let the donor select individual carers or inspect private records.
 
-Restrictions attached to donations, charitable duties and recipient interests must be respected. Voluntary labour should be distinguished clearly from work performed in expectation of compensation.
+A trainer could give several hours or share a handbook under terms allowing others to adapt it. Check separately whether the service has agreed to pay for revisions. Someone can give away a first edition and charge for subsequent work.
 
 ## Eligibility matrix
 
@@ -52,13 +52,15 @@ Restrictions attached to donations, charitable duties and recipient interests mu
 | ----------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
 | Compensated labour            | Agreed current compensation and access to applicable additional reward arrangements | Relevant participation, with restrictions justified                                 |
 | Capital provided for a return | Defined financing or asset-use terms                                                | Targeted protections and any agreed wider rights                                    |
-| Consumer purchase             | Goods or services; additional benefits where specified                              | Consumer or member participation where adopted                                      |
+| Consumer purchase             | Agreed goods or services and any specified benefits                              | Consumer or member participation where adopted                                      |
 | Donation                      | No ordinary financial return                                                        | Appropriate information or governance involvement within the organisation's purpose |
 | Voluntary labour              | Agreed non-financial treatment or benefits                                          | Participation according to clear organisational rules                               |
 
 ## Contributions must be accepted or recognised
 
 A person should not be able to create an enforceable claim merely by declaring that they have helped an organisation. The organisation needs a process for requesting contributions, accepting offers, agreeing terms and recognising exceptional contributions after the event. This is particularly important for handling unsolicited work and subjective claims of influence.
+
+A manager might repeatedly ask a relative to cover a missing shift and then say the organisation never accepted the work. Let the relative present the requests and rotas to someone who can establish what was agreed, identify any obligations that apply regardless of the label and arrange payment where due. Care given independently at home raises a [different question of support](../future-implications-and-broader-interpretations/contributionism-beyond-organisations.md).
 
 ## Multiple contributions
 

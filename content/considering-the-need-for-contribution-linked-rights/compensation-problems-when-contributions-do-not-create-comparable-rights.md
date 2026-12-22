@@ -6,9 +6,9 @@ description: >-
 
 # Compensation problems when contributions do not create comparable rights
 
-Shares can provide access to financial benefits that are not available to contributors receiving only fixed compensation. Those benefits can include dividends and increases in share value.
+Two trainers each earn £1,000. Both can exchange £400 of a freely negotiable fee for a larger share of future sales. One needs all the money this month. The other can wait. The offer is identical. Access to the largest rewards still depends on savings.
 
-The problem is not simply that shareholders sometimes receive large returns. It is that the organisation may lack a consistent process connecting those returns to the contributions that helped generate them.
+A team can protect current pay and offer both trainers a share for doing the work. Price any extra risk of waiting separately. The [calculation with different weights](../worked-examples-and-evaluation/organisation-parameter-examples.md) also shows how the person who waits can take home less despite receiving more points.
 
 ## Comparable contributions can receive different financial treatment
 
@@ -56,7 +56,7 @@ If contributors believe that additional effort mainly increases other people's f
 * Difficulty retaining capable contributors.
 * Conflict over how success is distributed.
 
-Financial incentives are not the only motivation for work. Purpose, autonomy, relationships and professional pride also matter. However, those motivations do not remove the importance of credible financial treatment.
+Treat the effect on effort as a prediction. [Evidence from French profit-sharing](../comparisons-limitations-and-open-questions/evidence-assumptions-and-research-priorities.md#evidence-from-related-models) suggests that total pay can rise for some groups with little change in measured productivity. Compare pay, hours and quality separately.
 
 ## Contributors may leave to obtain rights elsewhere
 

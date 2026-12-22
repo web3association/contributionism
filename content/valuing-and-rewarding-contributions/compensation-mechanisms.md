@@ -37,6 +37,8 @@ Some bonuses may be paid over time or depend on continued participation. Any agr
 
 These arrangements can have different legal consequences. A contributor should not discover after leaving that an apparently earned reward was actually conditional on remaining for several more years.
 
+Suppose an editor finishes in June and leaves in August. A £500 fee earned on acceptance but payable in December remains due. A £500 retention bonus requiring service to December is unearned. A £500 bonus promised if the guide sells 100 copies that year still depends on sales, even after departure. Give the leaver a way to inspect sales and get paid under the third arrangement.
+
 ## Contribution dividends
 
 Contribution dividends provide eligible contributors with a share of distributable surplus. The organisation should define:
@@ -44,7 +46,7 @@ Contribution dividends provide eligible contributors with a share of distributab
 * Who participates.
 * The allocation period.
 * The contribution weights.
-* Any expiry or payout limits.
+* The endpoint for eligibility and any separate payment cap.
 * The relationship with other compensation.
 * Whether distributions are required under specified conditions.
 
@@ -52,14 +54,13 @@ The legal classification of the payment will depend on the arrangement.
 
 ## Capital compensation
 
-Capital providers may receive returns through:
+Returning the principal repays what was provided. Identify separately the price of using the money or asset. This could include the following.
 
-* Loan repayment.
 * Interest.
 * Lease payments.
 * Licence fees.
 * Revenue-sharing.
-* Capped or time-limited surplus compensation rights.
+* Temporary surplus shares, with or without payment caps.
 
 These mechanisms have different implications for cash flow and risk. Revenue-sharing can require payments even when the organisation has no profit. Fixed debt payments can create distress. Contingent surplus participation can reduce immediate pressure but provide less certainty to the contributor.
 
@@ -92,6 +93,6 @@ Organisations should support these motivations without using them to justify unf
 
 ## Choosing a balanced package
 
-A suitable package may combine predictable current pay, modest contingent rewards and shared benefits.
+Use a fee when the job can be priced on completion, a share of identifiable receipts when the contributor accepts sales risk and [a rolling team share](../worked-examples-and-evaluation/sensitivity-to-different-parameters.md) where joint work often pays off after people leave. A current team bonus may cost less to administer when the value arises immediately.
 
 The organisation should periodically ask whether its mechanisms encourage the behaviour it actually wants. A complex incentive package is not necessarily better than a simple one.

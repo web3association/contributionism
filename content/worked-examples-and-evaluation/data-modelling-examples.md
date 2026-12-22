@@ -6,53 +6,51 @@ description: >-
 
 # Data modelling examples
 
-The following data models apply some of the contributionist concepts and most of the suggested operating parameters. These models include a simplified example of contribution tables and loans.
+The [original spreadsheet](https://docs.google.com/spreadsheets/d/1XasP4CGMToaDjvrL0S-T8NUE20WeTgNQPN_P31PH3xs) explores five hypothetical businesses, their contributions and borrowing. Each scenario below gives the opening and closing figures in US dollars. The [suggested initial weights](organisation-parameter-examples.md) follow directly from the scores. They represent choices about rewards, with no estimate of how often such a business would succeed.
 
-These example data models are provided to explore some simple implementations of contributionism across different types of organisation. These models are just basic examples. It should be expected that the parameters and approaches used for these models will evolve and be updated over time.
-
-The current data models can be found here: [https://docs.google.com/spreadsheets/d/1XasP4CGMToaDjvrL0S-T8NUE20WeTgNQPN\_P31PH3xs](https://docs.google.com/spreadsheets/d/1XasP4CGMToaDjvrL0S-T8NUE20WeTgNQPN_P31PH3xs)
+| Business | Risk plus complexity | Paid weight (sum × 0.2) | Unpaid weight (sum × 0.5) |
+| --- | ---: | ---: | ---: |
+| Novel product | 10 + 8 | 3.6 | 9 |
+| Subscription software | 6 + 7 | 2.6 | 6.5 |
+| Clothing producer | 6 + 5 | 2.2 | 5.5 |
+| Marketing agency | 4 + 6 | 2 | 5 |
+| Restaurant | 6 + 3 | 1.8 | 4.5 |
 
 ## Novel product
 
-The novel product example looks to show an organisation that goes through large employee growth and large revenue growth. This is then used to see how early contributors are rewarded compared to others and then to compare contributors who stay at the organisation for different periods of time. A large dividend is distributed to the contributors due to the organisation's success. This example helps to show that a highly profitable business can lead to contributors receiving a larger return on investment than their market rates. Some overview details:
+The company borrows $1.2 million in the first year to develop an unfamiliar product. The spreadsheet includes this loan in receipts. The company grows from four to 314 workers and from no sales to $139 million in annual revenue. For each of the four founders, $50,000 of pay earns a weight of 3.6 and $20,000 of agreed pay left unpaid earns a weight of nine. The two parts each add $180,000 to the contribution record. Someone owed $20,000 still needs to know when that sum will be paid.
 
-* Workers: Starts with 4, ends with 314.
-* Revenue: Starts with $0 annually, ends with $139,000,000.
-* Risk: 10/10, product has never been created before.
-* Complexity: 8/10, product is complex and no existing examples, required capital investment loan to get started.
+In year ten the company sets aside $50.24 million for contribution dividends. Check the terms of both loans first. The company closes with $52.975 million. If the expected returns of $48 million and $15 million on the two loans were still due in full, the company would need another $10.025 million. Compare an original contributor still working at launch with one who left after the design was complete. High sales do little for the leaver if their awards have expired. Compare the [short window and the launch payment](growth-business-examples.md) across abandoned projects too.
 
 ## SaaS
 
-A SaaS product example looks to show an organisation with modest growth but that made a choice to slowly expand headcount and eventually achieve market rates for those that are working in the organisation. This example helps to highlight the impact of unpaid income over a longer period of time contributing towards a higher contribution value that might not get paid until further into the future. The early contributors chose to bring in more workers than repay their own unpaid salaries and this translated into a large contribution value in the later years that had still not been paid due to a lack of income repayment and dividends. This example highlights the importance of organisations being able to decide when they want to do the unpaid income repayments and the importance that early contributions are sufficiently rewarded in the long term when the organisation is ready to pay for those contributions. The reward multipliers are an important part of making it fair for contributors that took the risk in the earlier stages of the organisation. This risk translated into more governance and compensation rights for those contributors. Another thing this example highlights is the importance that early contributors don't lose their governance and compensation rights in the short term and that they persist until they have been fairly rewarded for their contributions. Some overview details:
+The software subscription business grows from two to nine workers and from $16,000 to $1,030,000 in annual revenue. In year nine, when four people join, salary and bonuses together reach the market rate for the first time. Earlier gaps between agreed and actual salary total $590,000.
 
-* Workers: Starts with 2, ends with 9
-* Revenue: Starts with $16,000, ends with $1,030,000
-* Risk: 6/10, Moderate risk but also a lot of other example companies who have done similar business models.
-* Complexity: 7/10, Software startups are fairly complex and require a high level of skill and expertise across different domain areas.
+How much remains? In the version checked in December 2026, the SaaS sheet shows $100,000 in the repayment summary at Z69. Add the payments in years nine and ten at Z67 and Z68. Alice and Bob each get $50,000 twice. The business has already paid $200,000. That leaves $390,000 before any premium for waiting.
+
+| Person | Salary left unpaid | Later payments | Difference |
+| --- | ---: | ---: | ---: |
+| Alice | $240,000 | $100,000 | $140,000 |
+| Bob | $260,000 | $100,000 | $160,000 |
+| Charlie | $70,000 | $0 | $70,000 |
+| Dave | $20,000 | $0 | $20,000 |
+
+The two founders get all the catch-up payments, even though Alice last worked there in year four. If all four have equally urgent claims on the same terms, why should Charlie and Dave wait? Sharing the $200,000 in proportion to the original gaps would give them about $23,729 and $6,780 respectively. Check what was promised and when. The founders' willingness to wait gives them no authority to postpone payments that later recruits are owed.
 
 ## Clothing producer
 
-The clothing company example shows a fairly fast growth company that repays all of its unpaid income and then by the end it starts to distribute contribution dividends to reward historical contributions. This example helps to show the high contribution value of the first few years of contribution where the initial contributions start to become increasingly rewarded over time as the organisation grows and is able to start paying contribution dividends. The annual average compensation for the early contributors such as Alice would keep increasing in subsequent years due to the higher contribution value that was historically established. One thing that might be important for this organisation is a leadership contract so that Alice can operate the business how she would prefer until a fixed date in the future. This approach could be fair due to the large risk that Alice took in the first few years by herself where only partial payment was received. Some overview details:
+The clothing company grows from one to 20 workers and from no sales to $2,590,000 in annual revenue. The opening $10,000 is a loan. Alice earns $6,000 of an agreed $50,000 in year one. Her contribution record increases by $6,000 × 2.2 plus $44,000 × 5.5, or $255,200. That gives her a large share while the award remains eligible.
 
-* Workers: Starts with 1, ends with 20
-* Revenue: Starts with $0, ends with $2,590,000
-* Risk: 6/10, Moderate risk as it is often a competitive market and often requires the development of a strong brand image to attract and retain consumers.
-* Complexity: 5/10, Moderate complexity with handling distribution, online administration and marketing at different scales as the organisation grows.
+By year nine the company has made up $154,000 of earlier shortfalls, including $84,000 for Alice. In year ten it sets aside $302,000 for contribution dividends. The catch-up payments and the dividend settle different claims. Later payments can raise her average pay, but only if they are large enough. Extending her leadership term is a separate decision. A successor experienced in distribution could improve the value of her remaining claim.
 
 ## Marketing agency
 
-The marketing agency example shows an organisation that immediately starts making a modest amount of revenue and that moderately grows over time. The example helps to show that the early contributions and a small team can lead to the early contributors naturally having a large amount of governance and compensation rights within the organisation. In this example Alice and Bob have a majority influence in the organisation from start to finish due to the initial years of contribution effort they made. This organisation also shows a more mild impact from the startup reward due to the organisation being easier to set up in a market that had already proven demand. The startup reward multiplier still helps to ensure that their efforts to startup the agency are rewarded over the long term. Some overview details:
+The agency starts with two workers and $165,000 of annual revenue. It ends with six workers and $790,000 of revenue. If votes follow all contributions to date, Alice and Bob retain a majority. Their $1.37 million and $1.13 million together make up about 56% of the $4.48 million total. Two former workers account for $500,000. Excluding both raises the founders' share to about 63%.
 
-* Workers: Starts with 2, ends with 6
-* Revenue: Starts with $165,000, ends with $790,000
-* Risk: 4/10, Fairly low risk as it is a very similar business model to what exists in the market and there is proven demand for this type of marketing work.
-* Complexity: 6/10, Moderate complexity as the most effective marketing approaches and skills needed can often change over time.
+Now suppose the founders want to renew the extra weight given to their early work. Equal votes leave the pair needing two supporters for a majority of six. Requiring them to stand aside lets the other four decide, subject to an appeal. A lower weight alone would still let them vote on their own reward.
 
 ## Restaurant
 
-The restaurant example helps to explore an organisation with a lower startup reward multiplier due to moderate risk and lower complexity. It maintains modest salaries and bonuses throughout and moderate revenue growth. This example helps to show an organisation that might never go above the market rates due to its limitations in what revenue it can achieve in the market that it operates. Dividends are not being rewarded due to the financials of the organisation. In these situations it highlights the importance of getting the salary and any bonus measurements as accurate as possible for all workers involved in the organisation as there is no guarantee that the organisation will generate more than the workers agreed rate salaries over the long term. Some overview details:
+The restaurant grows from three workers to five and from $200,000 to $427,000 in annual revenue. The model supports modest salaries and bonuses but no contribution dividend. None of the five starting weights in the table would change the amount shared from an empty pool. Compare dependable hours and regular pay first. [A later distribution](stable-low-margin-and-cooperative-examples.md) would raise a different question about leavers.
 
-* Workers: Starts with 3, ends with 5
-* Revenue: Starts with $200,000, ends with $427,000
-* Risk: 6/10, Moderate risk as it's a competitive market but not excessive risk as there is proven demand and good footfall in the area that the restaurant operates.
-* Complexity: 3/10, Food being offered is not complex to make once the business is set up and many people could be trained to operate the business. Some complexity in starting and operating the business admin efforts.
+To test any of these scenarios, track the same entrants through payment, expiry, sale and failure. Reconcile loans and repayments separately from trading income and costs. The [four-year studio](a-minimal-end-to-end-example.md) gives a complete example that can be recalculated without the spreadsheet.

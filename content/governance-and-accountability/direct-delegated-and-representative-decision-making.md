@@ -12,7 +12,7 @@ Direct participation, delegation and representation are complementary tools.
 
 ## Direct decision-making
 
-Direct decision-making allows eligible contributors to vote on a proposal themselves. It can be suitable for small organisations, major constitutional decisions, leadership elections. and clearly defined policy choices. It becomes more demanding as the number, frequency and complexity of decisions increase. Direct voting is not automatically superior if participants lack the information or time needed to evaluate the issue.
+Direct decision-making allows eligible contributors to vote on a proposal themselves. It can be suitable for small organisations, major constitutional decisions, leadership elections and clearly defined policy choices. It becomes more demanding as the number, frequency and complexity of decisions increase. Direct voting is not automatically superior if participants lack the information or time needed to evaluate the issue.
 
 ## Team autonomy
 
@@ -31,7 +31,7 @@ A participant may prefer to delegate their vote to another person. This can redu
 * Whether concentration limits apply.
 * What records are visible.
 
-Delegation can become concentrated even when the original voting rights are widely distributed.
+Six members each have one vote. Three ask the same colleague to vote for them. With their own vote that colleague can carry a simple majority alone. Suppose one member withdraws the instruction before voting closes. Count that member's own ballot once, remove it from the delegate's total and confirm the correction. Three votes each may now leave a tie. Publish the deadline and the fallback before accepting delegations.
 
 ## Representative governance
 

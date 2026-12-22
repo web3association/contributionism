@@ -6,9 +6,7 @@ description: >-
 
 # A simple worked example
 
-A small example can illustrate how contribution-linked rights might operate.
-
-This example is deliberately simplified. It demonstrates the distinction between payment, temporary financial participation and governance. It is not a complete legal or accounting model.
+Alice leaves the design studio after two years. In year three she and Bob each receive £4,000, but only Bob can vote on the next commission. How could their agreement produce that result?
 
 ## Starting the organisation
 
@@ -23,7 +21,7 @@ Bob joins at the beginning of year two. Alice and Bob both complete a full year 
 * 100 from year one.
 * 100 from year two.
 
-Bob has 100 active units from year two. If the organisation makes a distributable surplus payment at the end of year two, the agreed formula allocates two thirds to Alive and one third to Bob. This reflects the organisation's chosen method of recognising recent historical contributions. It does not claim that Alice necessarily created exactly twice as much economic value as Bob. An organisation could use a different allocation method, including differentiated contribution values or equal shared benefits.
+Bob has 100 active units from year two. The studio has £7,000 to share at the end of that year. Alice receives 200 of 300 parts, or £4,666.67. Bob receives the remaining £2,333.33. The team chose to give each year of work equal weight. The figures cannot tell us that Alice created twice the value Bob did.
 
 ## Alice leaves
 
@@ -39,21 +37,17 @@ Alice stops receiving new contribution units, but her existing units remain acti
 | Year 4, before year-two units expire | 100                      | 300                    |
 | Year 5                               | 0                        | 300                    |
 
-The table assumes distributions occur immediately before the relevant year-end expiry and that Bob continues receiving 100 units each year. Alice can therefore continue benefiting from her historical work for a limited period after leaving. Her original contributions do not create a claim on every future year of the organisation's success.
+Pay each year's share before retiring units. In year three Alice and Bob each hold 200 of 400 units. Each receives half of £8,000. Alice's first 100 then expire. In year four she receives one quarter of £12,000 and Bob the other three quarters. Both lose their year-two units immediately afterwards. Bob enters year five with 200 and earns 100 more that year.
 
 ## Governance is handled separately
 
 The organisation uses one eligible active worker, one vote for ordinary governance decisions. Alice participates while she is an active worker. After leaving, she no longer votes on ordinary operational decisions.
 
-However, the organisation cannot simply cancel her remaining financial entitlements. Those rights are protected by the original agreement and applicable law. This illustrates an important distinction:
-
-> _**Protecting a historical financial claim does not necessarily require giving its holder continuing control over daily operations.**_
-
-More consequential changes affecting outstanding rights could require additional consent or another protective process.
+If Bob votes to delay a payment until Alice's units expire, she can still [challenge the decision](../governance-and-accountability/contributor-protections-and-dispute-resolution.md). That protection gives her a say over the money she earned without requiring her approval for a new commission.
 
 ## An investor provides capital
 
-Suppose an investor lends the organisation £20,000 under an agreement providing total scheduled repayments of £24,000.
+At the start of year one the studio borrows £20,000. It promises three annual payments of £8,000. The total £24,000 returns the original £20,000 plus £4,000 for financing.
 
 The investor's compensation is the agreed repayment, subject to the organisation's ability to pay and the terms of the contract. The investor does not automatically receive a perpetual share of future profits.
 
@@ -76,6 +70,6 @@ The arrangement separates four things that are often bundled together:
 3. Protection of financial commitments.
 4. Authority over organisational decisions.
 
-It also demonstrates the intended balance between historical and recent contributions.
+The [studio's four-year accounts](../worked-examples-and-evaluation/a-minimal-end-to-end-example.md) show how much it can share after paying the investor and setting aside a reserve. With [a different duration](../worked-examples-and-evaluation/sensitivity-to-different-parameters.md), Alice could receive more or less for exactly the same work.
 
 Historical contributors retain agreed benefits for a meaningful period. New contributors acquire rights through their own participation. No original allocation automatically creates unlimited financial participation or perpetual control.

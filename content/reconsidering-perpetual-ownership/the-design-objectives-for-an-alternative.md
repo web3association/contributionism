@@ -6,9 +6,7 @@ description: >-
 
 # The design objectives for an alternative
 
-Contributionism should be evaluated against explicit objectives.
-
-No organisational structure will maximise every desirable outcome simultaneously. The purpose of these objectives is to make trade-offs visible.
+Follow an early contributor, a new applicant and a person relying on the service through the same decisions. What can they claim, who must act and what happens if those in control refuse? Apply the questions to current practice, a targeted repair and the full model.
 
 ## 1. Consistent treatment of contributions
 
@@ -66,7 +64,7 @@ The model should protect people with limited bargaining power, including contrib
 * Disagree with a dominant group.
 * Leave before a distribution occurs.
 
-Transparency alone is not sufficient protection.
+Someone unable to work or unable to document what they do still needs [basic protections and access to essentials](../future-implications-and-broader-interpretations/contributionism-beyond-organisations.md).
 
 ## 9. Respect for external obligations
 
@@ -82,8 +80,6 @@ However, experimentation should not become a justification for retrospectively w
 
 ## The central balance
 
-The framework seeks a balance between two risks:
+An early contributor needs confidence that leaving will not cost them a reward they have earned. A newcomer needs a fair chance to share in the next success. Limiting the period for earning new rewards and honouring payments already due can protect both.
 
-> _**Historical contributors should not retain unlimited claims merely because they contributed earlier. Current contributors should not erase legitimate historical claims merely because they now control the organisation.**_
-
-A workable model will need to address both.
+Test the organisation when nobody qualifies for another award. Who can authorise the last payment, decide how people benefit from the equipment and get a service failure put right? [Responsibility must continue](../superintelligence-and-organisations/governance-after-the-last-worker.md) while the activity continues.
