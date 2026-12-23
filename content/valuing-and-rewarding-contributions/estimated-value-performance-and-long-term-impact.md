@@ -6,7 +6,7 @@ description: >-
 
 # Estimated value, performance and long-term impact
 
-Labour can be evaluated at different stages. A more useful framework would distinguish between expected contribution, observed performance and longer-term impact. These are related perspectives, not necessarily three amounts that should always be added together.
+A trainer agrees to prepare a handbook, delivers it on time and learns two years later that other teams use it. Each event supplies different information. What did the service agree to pay for?
 
 ## Estimated value
 
@@ -48,7 +48,7 @@ Suppose a worker receives a performance bonus for improving an internal system. 
 * A separate impact valuation.
 * A further risk-adjusted claim.
 
-A record of compensation against each type of reward should be documented for clarity and justifying any compensation outcomes.
+Suppose £800 covers preparing the handbook and £200 is due if two teams complete a course using it. Both teams qualify. Paying the £200 twice because an impact review later confirms their attendance would count the same outcome twice. A third team using a translation two years later is new evidence. Ask who adapted the material, whether the original agreement covers that use and whether a [later award](reviewing-historical-contributions.md) would recognise a distinct contribution.
 
 ## A practical review cycle
 
@@ -63,7 +63,7 @@ Not every contribution requires every stage. A small organisation may use a simp
 
 ## Evidence and uncertainty
 
-Reviews should identify the evidence used. Possible evidence includes completed work, quality measures, customer feedback, peer observations, financial outcomes, process changes ad documented decisions.
+Reviews should identify the evidence used. Possible evidence includes completed work, quality measures, customer feedback, peer observations, financial outcomes, process changes and documented decisions.
 
 Where attribution is uncertain, the organisation should state that uncertainty. A range, category or shared team allocation may be more honest than an apparently precise individual figure.
 

@@ -51,14 +51,16 @@ A retrospective award should not silently rewrite every other contributor's exis
 
 ## Expired rights
 
-A difficult question arises when a contribution's importance becomes more clear after their rights have expired. Possible responses include:
+What if another team starts using a handbook only after the original trainer's share has ended? The agreement could allow several responses.
 
 * No additional financial entitlement, under a clearly disclosed fixed-term arrangement.
 * A discretionary exceptional award.
 * A predefined late-impact review process.
 * Recognition without additional compensation.
 
-The organisation should decide in advance whether any such process exists. Routine extensions granted to influential historical contributors could undermine the purpose of expiry.
+Suppose the trainer earns 10% of handbook receipts through 31 December. In February a reviewer finds a missing £2,000 receipt. If the service received it in December, pay the £200 earned then. If the purchaser first paid in January for a new order, the stated term gives no additional payment. If a manager asked the purchaser to wait so the team could avoid sharing, investigate the delay under the [agreed safeguards](../governance-and-accountability/contributor-protections-and-dispute-resolution.md).
+
+An exceptional award for the January order needs its own budget. Identify what would be given up, invite comparable claims from less prominent leavers and keep later contributors' protected awards intact. If the same exception arises every year, change the terms for new work.
 
 ## Review independence
 

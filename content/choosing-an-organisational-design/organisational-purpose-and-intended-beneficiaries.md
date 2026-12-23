@@ -35,12 +35,12 @@ A contributor-benefit organisation primarily exists to benefit people or organis
 * Sole traders.
 * Partnerships.
 * Worker cooperatives.
-* Employee owned businesses.
+* Employee-owned businesses.
 * Family-owned and operated businesses.
 * Private and shareholder-owned companies.
 * Jointly owned business collectives.
 
-The distinguishing feature is the basis of the beneficiary relationship: priority arises from supplying labour or capital.
+Here priority arises from supplying labour or capital.
 
 These organisations can still provide substantial benefits to consumers and communities. The classification identifies the primary intended beneficiary relationship, not every effect of their activities.
 
@@ -86,7 +86,7 @@ A recipient-benefit organisation primarily serves people, communities or causes 
 * Community development and housing organisations
 * Environmental, animal welfare and heritage organisations
 
-Workers and donors help sustain the organisation, but they are not necessarily its primary intended beneficiaries. This creates an important governance question: how are the interests of recipients represented when recipients cannot easily participate or provide financial resources?
+Workers and donors help sustain the organisation, but they are not necessarily its primary intended beneficiaries. Who represents recipients who cannot easily participate or provide financial resources?
 
 ## Using the classification
 
@@ -102,4 +102,4 @@ The purpose of the exercise is to identify potential conflicts before selecting 
 * Recipients may need less visible long-term support.
 * Public authorities may require universal access.
 
-A suitable organisational design should make these interests visible rather than assume that one contributing group automatically represents everyone.
+Suppose a course has three places left. A training business may sell them, a club may reserve them for its members and a service funded to widen access may offer them to unpaid carers. Ask who could contest the allocation and who could change next year's rule. These decisions reveal whose interests actually take priority.

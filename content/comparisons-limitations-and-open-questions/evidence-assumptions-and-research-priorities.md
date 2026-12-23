@@ -6,7 +6,7 @@ description: >-
 
 # Evidence, assumptions and research priorities
 
-Contributionism includes ethical commitments, theoretical arguments and empirical predictions. These should be distinguished so that readers understand what is being proposed, what follows from a model and what has been demonstrated.
+A [longer period for sharing gains](../worked-examples-and-evaluation/sensitivity-to-different-parameters.md) increases Alice's receipts in the studio example. Would clients still commission the same work? Would Bob join on those terms? Calculating the split and predicting how people would respond require different evidence.
 
 ## Ethical commitments
 
@@ -67,23 +67,29 @@ The distinction should remain explicit.
 
 ## Evidence from related models
 
-Existing research on cooperatives, employee ownership, profit-sharing, participation and organisational governance can inform the proposal. However, findings should not be transferred uncritically.
+**Who gains from a profit share?**
 
-For example, evidence about employee ownership does not automatically establish the effect of expiring financial rights. Evidence about profit-sharing does not necessarily establish the value of contribution-weighted voting. The mechanism being tested must match the claim being made.
+In France a 1990 reform lowered the threshold for compulsory sharing of excess profits from 100 to 50 employees. [Nimier-David, Sraer and Thesmar](https://www.davidsraer.com/files/profit_sharing_QJE_2026.pdf#page=4) compared changes at firms with 55 to 85 employees before the reform against changes at larger and smaller firms. The comparison relies on the groups having followed similar trends without the reform. Their earlier trends support that assumption.
+
+Among firms with positive excess profits, the estimated share of value added going to workers rose by 1.8 percentage points. Owners bore about 77% of the cost. Lower corporation tax receipts accounted for the rest. The [worker comparison in Table IX](https://www.davidsraer.com/files/profit_sharing_QJE_2026.pdf#page=55) groups people by occupation. Clerks and manual workers gained. For managers, engineers and executives, the authors found that lower base pay offset the profit share. Check total pay by role. A dividend alone can give a misleading picture.
+
+For one measure of productivity, [Table V, panel C, column 1](https://www.davidsraer.com/files/profit_sharing_QJE_2026.pdf#page=40) gives an estimate of −0.0049 with a standard error of 0.0042. Taking the estimate plus or minus 1.96 standard errors gives an approximate 95% interval from a 1.3% fall to a 0.33% rise. That leaves room for some loss while ruling out a large gain on this measure.
+
+Firms that voluntarily share profits might also change management practices or start with more cooperative teams. A gain in such firms need not follow from a compulsory formula. Here there is a case for redistributing gains without relying on higher output to pay for it.
+
+**Would a vote do the same job?**
+
+[Jäger, Schoefer and Heining](https://doi.org/10.1093/qje/qjaa038) compared German stock companies formed either side of a change to the requirement for workers to hold a third of board seats. They found no clear increase in wages or labour's share and no evidence that lower investment had offset a wage gain. A minority of board seats can give workers information or influence without delivering a financial share. The two studies used different institutions and populations. They cannot rank pay and representation for the same firm.
+
+**Where does risk go?**
+
+[Pencavel, Pistaferri and Schivardi](https://docs.iza.org/dp2188.pdf#page=3) compared workers and employers in Italy. They found more variable wages and less variable employment in worker cooperatives. Differences between firms and the people joining them limit what can be attributed to ownership. A household might reasonably prefer a secure job at variable pay or prefer stable pay when rent falls due. Record both outcomes.
+
+None of these studies tests all the commitments together, individual contribution scores or the choice of three years for a claim.
 
 ## Priority 1: Define the minimum model
 
-Research should first clarify what counts as a Contributionist arrangement. This includes:
-
-* Required rights.
-* Permitted financial limits.
-* Governance protections.
-* Treatment of fully compensated contributions.
-* Renewal.
-* Residual assets.
-* Existing obligations.
-
-A model cannot be evaluated consistently if its defining features change between examples.
+Use the [same commitments](../the-contributionist-framework/core-commitments-and-optional-choices.md) throughout. Record which rights people can enforce, their limits and who benefits from any assets left over. Keep partial changes separate so an effect of a bonus alone cannot be attributed to a change in control.
 
 ## Priority 2: Compare practical alternatives
 
@@ -148,7 +154,7 @@ Research should report outcomes for different groups rather than only organisati
 * Visible and less visible roles.
 * Contributors who leave.
 
-A favourable average can conceal systematic disadvantage.
+Suppose 80 of 100 leavers received the correct amount on time under the old arrangement. Under the new one, 72 of the 80 leavers traced received it on time. That is 90% of those traced. If 20 more left, the figure for all leavers lies between 72% and 92%. At least nine of the missing 20 must have received the right payment on time to beat the previous result. Match the departure list to payment records before treating this as an improvement.
 
 ## Standards for evidence reporting
 
@@ -163,4 +169,6 @@ Reports should disclose:
 * Negative findings.
 * Alternative explanations.
 
-The objective is not to validate the model at any cost. It is to identify which mechanisms are useful, under which conditions, and with which limitations.
+Keep a simpler agreement if it offers the same protection through the first expiry and sale at lower cost. Revisit the whole arrangement if those who set the rules can systematically escape them.
+
+Compare [reward agreements](../superintelligence-and-organisations/comparing-contributions.md) over the same workload and review period. Include people who turned down a role, hours spent disputing records and mistakes found after a supplier changed. Lower scoring costs alone do little to establish fairness.

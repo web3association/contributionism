@@ -6,11 +6,11 @@ description: >-
 
 # How conventional share ownership works
 
-Conventional share ownership provides an established way to finance organisations, distribute financial interests and allocate control. Understanding its useful functions is necessary before evaluating alternatives.
+Suppose a founder puts £20,000 into a company in exchange for its first 100 shares. Years later the founder sells all 100 to someone else for £80,000. The buyer pays the founder. The company gets no new money from that sale. What has the buyer acquired?
 
 ## Shares and limited liability
 
-A company limited by shares is a company whose shareholders generally risk the amount they have invested or agreed to pay for their shares, rather than becoming personally responsible for every company debt. Exceptions and specific obligations depend on the jurisdiction and circumstances.
+In a [UK company limited by shares](https://www.gov.uk/limited-company-formation/limited-company-types), shareholders generally risk losing what they invested and remain liable for [any amount unpaid on their shares](https://www.legislation.gov.uk/ukpga/2006/46/section/3). Exceptions and specific obligations depend on the jurisdiction and circumstances.
 
 The company ordinarily owns its own assets and enters its own contracts. Shareholders own shares in the company. Limited liability is not the same as perpetual ownership. It is possible to consider changes to financial or governance rights without rejecting limited liability.
 
@@ -26,15 +26,15 @@ These benefits are uncertain. A company may never distribute dividends. Its shar
 
 ## Governance rights
 
-Some shares give holders voting rights over matters such as appointing or removing directors, changes to governing documents or certain major transactions. Share classes can have different rights. Some carry no ordinary voting rights, while others provide enhanced influence. Shareholders generally do not vote directly on every operational decision. Boards, executives and managers perform different roles within a wider system of legal duties and delegated authority.
+Some [shares give holders](https://www.gov.uk/limited-company-formation/shareholders) voting rights over matters such as appointing or removing directors, changes to governing documents or certain major transactions. Share classes can have different rights. Some carry no ordinary voting rights, while others provide enhanced influence. Shareholders generally do not vote directly on every operational decision. Boards, executives and managers perform different roles within a wider system of legal duties and delegated authority.
 
 ## Why shares often have no expiry date
 
-Ordinary shares commonly have no predetermined expiry date. They can remain outstanding until they are transferred, redeemed, cancelled or affected by restructuring or dissolution.
+Ordinary shares commonly have no predetermined expiry date. A transfer normally changes the holder while the share remains outstanding. Under [section 544 of the UK Companies Act 2006](https://www.legislation.gov.uk/ukpga/2006/46/section/544), transfers follow the company's articles. Redemption, cancellation, restructuring or dissolution may bring the rights to an end.
 
 This continuity allows a company to obtain capital without promising repayment on a fixed schedule. It also lets shareholders participate in highly uncertain future outcomes. Not every share arrangement is perpetual in this sense. Redeemable instruments, capped returns and other restrictions already exist.
 
-The focus of the critique is therefore not about every possible company limited by shares. It is the use of enduring financial and governance claims that remain weakly connected to later contribution.
+The question is when enduring claims can deny others a reasonable share of gains or control over decisions that affect them.
 
 ## Labour within conventional companies
 

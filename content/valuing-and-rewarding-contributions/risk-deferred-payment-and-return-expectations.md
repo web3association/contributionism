@@ -47,7 +47,9 @@ Ignoring time, costs and recovery on failure, a payout of approximately £77,778
 
 > 0.9 × £77,778 ≈ £70,000
 
-This is a simplified expected-value calculation, not a complete recommendation for fair compensation. It differs from simply adding 10% to the amount at risk.
+Adding 10% instead gives £77,000 on success and expected proceeds of only £69,300. If failure still returns £7,000, that smaller offer breaks even because 0.1 × £7,000 adds the missing £700.
+
+Now suppose payment comes after one year and the contributor wants £73,500 in expectation, 5% above £70,000. With £7,000 recoverable, the payment on success must be (£73,500 − £700) ÷ 0.9, about £80,889. The 5% is an assumption. Someone risking their job and savings together may reasonably refuse even this offer.
 
 ## Why simple multipliers are limited
 
@@ -95,6 +97,6 @@ Later adjustments may be appropriate when genuinely new information emerges, but
 
 Deferred wages and similar arrangements are subject to employment and other legal requirements.
 
-Workers should not be pressured to finance an organisation through unlawful non-payment.
+For example, [UK minimum wage rules](https://www.gov.uk/national-minimum-wage/who-gets-the-minimum-wage) protect eligible workers even if they agree to less. Offer reliable pay first. Where extra participation is lawful, show the offer with and without it and record who declines.
 
-They should also receive clear information about the possibility of loss and the concentration of their livelihood and savings in the same organisation.
+Workers should also receive clear information about the possibility of loss and the concentration of their livelihood and savings in the same organisation.

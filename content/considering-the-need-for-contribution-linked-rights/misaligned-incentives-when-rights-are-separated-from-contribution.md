@@ -61,7 +61,9 @@ Workers may resist an innovation if its main consequences are job loss or increa
 * Transition support.
 * Transparent decisions about reinvestment and distributions.
 
-However, contributor ownership does not automatically remove resistance to change. Current members can also prioritise their own positions over future organisational needs.
+Consider four members sharing £20,000 equally after pay. A new worker could increase that figure to £24,000 after their own pay. Equal sharing now gives each £4,800. The existing members lose £200 each even though the team has £4,000 more to share. They need £25,000 in total to break even.
+
+The four could recruit the worker while refusing them membership. They would then take £6,000 each. Apply published [admission rules](../the-contributionist-framework/equal-treatment-transparent-priorities-and-accountable-leadership.md) and let an independent reviewer hear refusals. That deals with selective exclusion. If existing members simply stop hiring, compare service delays, lost orders and workload before concluding that the rule works.
 
 ## Better rights can improve incentives, but they require safeguards
 
@@ -73,4 +75,4 @@ Giving contributors a stake in outcomes can support better alignment. It can als
 * Exclude new participants.
 * Prioritise payments before rights expire.
 
-Contributionism therefore needs both rights and accountability. The intended improvement is not that contributors become free of self-interest. It is that organisational rules make interests more visible, distribute benefits more consistently and provide mechanisms for handling conflict.
+The reverse problem arises when automation removes work. A team can keep all the benefits and still [displace workers at a rival](../future-implications-and-broader-interpretations/ai-automation-and-declining-demand-for-labour.md). Follow who loses the work as well as who votes on the change.

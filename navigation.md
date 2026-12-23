@@ -75,6 +75,15 @@
 * [Restructuring, sale and dissolution](content/implementation-and-organisational-lifecycle/restructuring-sale-and-dissolution.md)
 * [Tools, templates and operating processes](content/implementation-and-organisational-lifecycle/tools-templates-and-operating-processes.md)
 
+## Superintelligence
+
+* [When an organisation needs few people](content/superintelligence-and-organisations/organisations-with-fewer-workers.md)
+* [Cooperation when earning a living matters less](content/superintelligence-and-organisations/cooperation-and-secure-income.md)
+* [How much detail should members record?](content/superintelligence-and-organisations/comparing-contributions.md)
+* [Who contributed to an automated result?](content/superintelligence-and-organisations/claims-on-automated-production.md)
+* [If P = NP, who keeps the gains from automation?](content/superintelligence-and-organisations/if-p-equals-np-who-keeps-the-gains-from-automation.md)
+* [Who governs after the last worker leaves?](content/superintelligence-and-organisations/governance-after-the-last-worker.md)
+
 ## Worked examples and evaluation
 
 * [A minimal end-to-end example](content/worked-examples-and-evaluation/a-minimal-end-to-end-example.md)

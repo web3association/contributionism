@@ -6,49 +6,28 @@ description: >-
 
 # The argument in brief
 
-Contributionism is a proposed economic model for organisations. It concerns how organisations are owned and governed and how the people who contribute to them are rewarded.
-
-Its central aim is to maintain a meaningful connection between contribution, compensation and decision-making authority as an organisation develops.
+A trainer writes a handbook for a care service and leaves. The service sells courses based on it for years. A new team keeps it useful and a carer translates it in their spare time. Start with what each person agreed to do.
 
 ## The argument in seven steps
 
-1. An organisation may operate for decades or centuries. During that time its contributors, activities and sources of value can change substantially.
-2. Many companies issue shares that have no predetermined expiry date. These arrangements can be useful: they let investors and founders accept uncertainty in exchange for participation in future success, and they can reward work that cannot be fully compensated when it is performed.
-3. Enduring shares can also separate the people currently contributing to an organisation from the people who receive its financial returns and control its direction. An early contributor may keep benefiting long after their involvement has ended, and shares can be sold or inherited by people who did not make the original contribution.
-4. Later contributors, meanwhile, may receive wages or other fixed payments without a corresponding right to participate in the organisation's future success or governance.
-5. This separation is a problem of organisational design, and [limiting historical rights is not enough](../considering-the-need-for-contribution-linked-rights/why-limiting-historical-rights-is-not-enough.md) to solve it. New contributions also need a consistent route to rights.
-6. A right to receive payment is not the same as a right to make decisions. A contributor may need protection for an unpaid financial claim without needing authority over daily operations, while a current worker may reasonably participate in workplace governance even after being paid in full. The two need separate rules, even when an organisation combines them in one instrument.
-7. When rights arise from contributions under clear rules and end within agreed limits, an organisation can stay responsive to the people still contributing to it. Limiting future participation does not cancel a payment that is already legally owed.
+1. **Work can pay off late.** The fee may settle the trainer's whole claim. If the trainer accepted less in exchange for later income, ending payment on departure could defeat the bargain just as the courses start selling.
+2. **Ownership can protect that bargain.** [Ordinary shares](../reconsidering-perpetual-ownership/how-conventional-share-ownership-works.md) let people share in uncertain gains and losses without requiring regular repayments. But they can also give their holders income from unrelated future courses and power over the next team.
+3. **A narrower promise can work.** A share of handbook receipts can reward the trainer after departure. Set a deadline or independently verifiable end to participation even if the amount is capped. Protect access to sales records and give someone independent power to [correct an underpayment](../valuing-and-rewarding-contributions/reviewing-historical-contributions.md). If that settles the problem, stop there.
+4. **The next team also needs a route in.** Expiry alone lets those in charge award the next share to themselves. Agree [who can qualify](../the-contributionist-framework/equal-treatment-transparent-priorities-and-accountable-leadership.md), including the people who maintain, teach and adapt the material. Where many courses depend on joint work, a share of the team's surplus may fit better.
+5. **People have different reasons to take part.** The trainer needs to protect payment. The current team needs a say over staffing. Recipients need to challenge a decision to withdraw care even if they have never contributed to the service.
+6. **Test whether the agreement can survive a change of control.** If the owner can sell the handbook cheaply to a relative, a share of receipts may be worthless. Require independent approval. If similar conflicts keep recurring, consider giving those affected the power to [choose and replace leaders](../choosing-an-organisational-design/mixed-ownership-and-shared-governance.md).
+7. **Decide what survives each departure.** Check the original terms for the carer's translation, pay for any further work commissioned and decide who maintains shared materials. If software eventually runs the course, [who answers for mistakes](../superintelligence-and-organisations/governance-after-the-last-worker.md) and who benefits after final payment?
 
 ## What each organisation decides
 
-Contributionism does not prescribe one voting system, compensation formula or working environment. An organisation might choose:
-
-* Equal voting rights for eligible workers.
-* Voting power partly related to contribution value.
-* Elected leadership with defined responsibilities.
-* Relatively equal compensation and extensive shared benefits.
-* More differentiated compensation based on performance and impact.
-* Worker, consumer, donor or other appropriate governance arrangements.
-
-Each organisation makes these choices itself and makes them transparent and consistent.
+The [six commitments](../the-contributionist-framework/core-commitments-and-optional-choices.md) leave choices about ownership, voting and rewards. Members can elect representatives, share benefits equally or pay extra for scarce skills. A professional team can agree on secure salaries and reinvestment. A public service can give staff authority over delivery while keeping assets for the public.
 
 ## Where the model applies
 
-Contributionism primarily concerns the internal structure of organisations, from a small professional partnership to a large manufacturing business. Not every mechanism will be appropriate for every organisation.
+Use full adoption where earlier financial claims and continuing control repeatedly exclude new contributors, narrower protections cannot hold and the service can afford the change. Compare the cost of [buying existing interests](../implementation-and-organisational-lifecycle/converting-an-existing-organisation.md) with what remains for the new team in weak years. Where a permanent private investment is essential, keep the protections that can be agreed and describe their limits.
 
-Organisations exist for different reasons. Some primarily benefit the people who contribute labour or capital; others serve members, external recipients or the public. The model does not require every organisation to maximise profit or distribute financial surpluses to its workers, and it must be applied in a way that respects an organisation's purpose and legal obligations. Worker participation in a public hospital does not mean that the workers personally own the hospital's public assets, and donor involvement in a charity does not automatically create transferable ownership interests.
-
-Many of the examples in this documentation assume a market economy in which contributors are compensated using money. Some principles could also apply where organisations distribute benefits through shared facilities, housing, membership services, collective provision or non-monetary recognition. A monetary valuation of contributions is one approach among many, not a universal requirement. See [organisational purpose and intended beneficiaries](../choosing-an-organisational-design/organisational-purpose-and-intended-beneficiaries.md) and [Contributionism beyond organisations](../future-implications-and-broader-interpretations/contributionism-beyond-organisations.md).
+An organisation can use existing contracts, payroll and ordinary records where its terms are enforceable. Access to [care and essentials](../future-implications-and-broader-interpretations/contributionism-beyond-organisations.md) needs a basis that survives a year without paid work or profits.
 
 ## What Contributionism does not guarantee
 
-Temporary rights do not automatically produce fair valuations, competent leadership or a successful organisation. Contributionism still requires practical answers to questions such as:
-
-* Who evaluates contributions?
-* How are disagreements resolved?
-* How are investors and workers protected?
-* What happens when the organisation cannot afford the expected rewards?
-* How are current contributors prevented from unfairly changing historical commitments?
-
-The framework should therefore be understood as a proposal for organising rights and responsibilities, not as a guarantee that conflicts or economic uncertainty disappear.
+A financial share can increase pay without improving productivity. Giving people seats on a board need not change their wages. [Studies in France and Germany](../comparisons-limitations-and-open-questions/evidence-assumptions-and-research-priorities.md#evidence-from-related-models) illustrate those limits. Whether the combined arrangement improves recruitment, access to finance or accountability through several changes of membership remains open. The [studio example](a-simple-worked-example.md) shows what follows from a particular agreement.

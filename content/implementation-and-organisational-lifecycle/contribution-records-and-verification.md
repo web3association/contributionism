@@ -47,15 +47,15 @@ Records can help contributors demonstrate completed projects, improvements, disc
 
 **Skills and reputation**
 
-A reliable contribution history can help someone demonstrate their experience when applying for a new role, seeking collaborators or offering professional services. It may reduce dependence on job titles, personal connections or an organisation's willingness to provide a reference. However, a contribution history is evidence of particular experience, not a complete or permanent judgment of a person's ability.
+A reliable contribution history can help someone demonstrate their experience when applying for a new role, seeking collaborators or offering professional services. It may reduce dependence on job titles, personal connections or an organisation's willingness to provide a reference. However, a contribution history is evidence of particular experience, not a complete or permanent judgement of a person's ability.
 
 **Interests and values**
 
-Contributions can provide some evidence of the activities and causes a person has chosen to support. This may help people find organisations and collaborators with similar interests. These inferences should be made carefully. A person's work history also reflects available opportunities and practical constraints; it does not reveal everything about their values.
+Contributions can provide some evidence of the activities and causes a person has chosen to support. This may help people find organisations and collaborators with similar interests. These inferences should be made carefully. A person's work history also reflects available opportunities and practical constraints. It does not reveal everything about their values.
 
 **Historical reflection**
 
-Organisations can use records to understand which contributions helped produce later outcomes. This can support a review of any delayed impact, recognition of overlooked work, improvements to future valuation methods, learnings from successful and unsuccessful projects and for understanding how organisational capabilities developed. Historical review should consider subsequent contributions rather than attributing all later success to the earliest recorded activity.
+Organisations can use records to understand which contributions helped produce later outcomes. Compare successful and unsuccessful projects to find overlooked work and improve estimates for future projects. Historical review should consider subsequent contributions rather than attributing all later success to the earliest recorded activity.
 
 **Informed decisions by prospective contributors**
 
@@ -111,7 +111,7 @@ An organisation may be able to verify that someone created a software library wi
 * Managerial approval.
 * Independent review.
 
-The record should indicate what has actually been verified. A payment receipt proves that a transaction occurred; it does not necessarily prove that the associated work was valuable or completed to the required standard.
+The record should indicate what has actually been verified. A reliable receipt can support a claim that someone paid. Whether the work met the agreed standard needs separate evidence.
 
 ## Contributor access and portability
 
@@ -151,6 +151,8 @@ Contribution records do not need to be public to be useful. Different informatio
 
 Access should be proportionate to the purpose. Sensitive information may include personal circumstances, compensation, customer data, confidential designs and commercial negotiations. Where possible, contributors should be able to share a verified summary without exposing unnecessary underlying information.
 
+For a care worker, confirm their role, dates and training without naming the people they visited. If a disputed shift needs checking, let an authorised reviewer inspect the rota privately. Issue a corrected summary and check other awards affected by the same error. Keep separate deadlines for removing sensitive evidence and keeping the payment record. The [UK Information Commissioner's guidance on storage limitation](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/storage-limitation/) explains why retention needs a continuing purpose.
+
 ## Technology and long-term preservation
 
 Spreadsheets, databases and existing organisational systems may be sufficient. Whatever technology is used, the organisation should consider:
@@ -165,6 +167,16 @@ Spreadsheets, databases and existing organisational systems may be sufficient. W
 
 Blockchain or similar systems may help establish that a record existed at a particular time or has not been altered. They do not automatically establish that the original information was accurate or that the contribution was fairly assessed. Public, immutable storage can also create privacy and correction difficulties. Technology should support reliable evidence and contributor protection rather than make records unnecessarily public or inflexible.
 
+## Can a former contributor still make a claim?
+
+A designer leaves a studio in June. Suppose the agreement grants her 2% of receipts from one design for the rest of the year. Her vote ended when she left. In September the studio receives £20,000 for the design, but the service that recorded its agreements can no longer confirm which version was accepted.
+
+The customer can confirm whose design it bought. A colleague can describe the work. Neither fact establishes the agreed share. Check the designer's copy against independently kept minutes and earlier statements. If the agreement is confirmed and the whole £20,000 qualifies, the studio owes £400. Restoring the payment record gives her no September vote. Losing access to the studio account should cost her no earned pay.
+
+Pay undisputed amounts on time and set aside the disputed sum where feasible. In a shared pool, [one disputed entry can change every member's share](../superintelligence-and-organisations/governance-after-the-last-worker.md#can-a-dispute-over-one-entry-stop-every-payment). Let an independent reviewer hear the leaver without a staff login. If an administrator temporarily restores records, prevent that person from deciding their own entitlement or extending their appointment. Check whether a [challenge](../governance-and-accountability/contributor-protections-and-dispute-resolution.md) can still succeed after a change of provider or management.
+
 ## The intended outcome
 
 Contribution records should serve both the organisation and the contributor. They should help the organisation make informed decisions while giving individuals reliable evidence that does not disappear when their role, leadership or workplace changes. The central distinction is that rights can be temporary while evidence of contribution remains lasting, verifiable and useful.
+
+Give the person concerned access to any inferred contribution before it affects pay or a vote. They can supply missing context, challenge the inference and obtain an independent decision before the record is finalised.

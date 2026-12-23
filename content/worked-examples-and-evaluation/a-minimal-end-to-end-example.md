@@ -6,7 +6,7 @@ description: >-
 
 # A minimal end-to-end example
 
-This example follows a small organisation through four years. It illustrates how short term payment and temporary compensation and governance rights can be kept separate. The figures are hypothetical. They are not pilot results, a recommended compensation level or a complete accounting model.
+This example follows a small organisation through four years. It illustrates how current pay and temporary compensation and governance rights can be kept separate. The figures are hypothetical. They are not pilot results, a recommended compensation level or a complete accounting model.
 
 ## The arrangement
 
@@ -88,9 +88,7 @@ Distributions occur immediately before the relevant year-end units expire.
 
 Alice's year-one units expire after the year-three distribution.
 
-Her year-two units expire after the year-four distribution.
-
-Bob continues receiving new units for his work.
+After the year-four distribution, Alice and Bob each lose 100 year-two units. Alice now has none. Bob carries 200 into year five from years three and four. If he completes another year he will have 300 at the next distribution.
 
 ## Distribution payments
 
@@ -100,7 +98,7 @@ Bob continues receiving new units for his work.
 | Bob             | £0         | £2,333.33  | £4,000     | £9,000      | £15,333.33  |
 | **Total**       | **£0**     | **£7,000** | **£8,000** | **£12,000** | **£27,000** |
 
-Rounding is applied consistently. The figures show that Alice can receive recognition for historical work after leaving, while Bob's participation increases through continuing work and the expiry of older claims.
+In year two, £7,000 × 200 ÷ 300 gives Alice £4,666.67 to the nearest penny. Bob receives the balance. Add the four years of current pay and distributions together. Alice receives £35,666.67 and Bob £51,333.33. Of their combined £87,000, £60,000 went through ordinary cash costs and £27,000 through distributions. Counting the salaries again would overstate the cost.
 
 ## Governance
 
@@ -118,6 +116,8 @@ The constitution and agreements should also prevent avoidance through excessive 
 
 At the end of year four, the organisation retains £37,000. That money belongs to the organisation. It is not automatically Bob's personal property merely because he is the remaining active worker. The governing documents must specify how retained assets are treated on future distributions, sale or dissolution.
 
+Across four years, opening cash of £8,000 plus operating cash of £80,000 less finance of £24,000 and distributions of £27,000 leaves £37,000. A buyer may also pay for equipment or designs. [Selling just before expiry](failure-delayed-returns-and-other-stress-tests.md) can change who receives that value even when the operating figures stay identical.
+
 ## What the example establishes
 
 The example demonstrates an internally reconcilable arrangement. It does not establish that:
@@ -128,4 +128,8 @@ The example demonstrates an internally reconcilable arrangement. It does not est
 * The retention policy is optimal.
 * The outcome is fairer than every alternative.
 
-Those questions require comparison and testing.
+For equal years of service, counting eligible years directly would give [identical results](sensitivity-to-different-parameters.md). A unit register earns its keep where people also need to distinguish different terms, amounts or expiry dates.
+
+## If Bob leaves sooner
+
+Keep the year-three distribution fixed first. [Recalculate the shares](../superintelligence-and-organisations/governance-after-the-last-worker.md) with 200 active units for Alice and 100 for Bob, then change service costs. The person entitled to approve payment depends on the succession agreement.

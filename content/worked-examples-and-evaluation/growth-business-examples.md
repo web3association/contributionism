@@ -31,7 +31,9 @@ Each founder holds 300 units, so together they hold 600 units, or 20% of the act
 
 ## What this reveals
 
-Even without expiry having materially reduced the founders' accumulated participation, rapid hiring can reduce their relative share.
+Suppose all 20 continue in year four. Retire 200 year-one units and issue 2,000 new ones. There are now 4,800 units. The two founders lose 200 and gain 200, leaving 600 between them. Their combined share falls from 20% to 12.5%. Their units are intact in number. Their percentage has changed.
+
+If £30,000 was shared in year three, the pair received £6,000. They receive the same amount in year four if the pool grows to £48,000 (£6,000 ÷ 0.125). Above that level they gain despite their smaller share. With 20 equally voting workers, they have two of the 20 votes in either year.
 
 That may be appropriate if later work creates much of the organisation's value.
 
@@ -42,7 +44,7 @@ Possible responses include:
 * Separate repayment of lawful deferred compensation.
 * A defined founding contribution allocation.
 * Longer durations for compensation rights for particular contributions.
-* A capped founding return.
+* A capped founding return with a final date for earning it.
 * A different valuation method.
 
 The organisation should avoid responding by creating unexplained permanent founder control.
@@ -67,7 +69,7 @@ This is not necessarily an administrative error. It may reveal that the chosen r
 
 The organisation should consider:
 
-* Longer duration periods for compensation and governance rights.
+* A longer financial term with a separate decision about who governs.
 * Milestone-linked periods.
 * Contingent claims beginning at commercial launch.
 * Defined payout claims.
@@ -76,7 +78,7 @@ The organisation should consider:
 
 Each approach allocates risk differently.
 
-A right beginning only at commercial launch can remain dormant for a long time. It therefore needs rules for abandonment, restructuring and cancellation.
+Suppose a designer can take an extra £2,000 now or 1% of the first year's product sales if launched by year seven. On £200,000 of sales the amounts tie before allowing for delay. If the product fails, the designer gives up £2,000. If the team can avoid paying by renaming the design and launching it in year eight, define what counts as the same product, an agreed extension or genuine abandonment and who can check the decision.
 
 ## Example C: Moderate growth with extended underpayment
 

@@ -1,79 +1,74 @@
 ---
 description: >-
-  Example startup and operating parameters a Contributionist organisation could
-  use.
+  How early rewards change when a team varies the weights for risk, time and delayed pay.
 ---
 
 # Organisation parameter examples
 
-The following is a list of some example parameters that could be used within a contributionist organisation.
-
-These operating and startup parameters could be useful for setting up an organisation that takes into account factors such as risk and complexity when determining how to reward earlier contributions over the long term. Most of these parameters are used in the data modelling examples to demonstrate how these parameters could influence financial outcomes for different types of organisations.
+Suppose a trainer agrees to wait for part of a reward while a colleague takes the full fee. What should the trainer receive if the course succeeds? The [original business examples](data-modelling-examples.md) explore the settings below. The calculations here test how particular choices work. The numbers are illustrative.
 
 ## Startup parameters
 
 **Risk**
 
-_Suggestion_: Scored out of 10
-
-A risk score looks to quantify how risky it is to start an organisation and what probability it has to fail. A number of questions could help with justifying a risk score. Has this organisation been tried before? If so, how often have those organisations been successful? How many organisations still exist that are doing what this new organisation is intending to do? What are the costs involved in setting up and operating the organisation? Does the organisation have high capital requirements? How long could the organisation survive without having any consumer purchases or donations? Is the business model already well regulated or are their regulatory risks and concerns? Is the work that people perform safe? Does the product or service already have proven demand in the market? Does the organisation already have the talent required to execute the product or service as intended? What external factors could make the organisation less viable?
+The examples score risk out of ten. Consider demand, similar ventures that failed as well as those that survived, cash available before the first sale, capital needs, regulation, safety, staffing and exposure to outside shocks. A score of six cannot tell us that six in ten ventures fail. Also ask which person actually loses money on failure.
 
 **Complexity**
 
-_Suggestion:_ Scored out of 10
-
-A complexity score looks to quantify how difficult it would be to start and operate an organisation. A number of questions could help with justifying a complexity score. What skills and expertise are required to start this organisation? How many people realistically have these skills and expertise? How hard is it for people to attain the skills and expertise required to operate this organisation? How many people will need to have these skills and expertise for the organisation to function effectively? How complex is the product or service that is going to be provided? Will this complexity likely decrease or increase over time? What other external complexities will the organisation need to handle such as regulation, supply chains or any reliances on third party providers? Is the product or service being offered novel or not well understood? Does the organisation require a large number of people for it to be operated effectively over the long term?
+Score complexity separately out of ten. Consider specialist skills and training time, the number of people who must coordinate, novelty, regulation and dependence on suppliers or unfamiliar technology. An established training service may have complex work but secure orders. A simple one may depend on a single customer. Avoid counting scarce skills again if they already attract higher pay.
 
 **Minimum reward multiplier duration**
 
-_Suggestion_: 3 years
-
-The purpose of having a minimum reward multiplier duration is so that there is always a reward given to people who start a new organisation regardless of when it becomes break-even.
+The original example allows extra weight for work in at least the first three years. This defines when people can earn a premium. A separate rule sets when their awards expire. Neither promises cash.
 
 **Multiplier reward duration**
 
-_Suggestion_: Largest number out of minimum reward multiplier duration
+The [original model](data-modelling-examples.md#saas) takes the longer of three years and the years before pay reaches the market benchmark. For software the team reaches it in year nine, so the paid weight falls from 2.6 to one over eight steps. The unpaid weight starts at 6.5 and falls to a minimum of 1.1.
 
-Sometimes an organisation can take longer to break-even than the minimum reward multiplier duration value. In these events the contributors who join at this stage are taking a risk that the organisation does not break-even and become sustainable in the near future. Due to this it makes sense to reward the contributors who are involved up until the organisation achieves break-even. Either the break-even year or the minimum reward multiplier duration should be used, whichever value is greater. A default suggestion would be that the startup reward multiplier would be reduced proportionally each year that it is applied.
+How can people know the weight for their work today if it depends on when pay reaches that level? One option fixes the first three weights in advance and lets an independent panel invite a new offer for later work. Another sets a final date for a limited extension. Avoid letting founders extend their own premium indefinitely by postponing break-even.
+
+For example, a first-year weight of 2.6 includes a premium of 1.6 over ordinary weight. Reducing that premium by 0.4 a year gives 2.6, 2.2, 1.8 and 1.4 across four years. Work from year five earns the ordinary weight of one. These are terms for new work. Earlier awards keep their agreed weights until expiry.
 
 **Startup paid income reward multiplier**
 
-_Suggestion: Scored out of 4_, calculated by taking the risk + complexity values and multiplying by 0.2.
-
-The startup paid income reward multiplier takes the risk and complexity scores and takes the average of those two scores to generate a final reward multiplier value. This multiplier value will then be used to reward the paid contributions for starting the organisation.
+Multiply the sum of the two scores by 0.2. Scores of six and seven give 0.2 × 13 = 2.6, on a scale up to four. This is a scaled sum. Scores totalling less than five would actually reduce a paid contributor's weight below one. Set a floor of one if the aim is only to award a premium.
 
 **Startup unpaid income reward multiplier**
 
-_Suggestion: Scored out of 10_, calculated by taking the risk + complexity values and multiplying by 0.5.
+Multiply the same sum by 0.5 to take the arithmetic mean. Six and seven give 6.5 out of ten. For any positive sum the unpaid part carries 2.5 times the paid weight. Raising both scores cannot change that ratio. It changes the result when later work has ordinary weight.
 
-The startup unpaid income multiplier is used for the same reasons as the paid income multiplier, however the value is increased to account for the higher risk that contributors take on when they aren't paid by the organisation in the early stages. This is the riskiest time for someone to contribute to an organisation and not be paid as it is more likely at this stage that they never get paid for their contribution.
+Suppose two trainers each do work valued at £1,000. One receives the full fee. The other takes £600 plus a contingent award in place of £400, assuming that bargain is lawful and freely chosen. The first has 1,000 × 2.6 = 2,600 points. The second has 600 × 2.6 + 400 × 6.5 = 4,160 points. With £650 to share by points, they receive £250 and £400, bringing total pay to £1,250 and £1,000. The larger weight recovers only £150 of the £400 given up. If the £400 is owed whatever happens, budget for that payment separately.
 
 ## Organisation parameters
 
 **Break-even year**
 
-The break-even year is the year that the organisation's revenue is equal to or greater than the total expenses and outgoings of the organisation. Break-even will mean that contributors should be receiving their agreed rate on average through a combination of the salaries and bonuses.
+The spreadsheet calls the first year that salaries and bonuses together reach market pay the break-even year. In the software example, sales of $748,000 then fall $152,000 short of the $900,000 wage bill even before other expenses. The company uses earlier savings to make up the difference.
+
+To test whether the business can sustain itself, find the first year in which revenue covers the full cost of that year's work, including agreed pay and equipment used up. Covering cash outgoings by delaying fees can make that date look earlier. Reaching break-even also leaves open how to finance [earlier arrears](../valuing-and-rewarding-contributions/risk-deferred-payment-and-return-expectations.md).
 
 **Contribution dividend to bonus ratio**
 
-_Suggestion_: 2:1
+The model allocates twice the amount by which salaries and bonuses together exceed market pay to the contribution dividend. In year ten the clothing company pays $1,530,000 in salaries and $251,000 in bonuses. The first $100,000 of bonuses brings pay up to the $1,630,000 benchmark. Twice the remaining $151,000 gives $302,000.
 
-The dividend to bonus ratio is used to ensure that historical contribution efforts are rewarded. If an organisation wants to reward contributions in the current year with bonuses it should also need to distribute rewards to historical contributions that helped get the organisation to where it is today. The dividend to bonus ratio should only apply for any amounts that are distributed above the agreed rates.
+A team can instead agree a two-to-one split of what remains after it meets its commitments. Of £900 available for additional rewards, £600 goes to eligible historical work and £300 to current bonuses. Someone can qualify for both. Compare with paying for current work alone where earlier work has little bearing on the new income.
 
 **Unpaid income multiplier**
 
-_Suggestion:_ 1.1
-
-A general unpaid income multiplier can help to ensure that anyone who doesn't receive full compensation for their contributions would be awarded with a larger amount of compensation in the future. The multiplier could be applied once or yearly. The multiplier amount could be determined in a number of ways such as using a simple percentage amount or based on the current market rates for lending and borrowing capital.
+A factor of 1.1 on £400 makes £440 once or £532.40 after three years of annual compounding. Specify whether the figure is a promise, a conditional target or a weight. Check whether the higher starting weight already covers the same risk.
 
 **Non dilutive governance & compensation rights duration**
 
-Suggestion: 3-10 years
-
-Impact that is generated by someone's contributions can take time to be fully understood and realised. It is not enough to just reward someone within the same year they make contributions as at the start of an organisation a lot of the growth and reward from those efforts can come years in the future. Contributions also need to have a finite amount of time that they have governance and compensation rights as if this is infinite you end up with a similar capitalist type of structure where perpetual governance and compensation are based on who owns the most historical contributions. Organisations might use a lower duration for dilution protection if it is not expected that worker contributions will have much impact in the future. A service based business such as a group of electricians could be an example where the impact of their work is realised more immediately. For organisations that take a longer time to realise the full value of the earlier contributions they may decide to use a much longer duration. An electronics product startup that is creating something novel and new that has never been seen before could be an example of a situation where contributions could take a longer time frame to generate the intended impact. Only then could those contributions be rewarded more accurately.
+The examples explore three to ten years. Protecting a number of units allows a person's percentage to fall as others join. Guaranteeing existing holders 100% between them leaves no share for new entrants. [Test the next intake](growth-business-examples.md) and agree which protection is intended. A one-off repair can justify a short term. A product with years of development may need a launch payment. [Set voting eligibility separately](../governance-and-accountability/voting-eligibility-and-voting-power.md).
 
 **Contribution dividend distribution formula**
 
-_Suggestion (formula):_ If the sum of all cumulative income and dividends distributed is less than the cumulative contribution value then divide each person's cumulative unpaid contribution value with the cumulative total unpaid contribution value and proportionally reward those contributors with the dividend. Otherwise divide each person's total contribution value with everyone's cumulative total contribution value and reward each contributor based on their percentage of the contribution.
+After meeting obligations, the original proposal gives priority to contributors below their assessed targets and then shares any balance according to contribution value. Comparing everyone's total payments with everyone's total targets can miss a shortfall. If two people each have a £500 target and have received £700 and £300, the totals match. The second person is still £200 short.
 
-Dividends are used to reward historical contributions. After unpaid income repayments have been made the dividend is then used to reward peoples contribution efforts. The first responsibility of the dividend is to reward any contributors that have not been paid the value of their contributions yet. After everyone has received the value of their contributions the next responsibility is to proportionally distribute the dividend based on the proportional value of each person's contributions. A contribution dividend helps to ensure that historical contributions that helped an organisation achieve its current success are fully rewarded over time.
+For a rule that gives individual shortfalls priority, work through the £600 historical pool above.
+
+1. For each eligible person subtract relevant payments from their conditional target, counting a negative result as zero. In this case only the second person qualifies. Pay them £200. If the pool cannot cover the total shortfall, divide it in proportion to the positive shortfalls.
+2. Share the £400 remaining by eligible contribution value. For weights of three to one in the original order, pay another £300 and £100. Each receives £300 from this pool in total. Going directly to weights would have paid £450 and £150.
+3. Record each payment once. Skip the first step when no shortfall remains. If no active weights remain, apply the [agreed destination for unallocated money](../superintelligence-and-organisations/governance-after-the-last-worker.md#who-receives-the-surplus-when-every-unit-has-expired).
+
+Agree how long conditional targets last. A genuine debt survives expiry. If catching up is the main aim and the organisation can afford a promise, a defined deferred fee gives the contributor more certainty with less calculation.

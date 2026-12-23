@@ -1,109 +1,53 @@
 ---
-description: >-
-  How AI and automation could change contribution, attribution and the ownership
-  of productive systems as demand for labour falls.
+description: "How expansion at an automated workshop affects contributors, customers and people who lose work elsewhere."
 ---
 
 # AI, automation and declining demand for labour
 
-AI, robotics and other forms of automation may change how organisations create value and how people contribute to them. The scale and timing of these changes remain uncertain. Contributionism can be considered against several possible outcomes rather than assume one inevitable future.
+A workshop doubles its sales, keeps all its workers and gives them a share of the saving from a new machine. Across town another workshop closes. How much work has the machine saved, who has gained and whose claim on the gains would a contribution record recognise?
 
 ## Automation can complement or replace work
 
-Technology can:
+Suppose two workshops each fill 100 orders a week. Each order takes two hours. They use 400 hours between them. One workshop installs a machine that cuts the time to an hour, including checks and maintenance. It wins all 200 orders. Its people still have 200 hours of work and its local rival has none. Every worker the machine helped could report being as busy as before.
 
-* Increase worker productivity.
-* Remove particular tasks.
-* Create new tasks.
-* Change the skills required.
-* Reduce demand for some occupations.
-* Expand demand by lowering costs or enabling new services.
+Now give both workshops access to the machine on the same terms. Each can supply its old customers in 100 hours. With the same total orders, the time saved is exactly the same as before. Each team has more scope to agree shorter hours and decide how to share the saving. If lower prices bring another 200 orders a week across the two workshops, all 400 hours could be in demand again. Check whether those orders are new or have moved from a third workshop.
 
-The effect on total labour demand depends on more than technical capability. Costs, regulation, consumer preferences, organisational adoption and new uses of labour also matter.
+[Acemoglu, Lelarge and Restrepo](https://www.nber.org/papers/w26738) studied French manufacturers buying robots between 2010 and 2015. Firms adopting robots expanded employment while competing firms lost ground. The researchers estimated a fall in employment across the affected industries. This gives a reason to follow rival employers. It leaves open what happens to workers who find jobs elsewhere and how demand for quite different services might respond to cheaper production.
 
 ## Attribution becomes more difficult
 
-An AI-assisted output may depend on:
+The new machine needs a pattern library. A worker at the closing workshop contributed a design years ago when the two teams shared a supplier. A colleague now adapts it to a new material. A third person spots a fault before delivery.
 
-* The person directing the system.
-* Software developers.
-* Training data.
-* Computing infrastructure.
-* Organisational processes.
-* Earlier research.
-* Human review.
-* Subsequent implementation.
-
-It may be misleading to attribute the entire result to the person who entered the final instruction. Equally, using an automated tool does not make the operator's judgment irrelevant. Contribution valuation could examine the actual combination of inputs rather than assuming that visible final actions account for all value.
+Honour any outstanding licence or agreed reward for the original design. If the teams shared it freely, give credit and respect the terms of use. A later commercial success can give the buyer a good reason to commission further work or offer a share of the gain. It cannot establish what the teams would have agreed years earlier. Decide how to reward the adaptation and the avoided loss [on their own evidence](../superintelligence-and-organisations/claims-on-automated-production.md).
 
 ## AI as an evaluation tool
 
-AI may help organisations:
+An automated review of completed orders might give all the credit to the operator who dispatched them. Ask it to show which design each order used and which corrections it counted. Let the former worker submit the original agreement and the inspector show the rejected batch. Give an independent person the authority to correct awards for every order affected by a missing record.
 
-* Summarise contribution records.
-* Identify missing evidence.
-* Compare work against explicit criteria.
-* Detect inconsistencies.
-* Support review preparation.
-
-However, it might also:
-
-* Misinterpret context.
-* Invent explanations.
-* Reproduce historical bias.
-* Reward measurable activity over meaningful outcomes.
-* Overstate novelty.
-* Expose confidential information.
-
-An AI-generated contribution score should not be treated as an objective measurement merely because it is numerical. Consequential assessments require human accountability and a meaningful appeal process.
+A flat team share may be fairer and cheaper where responsibility is genuinely shared and nobody can separate the effects. [More detailed recording](../superintelligence-and-organisations/comparing-contributions.md) earns its cost when it changes an important decision and the people concerned can contest it.
 
 ## Ownership of automated productive systems
 
-If an organisation becomes highly automated, a relatively small group may control substantial productive capacity. Temporary historical claims may reduce one source of enduring control, but they do not automatically solve the distribution problem.
+What if the machine supplier can raise the hire price as soon as the rival workshop closes? On 200 orders at £4 less in labour costs per order, the workshop saves £800 a week before paying for the machine. A weekly hire price of £300 leaves £500. At £800 the supplier takes the entire saving. Neither a staff vote nor a more accurate contribution record can divide a surplus the organisation never receives.
 
-For example, if current labour becomes the primary basis for governance while very little labour remains necessary, a small maintenance team could gain control over assets serving a large population. This outcome may be inconsistent with the intended purpose of the organisation. The appropriate response may involve consumer, public or common ownership rather than simply recalculating worker contribution units.
+Compare a long contract with a price limit, a second supplier and a machine the workshops own together. Include the cost of unused capacity, breakdowns and changing the pattern library. Joint ownership helps where the teams can finance the purchase and enforce each other's access. A service contract can be better where demand fluctuates and a supplier can use spare time for other customers. Test what each team could do if the supplier withdrew support.
 
 ## The problem of creating work to retain rights
 
-If rights depend heavily on continuing human activity, participants may have an incentive to preserve unnecessary tasks. An organisation should not require avoidable labour merely to maintain eligibility for benefits or governance. Possible responses include:
+Suppose every worker must log twenty hours a week to keep a vote. Sharing the remaining work can put some of them just below the threshold. Requiring an extra inspection of every order could preserve their votes while consuming time the machine released.
 
-* Separating public or member rights from work.
-* Providing broader beneficiary representation.
-* Using shared ownership arrangements.
-* Treating productivity gains as an opportunity for reduced working time.
-* Revising eligibility rules transparently.
-
-These responses change the relationship between contribution and entitlement and should be acknowledged as substantive design choices.
+Keep an inspection where the likely faults justify it. Decide separately who needs a voice during reorganisation. Give those at risk of losing their roles a say before hours change, protect rewards already earned and set a date for transferring continuing responsibilities. [Choose who answers to users](../superintelligence-and-organisations/governance-after-the-last-worker.md) before the last job goes.
 
 ## Distribution beyond participating workers
 
-If automation substantially reduces the need for paid labour, organisational compensation reform may become less sufficient as a response to inequality. People outside the remaining workforce may need access to income and essential services through other institutions. Possible policy responses include:
+If the first workshop keeps the £500 and shares it among its staff, the people across town still lose their wages. A lower price helps them as customers only to the extent that they buy the product. A fund financed by a share of both workshops' profits might receive nothing if the supplier takes the saving.
 
-* Public services.
-* Social insurance.
-* Basic income, universal income or other forms of income support.
-* Shared public investment funds.
-* Broader ownership of productive assets.
-* Reduced working time.
+Compare shorter hours with income protection, a payment during retraining and access to essentials through public services. An income floor can also reach people who never worked at either workshop. A public investment fund or wider ownership can share future gains, but people need a way to pay their bills through a year with no distributions. Make a separate commitment for those needs and identify who can honour it.
 
 ## Meaningful contribution beyond necessity
 
-People may continue collaborating even where survival depends less on paid work. They may contribute to science, art, education, community life, environmental restoration, recreation and open knowledge.
-
-Transparent priorities, accountable leadership and fair recognition can remain useful in these settings. However, access to basic necessities should not automatically be made conditional on a detailed organisational contribution score.
+People released from paid work might improve the shared patterns, care for relatives or teach others to repair the machines. A group maintaining the library could reimburse costs, credit authors and elect maintainers without valuing every hour. A carer should be able to decline a job in the library without losing support for food or housing. [Security changes what it means to volunteer](../superintelligence-and-organisations/cooperation-and-secure-income.md).
 
 ## The main implication
 
-AI, robotics and automation progress strengthens the need to distinguish:
-
-* Who operates a system.
-* Who owns it.
-* Who benefits from it.
-* Who is affected by it.
-* Who has authority over its purpose.
-
-The value of human labour could continue to fall due to the growing capabilities of AI and automations. This may result in a falling value for accurately measuring the value and impact of each persons labour. If this is the reality we will soon face, it could make more sense to focus on who owns these productive systems and making sure they are more for the benefit of the public rather than a select few instead of spending large amounts of time trying to compare and evaluate human contributions.
-
-The risks are wealth consolidation will likely increase due the growing capabilities of AI, robotics and automations due to the fact that fewer people could be able to control systems that produce large productive outcomes. Owners that could exert a large amount of influence over a broader population when those systems are only owned and controlled by a small part of the population.
-
-Contributionism is still useful for identifying some of the core problems that can be seen in organisations that exist today, such as perpetual shares of ownership and contributions which are not strongly linked to the issuance of compensation rights. These solutions may still be useful in the future as people will still collaborate together on projects and ideas that are not necessarily focussed on producing any productive economic output. However the full value and impact of adopting temporary shares of ownership and compensation rights that are more strong linked with contribution would be reduced due to the growing prevalence of organisations that are being mostly or fully operated by AI, robotics and automations.
+Use temporary rights where earlier work merits a reward and later contributors need a fair chance to share in what they create. When little work remains, the decisive questions may be who controls the machine, who receives its output and who can replace its operator. Judge the change by what the two teams and their customers can do afterwards, including people whose names never appear in the surviving organisation's accounts.

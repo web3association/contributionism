@@ -24,7 +24,18 @@ Shorter participation can:
 * Encourage attention to near-term distributions.
 * Leave long-development projects poorly supported.
 
-No duration is universally correct.
+Keep the [studio's cash flows](a-minimal-end-to-end-example.md) fixed. Count each person's eligible years of work including the distribution year. Alice works in years one and two, Bob in years two to four. Year one has nothing to share.
+
+| Period | Alice's share of £7,000 in year two | Of £8,000 in year three | Of £12,000 in year four | Alice's total | Bob's total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Current year only | £3,500 | £0 | £0 | £3,500 | £23,500 |
+| Two years | £4,666.67 | £2,666.67 | £0 | £7,333.34 | £19,666.66 |
+| Three years | £4,666.67 | £4,000 | £3,000 | £11,666.67 | £15,333.33 |
+| Four years or more | £4,666.67 | £4,000 | £4,800 | £13,466.67 | £13,533.33 |
+
+Round Alice's share each year and pay Bob the balance. With two years of eligibility in year three, Alice has one eligible year and Bob has two. With four years of eligibility in year four she has two and he has three. Counting years produces exactly the same split as awarding 100 units for each eligible year.
+
+Ask which work the studio was still using. If clients paid in year four for independent commissions completed by Bob, extending the window rewards Alice at his expense. If her original designs still generate much of the income, compare a share of [specified receipts](growth-business-examples.md). These four years cannot distinguish a five-year rule from a ten-year one. Follow the same people through both expiries before judging those options.
 
 ## Risk adjustments
 
@@ -76,7 +87,7 @@ Measures may include:
 * Ability of affected minorities to block adverse changes.
 * Administrative effort.
 
-A more equal distribution is not the only objective; decision quality and accountability also matter.
+Compare decision quality and accountability alongside the distribution of votes.
 
 ## Valuation uncertainty
 

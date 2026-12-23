@@ -10,7 +10,7 @@ A governance system must identify who participates and how their participation a
 
 ## Eligibility
 
-Eligibility determines whether a person can participate in a particular decision. Possible grounds include active work, membership, recent purchasing activity, a financial claim affected by the decision, residence, recipient representation.
+Eligibility determines whether a person can participate in a particular decision. Possible grounds include active work, membership, recent purchasing activity, a financial claim affected by the decision, residence or recipient representation.
 
 Not every decision requires the same eligible group. Eligibility rules should be clear enough to avoid disputes immediately before important votes.
 
@@ -32,7 +32,7 @@ A large financial contribution does not necessarily indicate expertise in workpl
 
 Hybrid systems combine equal and weighted components. For example, half of a vote's total weight might be distributed equally among eligible members and half according to a contribution measure.
 
-Any adopted formula should be understandable to participants and tested for concentration effects.
+Suppose five members vote. One has 60% of the contribution weight. With equal votes that person has 20%. Under the half-and-half rule they have 10% + 30% = 40%. Four others can now pass an ordinary majority decision together. They still cannot reach two thirds to remove the fifth person's veto. If only a particular payment needs protection, give the holder a right to challenge a change to it without giving them a blocking vote on unrelated matters.
 
 ## Stacked participation
 
@@ -44,7 +44,7 @@ This provides continuity without allowing voting weight to grow indefinitely. Ho
 
 Possible safeguards might include maximum individual voting shares, minimum equal voting components, separate approvals by affected groups, limits on how many historical periods count and rules preventing artificial splitting of identities or contributions.
 
-These safeguards can reduce concentration but may also weaken the intended relationship between weight and contribution. Their purpose need to be explicit.
+These safeguards can reduce concentration but may also weaken the intended relationship between weight and contribution. Explain which decisions the limit should protect.
 
 ## Updating the electorate
 
@@ -57,3 +57,7 @@ Eligibility rules should address factors such as illness, disability, parental l
 ## Access to participation
 
 Formal voting rights are insufficient if contributors cannot use them. Participants need relevant information, adequate notice, accessible formats, reasonable time to process information, protection against retaliation and a clear process for submitting questions and proposals.
+
+## When too few members remain
+
+Set a minimum number of eligible participants and [a succession rule](../superintelligence-and-organisations/governance-after-the-last-worker.md) before the electorate shrinks. For example, falling below two may trigger a handover, with urgent powers limited until a successor accepts.

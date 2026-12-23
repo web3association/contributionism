@@ -52,13 +52,13 @@ A sale between investors can provide liquidity while leaving the organisation's 
 
 Restricting transfer may protect contributor alignment, but it can also make an investment less attractive or leave people unable to access the value of their claims.
 
-Temporary instruments therefore need explicit transfer and liquidity arrangements.
+Imagine a contributor needs £4,000 now against an expected £5,000 payment next year. A buyer offering £4,000 can meet that need without the organisation spending anything today. If transfers are banned, the contributor has to wait or ask the organisation to advance money it may need for wages. Allowing a transfer of the [remaining claim](../the-contributionist-framework/issuance-duration-expiry-and-transfer.md) can help if a buyer exists. Keep responsibility for choosing leaders separate.
 
 ## Scalable governance
 
 Shareholder governance can operate through boards and management rather than requiring every investor to participate in daily decisions.
 
-Although this structure can create accountability problems, delegation itself is valuable for scaling an organisations governance.
+Delegation limits how many decisions any one person has to study as an organisation grows.
 
 Contributionism can preserve delegation while changing who appoints leaders, how authority is renewed and which protections apply.
 
@@ -83,4 +83,4 @@ A credible alternative should seek to improve contribution alignment while retai
 * Organisational continuity.
 * Manageable administrative costs.
 
-These should be considered as design requirements instead of just being secondary concerns.
+If a shareholder company meets those requirements and protects later entrants through [enforceable contracts](../comparisons-limitations-and-open-questions/comparison-with-existing-organisational-models.md), identify the harm that still requires a change of owner before undertaking a buyout.

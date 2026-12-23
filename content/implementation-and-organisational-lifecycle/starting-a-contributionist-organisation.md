@@ -35,7 +35,7 @@ The founders should identify a legal structure capable of supporting the intende
 * Can workers participate in the proposed governance structure?
 * What restrictions apply to distributions?
 
-The organisation may use an existing company, cooperative, trust or another available form. The suitability of each depends on jurisdiction and purpose. The economic description of a contribution right can be translated into legally meaningful terms.
+The organisation may use an existing company, cooperative, trust or another available form. The suitability of each depends on jurisdiction and purpose. If a proposed right cannot be enforced, check whether a specific fee, a service agreement or a seat on an existing board could protect the interest. Explain what the substitute leaves out.
 
 ## Document the founding agreement
 
@@ -65,12 +65,12 @@ For each initial right, specify:
 * What contribution supports it.
 * Whether it concerns compensation, governance or both.
 * Its allocation method.
-* Its duration or financial limit.
+* A deadline or independently verifiable end to future participation even if any payment cap is never reached.
 * Transfer restrictions.
-* Treatment on departure.
+* Treatment on departure, including amounts already earned.
 * Protection against amendment.
 
-Organisation should avoid issuing any broad promises such as "a fair future share" without a method for determining what that means.
+Rehearse a departure before signing. Suppose the founder lends the service a van and agrees to lead it for one year. After six months members replace the founder. Can the team keep using the van until a replacement arrives? Does a fee remain due for that period? If the founder can withdraw the only van immediately, the right to replace the leader may be unusable. Agree a notice period and budget for temporary hire.
 
 ## Set initial financial expectations
 
@@ -111,4 +111,4 @@ A practical initial set of documents includes:
 7. Financial forecast.
 8. Complaints and amendment procedures.
 
-The objective is a manageable system that contributors can understand and operate instead of a large collection of documents that no one uses.
+Give a prospective recruit the documents and ask them to identify who would hear a complaint against the founder, what the recruit could earn after leaving and what would happen to equipment on closure. Correct any conflict between the answers before the first agreement.

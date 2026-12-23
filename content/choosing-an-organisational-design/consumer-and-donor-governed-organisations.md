@@ -59,7 +59,7 @@ A suitable arrangement may therefore include:
 * A protected organisational mission.
 * Restrictions on donor interference in individual cases.
 
-The ability to donate more does not automatically determine whose needs will be considered the most important.
+Suppose a donor funds ten course places but families cannot afford respite care to attend. Ask whether the terms allow some of the gift to cover replacement care. Seek agreement to change the terms if needed or find separate funding. Report attendance and unmet need without handing individual case files to the donor.
 
 ## Participation and scale
 
@@ -89,6 +89,6 @@ Similarly, donors might influence programme priorities without determining indiv
 
 Where governance is intended to reflect recent participation, the organisation should state how eligibility is renewed and when it ends.
 
-Any renewal process should be accessible and should not create unnecessary barriers for vulnerable users or small donors.
+A member denied a place may have no recent purchases through no choice of their own. Accept evidence of a waiting-list application for decisions about access and let applicants challenge exclusion before the next vote.
 
 The expiry of voting eligibility should also be distinguished from continuing rights under existing contracts or donation restrictions.

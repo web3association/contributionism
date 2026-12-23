@@ -65,7 +65,7 @@ The organisation should then examine whether the parameter actually serves that 
 
 ## Avoid unsupported precision
 
-A formula that multiplies a risk score by a complexity score can produce an exact number without producing an accurate valuation. If scores are used, document:
+A [formula combining risk and complexity scores](../worked-examples-and-evaluation/organisation-parameter-examples.md) can produce an exact number without producing an accurate valuation. If scores are used, document:
 
 * What each score means.
 * Who assigns it.
@@ -93,14 +93,12 @@ These cases should be handled explicitly.
 
 ## Use worked examples
 
-Each important formula should have a plain-language explanation and at least one example. For a capped payment, the example should show:
+Two people share £1,000 in the ratio three to two. The first would receive £600 but has only £400 left before reaching a cap. The second would receive £400. What happens to the unused £200?
 
-* The calculated allocation.
-* The remaining cap.
-* The amount actually paid.
-* The treatment of any unused allocation.
+* A rule that retains unused amounts pays £400 to each and leaves £200 in the organisation.
+* A rule that reallocates to eligible holders could pay £400 and £600. If the second person also has a cap with £550 remaining, pay £400 and £550 and retain the last £50.
 
-For an expiry rule, it should show whether the final distribution occurs before or after expiry.
+If the first award expires at midnight, say whether entitlement follows the approval date or the date of payment. Give holders a remedy if the person choosing the date can profit from a delay. The [studio example](../worked-examples-and-evaluation/a-minimal-end-to-end-example.md) calculates the award before retiring units.
 
 ## Maintain a parameter register
 

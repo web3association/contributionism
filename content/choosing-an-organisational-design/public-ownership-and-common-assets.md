@@ -63,21 +63,23 @@ The relevant community and the rules governing access must be defined. "Common" 
 
 ## Separating resource governance from organisational governance
 
-A community can govern a resource without governing every organisation that uses it. For example, a community body might determine the conditions under which a workshop can use a shared building. The workshop's contributors can then govern their internal operations within those conditions. This separation can make responsibilities clearer:
+A community can govern a resource without governing every organisation that uses it. For example, a community body might determine the conditions under which a workshop can use a shared building. The workshop's contributors can then govern their internal operations within those conditions. The two groups can divide responsibility.
 
-* The community protects the resource and its public purpose.
+* The community protects the building and its public purpose.
 * The organisation manages its own work.
 * Agreements define access, payment, maintenance and acceptable use.
 
+A handbook poses a different problem. Sharing another copy may cost almost nothing while a translation still takes weeks. Opening the text to reuse can let a new provider serve a neglected group. The community may still need to pay for updates, agree who can publish its approved edition and let users report mistakes. Keep those responsibilities separate from the right to publish [an independent adaptation](../future-implications-and-broader-interpretations/contributionism-beyond-organisations.md).
+
 ## Historical contributions to common assets
 
-People who establish or maintain a common resource may deserve compensation and recognition. However, rewarding those contributions should not automatically convert a shared resource into an indefinitely extractive private claim. The arrangement should state:
+People who establish or maintain a common resource may deserve compensation and recognition. However, rewarding those contributions should not automatically convert a shared resource into an indefinitely extractive private claim. Agree on the following terms.
 
 * What the contributor is entitled to receive.
 * How maintenance is funded.
 * Whether usage charges are permitted.
 * Who can modify the rules.
-* How the resource's shared purpose is protected.
+* How the community protects the agreed purpose of the shared asset.
 
 ## Relationship to Contributionism
 

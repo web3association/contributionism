@@ -49,7 +49,9 @@ The organisation should address illness, parental leave, disability-related abse
 * Do existing rights continue expiring?
 * Are alternative arrangements required?
 
-These are different questions and need not have the same answer. Applicable employment and equality requirements remain important.
+Suppose a worker has two years of awards, each valid for the issue year and two more. During a year of approved leave, the agreement keeps membership and the vote but gives no new units. The first award expires after the third distribution. On return only the second remains. Someone leaving permanently on the same date would have the same financial position and no ordinary vote.
+
+A service could also credit protected leave, budgeting for the worker covering the shifts. Adding both sets of units reduces each person's share of a fixed pool. Treat that as a shared cost of making leave possible and show members the figures before choosing a rule. Check employment and equality obligations first.
 
 ## Death and inheritance
 
@@ -73,4 +75,4 @@ A departing contributor should receive a statement identifying:
 * Information access.
 * Dispute procedures.
 
-This reduces later uncertainty and helps preserve trust after active participation ends.
+Ask the leaver to check the first statement that follows departure. Give them a way to correct an address or claim money after losing access to the workplace.

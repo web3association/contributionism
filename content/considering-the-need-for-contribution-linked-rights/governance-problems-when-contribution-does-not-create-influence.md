@@ -18,7 +18,7 @@ In conventional corporate governance, shareholders generally influence board app
 * Failing to invest in the future.
 * Acting against the organisation's stated priorities.
 
-Workers may attempt to persuade leaders informally, organise collectively or leave. These options can be important, but they are not the same as an established governance mechanism.
+A union could negotiate an enforceable right to approve changes to shift patterns. That can give workers more power over hours than a minority of board seats. Check whether the right covers casual workers and survives a change of leader. If it does, keep it under either ownership arrangement. If leaders repeatedly evade it and workers cannot secure a remedy, the case for a say in appointments strengthens.
 
 ## Stagnation can continue despite changes in contribution
 
@@ -95,4 +95,4 @@ An organisation should establish routes through which relevant contributors can:
 * Participate in decisions affecting their work.
 * Challenge misuse of authority.
 
-Where these rights are restricted, the organisation should explain the restriction and provide appropriate protections.
+Check how long each route takes. A worker who can reverse an unfair rota only after every shift has passed needs a faster decision or a remedy for the loss.

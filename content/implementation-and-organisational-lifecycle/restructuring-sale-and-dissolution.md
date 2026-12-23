@@ -22,7 +22,7 @@ Restructuring can include:
 * Changing legal form.
 * Closing part of the operation.
 
-These events may have different consequences for rights. A sale of shares is not the same as a sale of the organisation's assets.
+If Alice sells her own shares for £40,000, the buyer pays Alice. The company receives no new cash from that exchange and still owes its workers what it promised. If the company sells its designs for £40,000, it receives the money and loses the designs. Check the terms for outstanding claims and who can afford the next commission without those designs.
 
 ## Preventing avoidance through restructuring
 
@@ -51,7 +51,7 @@ The arrangement should distinguish sale proceeds from ordinary operating surplus
 
 ## Residual assets
 
-Temporary governance and compensation rights create an important question: Who has the residual claim after these rights have expired or all defined claims have been satisfied? Possible answers depend on the legal design. Assets may remain with the continuing organisation, pass to a designated body or be distributed under an agreed and lawful formula. The answer should be established in the governing documents. It should not be improvised by the last remaining voter.
+Who receives what remains once all defined claims have been settled? Possible answers depend on the legal design. Assets may remain with the continuing organisation, pass to a designated body or be distributed under an agreed and lawful formula. The answer should be established in the governing documents. It should not be improvised by the last remaining voter. A [service that continues without active contributors](../superintelligence-and-organisations/governance-after-the-last-worker.md#who-receives-the-surplus-when-every-unit-has-expired) also needs a rule for its annual income.
 
 ## Approval requirements
 
@@ -63,7 +63,7 @@ A major transaction may require:
 * Public or regulatory approval.
 * Compliance with financing covenants.
 
-The organisation should obtain sufficient information about valuation and alternatives.
+Obtain an independent valuation and compare timing. In the [studio sale](../worked-examples-and-evaluation/failure-delayed-returns-and-other-stress-tests.md), a day's delay could move £10,000 to the only voter.
 
 ## Insolvency
 
@@ -73,6 +73,8 @@ Insolvency changes the legal context. The organisation may be unable to pay all 
 * Some may receive nothing.
 * Equity-like participation is not equivalent to secured debt.
 * Directors and officers may acquire additional duties or restrictions.
+
+For instance, the [UK Insolvency Service's guidance](https://www.gov.uk/guidance/director-information-hub-director-duties-upon-insolvency) explains the shift in directors' priorities towards creditors when a company becomes insolvent. Check the applicable process before making any further internal allocation.
 
 ## Orderly dissolution
 
@@ -100,8 +102,12 @@ Closure rules should identify what happens to:
 * Community assets.
 * Openly licensed work.
 
-Not every asset can be sold or distributed without restriction.
+A successor may be able to keep using an openly licensed training guide. Check permission to copy the current version, who can deliver updates and what happens to confidential case histories. Transferring the guide and transferring personal records need separate authority.
 
 ## Continuity of evidence
 
 Contributors may need records after the organisation closes. The dissolution plan should identify who retains records, how legitimate requests are handled and how personal information is protected.
+
+## A last handover
+
+Require an accepting successor, a named alternate and an inventory of instructions, service contracts and unpaid claims. If the proposed successor refuses, apply the [agreed wind-down clause](../superintelligence-and-organisations/governance-after-the-last-worker.md) before the final mandate expires.

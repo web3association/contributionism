@@ -34,6 +34,8 @@ An organisation should define who qualifies as a worker for governance purposes.
 
 Eligibility rules should reflect genuine organisational needs. A reasonable onboarding period may help people become informed. An excessively long waiting period may instead preserve incumbent control.
 
+For example, the service requires six continuous months before voting. A carer who returns every winter for five months never qualifies, however often they return. If experience is the reason for waiting, count previous seasons and give workers a voice on conditions from their first shift. If continuing responsibility matters, specify which decisions need a current role and [what survives a break](../implementation-and-organisational-lifecycle/joining-leaving-retirement-and-inheritance.md).
+
 ## Voting arrangements
 
 Worker governance can use several approaches:
@@ -48,7 +50,7 @@ The appropriate method depends on the decisions involved. A worker should not ne
 
 ## Financial participation
 
-Workers may receive salaries, bonuses, shared benefits or temporary compensation rights to benefit from any delayed compensation and future surplus. The financial arrangement should be documented separately from the voting arrangement.
+Workers may receive salaries, bonuses, shared benefits or temporary rights to future surplus. The financial arrangement should be documented separately from the voting arrangement.
 
 For example, an organisation could use equal voting rights while allocating some compensation according to responsibility or contribution value.
 

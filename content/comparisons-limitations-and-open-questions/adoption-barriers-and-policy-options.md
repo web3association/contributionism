@@ -61,7 +61,7 @@ A practical development path could proceed through several stages.
 
 **Stage 1: Clarify the specification**
 
-Resolve the minimum requirements and the most important lifecycle questions.
+Identify the [commitments](../the-contributionist-framework/core-commitments-and-optional-choices.md) already in force and which specific gap the change should close.
 
 **Stage 2: Produce worked designs**
 
@@ -69,7 +69,7 @@ Develop complete examples with legal, financial and governance assumptions state
 
 **Stage 3: Run limited pilots**
 
-Test specific mechanisms in organisations able to manage the risks.
+Compare a proposed rule with a simpler alternative on the same past departures. If the difference matters, test whether new starters understand the offer and leavers can obtain payment. Stop new awards if there is no way to resolve disputed claims. Honour those already made.
 
 **Stage 4: Evaluate independently**
 
@@ -139,15 +139,14 @@ A legal requirement that all qualifying labour or capital contributions receive 
 * How are small organisations affected?
 * How are rights valued and enforced?
 
-The desirability of broad distribution of compensation right does not remove the need to evaluate the consequences involved with this change.
+The [French profit-sharing study](https://www.davidsraer.com/files/profit_sharing_QJE_2026.pdf#page=3) gives reasons to consider narrower duties. Workers shared in gains at profitable firms, but firms clustered below the original employment threshold. The authors found evidence that employers adjusted staffing. Count jobseekers who never get hired and people working at firms with no excess profit.
+
+Where managers can ignore agreed awards, start by making the promises enforceable and giving leavers the information to check them. That still leaves people who have no bargaining power to get a promise in the first place. Consider a minimum share where that exclusion persists and total pay rises enough to justify the costs, including lost tax receipts and jobs. The evidence here gives little basis for requiring every organisation to issue individual contribution units.
 
 ## Voluntary identity and verification
 
-If organisations use the Contributionist label, readers should be able to determine what it means. A future verification framework could distinguish:
+Describe a protected bonus by naming the workers and years it covers. Call a [conversion](../implementation-and-organisational-lifecycle/converting-an-existing-organisation.md) a transition only while binding changes to income and control are on course. Claim full adoption only where [agreements and actual decisions](../implementation-and-organisational-lifecycle/tools-templates-and-operating-processes.md) support all six commitments.
 
-* Full adoption of defined requirements.
-* Partial adoption.
-* Experimental arrangements.
-* General support for the principles.
+Before treating a capped share as temporary, find the deadline or independently verifiable event ending participation even if receipts never reach the cap. Check that money already due remains payable. Continuing private equity may be the only way to fund worthwhile work. Retain it where necessary and describe which parts of the model apply.
 
-Any certification system would itself need transparent governance, credible assessment and safeguards against becoming a superficial marketing label.
+A simulation, statement of support or revocable promise leaves contributors without a new right. If a third party certifies adoption, disclose who pays and appoints it, what evidence it saw and how contributors can challenge the finding.

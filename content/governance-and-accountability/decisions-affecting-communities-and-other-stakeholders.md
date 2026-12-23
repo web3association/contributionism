@@ -47,7 +47,7 @@ Not every affected person needs a vote on every internal decision. The method sh
 
 ## Influence based on degree of impact
 
-Giving greater weight to people more strongly affected can be a useful principle. However, measuring the degree of impact is difficult. The organisation should avoid using a seemingly precise formula to disguise contested judgments about health, livelihood, cultural significance, access to essential resources or long-term environmental risks. In some cases, rights and protections should apply regardless of whether the affected group can win a weighted vote.
+Giving greater weight to people more strongly affected can be a useful principle. However, measuring the degree of impact is difficult. The organisation should avoid using a seemingly precise formula to disguise contested judgements about health, livelihood, cultural significance, access to essential resources or long-term environmental risks. In some cases, rights and protections should apply regardless of whether the affected group can win a weighted vote.
 
 ## Commitments and follow-through
 
@@ -57,7 +57,9 @@ A consultation process should not merely provide the appearance of consent after
 
 ## Conflicts between internal and external interests
 
-Where interests conflict, the organisation may need to consider revised plans, mitigation, compensation where appropriate, independent mediation, public determination or to make a decision where they do not proceed. There is no simple process or formula for resolving every such conflict.
+Suppose the team saves ten staff hours a week by ending its evening round. Five families each spend three hours travelling and helping instead. Total time has risen by five hours. One household has nobody to make the journey. Leaving that visit undone would improve the time figures by sacrificing care.
+
+Before changing the rota, let recipients, relatives and people waiting for a place propose alternatives. Compare a different route, shared cover with another provider and retaining the round. Count travel and supervision under each. Give a named person authority and funds to restore a visit before the next evening if agreed cover fails. For a recurring dispute over withdrawal, an enforceable service standard or recipient representation may protect people better than repeated consultation.
 
 ## The intended boundary
 

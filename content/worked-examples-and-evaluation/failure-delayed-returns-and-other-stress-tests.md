@@ -40,16 +40,9 @@ A fixed expiry date without anti-avoidance protections can create strong incenti
 
 ## Test 4: Revenue collapse
 
-Revenue falls by half while compensation and financing obligations remain. The model will want to show:
+Halve the [studio's year-three receipts](a-minimal-end-to-end-example.md) from £62,000 to £31,000. Leave ordinary costs at £38,000 and finance at £8,000. Opening cash of £17,000 falls to £2,000 even with no distribution. The studio is £8,000 below its reserve. It can meet the year's bills in total but might run out earlier if receipts come late.
 
-* Available cash.
-* How long operations can continue.
-* Which obligations are legally due.
-* Whether financing can be restructured.
-* Whether staffing or activities must change.
-* How contributors receive information.
-
-Participation units cannot absorb a cash shortfall unless the underlying agreements actually make those payments contingent.
+Repeat that year with £2,000 at opening and the last £8,000 financing payment already made. Another operating loss of £7,000 leaves £5,000 of bills uncovered. A lender agreeing to wait could help with timing in year three. The studio also needs new income, lower costs or finance for the continuing loss. Tell contributors when the first bill may go unpaid and pursue [restructuring](../implementation-and-organisational-lifecycle/restructuring-sale-and-dissolution.md) before that deadline.
 
 ## Test 5: Failure before loan repayment
 
@@ -86,14 +79,9 @@ Temporary dominance can still be harmful.
 
 ## Test 9: Acquisition or asset transfer
 
-An attractive sale offer arrives shortly before rights expire. The model should identify:
+Suppose the [studio](a-minimal-end-to-end-example.md) has made its year-four distribution. A separate agreement shares £40,000 of net asset sale proceeds by units active at completion. Immediately before expiry, Alice receives £10,000 and Bob £30,000. A day later Alice has no units and Bob has 200. Waiting would give him all £40,000 if no other holder qualifies. Assume identical proceeds after costs and settlement of obligations, including any cash retained in the business only once.
 
-* The required approvals.
-* Treatment of sale proceeds.
-* Outstanding claims.
-* Transfer of obligations.
-* Residual assets.
-* Conflicts of interest.
+Bob can choose the date and Alice cannot vote. Use an independent decision-maker and fix eligibility when a serious binding offer is accepted, with payment conditional on completion. That reduces his incentive to delay completion but leaves an incentive to hide or postpone acceptance. Give the reviewer access to offers and Alice a right to challenge delay. If the assets serve a continuing common purpose, agree from the outset whether any of their value can be divided at all.
 
 ## Recording the result
 
@@ -107,3 +95,7 @@ Each stress test should state:
 6. Any unresolved issue.
 
 A model should be revised when the result contradicts its intended principles.
+
+## The handover fails
+
+Suppose Bob leaves and the intended trust refuses the service contract. The alternate can pause new orders, protect records and notify users under a temporary mandate. Set a deadline for beneficiaries to choose an independent successor. If it passes, use the dissolution process and settle outstanding claims. A model continuing to fulfil orders cannot renew its own authority.
